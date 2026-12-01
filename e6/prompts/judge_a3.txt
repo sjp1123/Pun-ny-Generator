@@ -1,0 +1,3 @@
+Sentence: {text}
+Does the word "{w_p}" look like a typo or a wrong word in this sentence, as if the writer meant some other word and "{w_p}"{gp} has no sensible role here?
+Answer yes or no.

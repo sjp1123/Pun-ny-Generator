@@ -1,0 +1,5 @@
+A pun uses a word so that it also suggests a different, similar-sounding word.
+Sentence: {text}
+Ignore any other word that "{w_p}" might suggest. Take "{w_p}" only in its ordinary meaning{gp}.
+Can the sentence be read that way as describing something possible, even if it is odd or silly? Answer no only if "{w_p}" makes no sense here at all and looks like a mistake for another word.
+Answer yes or no.

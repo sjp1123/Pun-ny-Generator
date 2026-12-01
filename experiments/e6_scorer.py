@@ -3,17 +3,20 @@
   split    E5 본 실행 40쌍을 층마다 반씩 나눠 개발 20쌍·확인 20쌍으로 한다. B0(쌍 없음)은 cand_id로 나눈다.
            시드 stable_seed("e6", "judge_split") → e6/judge_split.json (커밋해서 고정)
   inputs   판정할 문장 표: E5 규칙 통과 P 후보 791 + B1 80 + H 40 + B0 80. 쌍과 짧은 뜻풀이(평가지와 같음) → e6/judge_inputs.csv
-  judge    [GPU] 판정기 하나로 네 문항을 묻는다. 온도 0, 문장마다 1회, 답은 첫 단어 yes/no
+  judge    [GPU] 판정기 하나로 여섯 문항을 묻는다. 온도 0, 문장마다 1회, 답은 첫 단어 yes/no. 이미 물은 문항은 calls.jsonl에서 읽는다
              a   w_p를 원래 뜻으로 읽으면 말이 되는가            e6/prompts/judge_a.txt
              b   w_a로 바꿔 읽으면 말이 되는가                    e6/prompts/judge_b.txt
              c0  성공한 말장난인가 (검증한 works_pair 그대로)    e5/judge_val/prompts/works_pair.txt
              c1  c0에 뜻풀이와 "두 뜻이 함께 떠오름"을 더함       e6/prompts/judge_c1.txt
+             a2  (개발 2회차) a를 "이상해도 가능한 일이면 yes, w_p가 다른 단어의 실수로만 보이면 no"로 바꿈   judge_a2.txt
+             a3  (개발 2회차) "w_p가 오타나 잘못 쓴 단어처럼 보이는가". 답을 뒤집어 쓴다                   judge_a3.txt
            → results/e6/scorer/judge_<tag>/answers.csv, calls.jsonl, config.json
   dev      개발 절반에서 후보를 비교하고 하나를 고른다(고르는 규칙은 아래, 미리 고정) → results/e6/scorer/dev/
   confirm  고른 조합을 확인 절반에서 한 번 잰다. 2.4의 기준 세 개 → results/e6/scorer/confirm/
 
 후보
-  판정 합성  판정기 × {c0, c1, a∧c0, a∧c1, a∧b∧c0, a∧b∧c1, a∧b}
+  판정 합성  c 하나(c0 또는 c1, 판정기 하나) ∧ 선택 b(판정기 하나) ∧ 선택 a 계열(a, a2, a3 중 하나, 판정기 하나).
+             판정기 두 개를 섞을 수 있다(개발 2회차부터)
   청자 점수  L0 = log F_→ + S_← (E5), L1 = log F_→, L2 = log F_→ − S_←, L3 = min(z(log F_→), z(−S_←)) (z는 칸 안 표준화)
 고르는 규칙 (개발 절반, P와 B1 문장)
   판정 합성: 연구자 (a) 아니오 문장의 yes 비율 ≤ 0.35인 것 중 연구자 (c)와의 균형 정확도가 가장 높은 것. 같으면 문항이 적은 것
@@ -54,9 +57,9 @@ SPLIT = E6_DIR / "judge_split.json"
 INPUTS = E6_DIR / "judge_inputs.csv"
 OUT = RESULTS / "e6" / "scorer"
 E5A = RESULTS / "e5" / "main" / "olmo-2-0325-32b-instruct-4bit" / "A_pythia-1.4b"
-QUESTIONS = ("a", "b", "c0", "c1")
-RULES = {"c0": ["c0"], "c1": ["c1"], "a&c0": ["a", "c0"], "a&c1": ["a", "c1"],
-         "a&b&c0": ["a", "b", "c0"], "a&b&c1": ["a", "b", "c1"], "a&b": ["a", "b"]}
+QUESTIONS = ("a", "b", "c0", "c1", "a2", "a3")
+INVERT = {"a3"}  # a3은 "w_p가 오타처럼 보이는가"라서 뒤집어 "w_p가 맞음"으로 쓴다
+A_FAMILY = ("a", "a2", "a3")
 LISTENERS = ("L0", "L1", "L2", "L3")
 A_NO_YES_MAX, BAL_MIN, BAL_GAIN = 0.35, 0.70, 0.05
 
@@ -172,12 +175,32 @@ def judge(a):
 def answers(tag: str) -> pd.DataFrame:
     A = pd.read_csv(OUT / f"judge_{tag}" / "answers.csv")
     A["ans"] = A.ans.map(lambda v: 1.0 if str(v) == "True" else 0.0 if str(v) == "False" else np.nan)
-    return A.pivot(index="cand_id", columns="q", values="ans")
+    W = A.pivot(index="cand_id", columns="q", values="ans")
+    for q in INVERT & set(W.columns):
+        W[q] = 1.0 - W[q]
+    return W
 
 
-def composite(W: pd.DataFrame, rule: str) -> pd.Series:
+def all_answers(tags) -> pd.DataFrame:
+    """판정기마다의 답을 한 표로. 열 이름은 '<판정기>:<문항>'."""
+    return pd.concat([answers(t).add_prefix(f"{t}:") for t in tags], axis=1)
+
+
+def rules(tags) -> dict:
+    """합성 후보: c 하나(c0 또는 c1, 판정기 하나) ∧ 선택 b(판정기 하나) ∧ 선택 a 계열(a, a2, a3, 판정기 하나)."""
+    out = {}
+    for jc in tags:
+        for c in ("c0", "c1"):
+            for b in [None] + [f"{j}:b" for j in tags]:
+                for av in [None] + [f"{j}:{q}" for j in tags for q in A_FAMILY]:
+                    terms = [f"{jc}:{c}"] + [t for t in (b, av) if t]
+                    out[" & ".join(terms)] = terms
+    return out
+
+
+def composite(W: pd.DataFrame, terms) -> pd.Series:
     """문항 모두 yes면 1. 못 읽은 답은 아니오로 센다."""
-    return W[RULES[rule]].fillna(0.0).min(axis=1)
+    return W[list(terms)].fillna(0.0).min(axis=1)
 
 
 def listener_scores() -> pd.DataFrame:
@@ -252,30 +275,38 @@ def dev(a):
     S = listener_scores()
     od = OUT / "dev"
     od.mkdir(parents=True, exist_ok=True)
-    res = dict(baseline_phi4_works_pair=agreement(D, phi4_works()), judges={}, listeners={})
-    for tag in a.judges:
-        W = answers(tag)
-        res["judges"][tag] = {rule: agreement(D, composite(W, rule)) for rule in RULES}
-    ok = [(t, r, v) for t, rr in res["judges"].items() for r, v in rr.items() if v["yes_when_a_no"] <= A_NO_YES_MAX]
-    pool = ok or [(t, r, v) for t, rr in res["judges"].items() for r, v in rr.items()]
+    W = all_answers(a.judges)
+    R = {k: v for k, v in rules(a.judges).items() if set(v) <= set(W.columns)}  # 아직 묻지 않은 문항은 뺀다
     num = lambda v: -1.0 if v is None or np.isnan(v) else round(float(v), 6)
-    best = max(pool, key=lambda x: (num(x[2]["bal_acc"]), -len(RULES[x[1]])))
-    acc = composite(answers(best[0]), best[1])
+    pb = D[D.source.isin(["P", "B1"])]
+    res = dict(baseline_phi4_works_pair=agreement(D, phi4_works()), judges={}, listeners={},
+               questions={c: dict(yes=float(pb.cand_id.map(W[c]).mean()),
+                                  bal_vs_h_a=bal_acc(pb.cand_id.map(W[c]), pb.h_a), bal_vs_h_b=bal_acc(pb.cand_id.map(W[c]), pb.h_b),
+                                  bal_vs_h_c=bal_acc(pb.cand_id.map(W[c]), pb.h_c)) for c in W.columns})
+    res["judges"] = {name: agreement(D, composite(W, terms)) for name, terms in R.items()}
+    ok = [(r, v) for r, v in res["judges"].items() if v["yes_when_a_no"] <= A_NO_YES_MAX]
+    pool = ok or list(res["judges"].items())
+    best = max(pool, key=lambda x: (num(x[1]["bal_acc"]), -len(R[x[0]])))
+    acc = composite(W, R[best[0]])
     for name in LISTENERS:
         s = D.cand_id.map(S[name])
         res["listeners"][name] = dict(auc_c=auc(s, D.h_c), auc_a=auc(s, D.h_a), auc_b=auc(s, D.h_b),
                                       pick_with_judge=pick_sim(D, acc, S[name]), pick_alone=pick_sim(D, None, S[name]))
     res["judge_only_pick"] = pick_sim(D, acc, None)
     lbest = max(LISTENERS, key=lambda n: (num(res["listeners"][n]["pick_with_judge"]["pick"]), num(res["listeners"][n]["auc_c"])))
-    res["chosen"] = dict(judge=best[0], rule=best[1], listener=lbest, met_a_no_cap=bool(ok))
+    res["chosen"] = dict(rule=best[0], terms=R[best[0]], listener=lbest, met_a_no_cap=bool(ok))
     dump(od / "metrics.json", res)
     lines = [f"# E6 채점기 개발 절반 ({len(D[D.source.isin(['P', 'B1'])])} P·B1 문장)", "",
              f"기준선 phi-4 works_pair: 균형 정확도 {res['baseline_phi4_works_pair']['bal_acc']:.3f}, "
              f"(a) 아니오에 yes {res['baseline_phi4_works_pair']['yes_when_a_no']:.2f}", "",
-             "| 판정기 | 합성 | 균형 정확도 | κ | yes | (a) 아니오에 yes | 밋밋함에 yes |", "|---|---|---|---|---|---|---|"]
-    for t, rr in res["judges"].items():
-        for r, v in rr.items():
-            lines.append(f"| {t} | {r} | {v['bal_acc']:.3f} | {v['kappa']:.3f} | {v['yes']:.2f} | {v['yes_when_a_no']:.2f} | {v['yes_when_flat']:.2f} |")
+             "## 문항별 (연구자 (a)·(b)·(c)와의 균형 정확도)", "", "| 문항 | yes | vs (a) | vs (b) | vs (c) |", "|---|---|---|---|---|"]
+    for c, v in res["questions"].items():
+        lines.append(f"| {c} | {v['yes']:.2f} | {v['bal_vs_h_a']:.3f} | {v['bal_vs_h_b']:.3f} | {v['bal_vs_h_c']:.3f} |")
+    lines += ["", f"## 합성 상위 15개 (전체 {len(R)}개는 metrics.json)", "",
+              "| 합성 | 균형 정확도 | κ | yes | (a) 아니오에 yes | 밋밋함에 yes |", "|---|---|---|---|---|---|"]
+    top = sorted(res["judges"].items(), key=lambda x: -num(x[1]["bal_acc"]))[:15]
+    for r, v in top:
+        lines.append(f"| {r} | {v['bal_acc']:.3f} | {v['kappa']:.3f} | {v['yes']:.2f} | {v['yes_when_a_no']:.2f} | {v['yes_when_flat']:.2f} |")
     lines += ["", "| 청자 | AUC (c) | AUC (a) | AUC (b) | 판정+점수 고르기 | 점수만 고르기 |", "|---|---|---|---|---|---|"]
     for n, v in res["listeners"].items():
         lines.append(f"| {n} | {v['auc_c']:.3f} | {v['auc_a']:.3f} | {v['auc_b']:.3f} | {v['pick_with_judge']['pick']:.3f} | {v['pick_alone']['pick']:.3f} |")
@@ -283,7 +314,8 @@ def dev(a):
     lines += ["", f"평가한 P 문장 안 고르기: 무작위 {j['random']:.3f}, 최선 {j['best']:.3f}, 판정만 {j['pick']:.3f} ({j['cells']}칸)", "",
               f"고름: {res['chosen']}"]
     (od / "table.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    write_config(od, dict(judges=a.judges, rules=RULES, listeners=LISTENERS, a_no_yes_max=A_NO_YES_MAX))
+    write_config(od, dict(judges=a.judges, n_rules=len(R), questions=QUESTIONS, invert=sorted(INVERT), listeners=LISTENERS,
+                          a_no_yes_max=A_NO_YES_MAX))
     print("\n".join(lines))
 
 
@@ -295,7 +327,8 @@ def confirm(a):
     if (oc / "metrics.json").exists() and not a.force:
         sys.exit(f"이미 쟀다: {oc}. 확인 절반은 한 번만 잰다.")
     oc.mkdir(parents=True, exist_ok=True)
-    acc = composite(answers(ch["judge"]), ch["rule"])
+    tags = sorted({t.split(":")[0] for t in ch["terms"]})
+    acc = composite(all_answers(tags), ch["terms"])
     S = listener_scores()
     r = agreement(C, acc)
     base = agreement(C, phi4_works())
