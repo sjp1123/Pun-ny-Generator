@@ -1,0 +1,11 @@
+Situation: {scene}
+
+Write one ordinary sentence set in this situation that uses the word "{w_a}" exactly once, with this meaning: {g_a}.
+Rules:
+- "{w_a}" must be one of the last three words of the sentence, in exactly this form (no plural, no other ending).
+- The beginning of the sentence should mention the situation and make "{w_a}" the natural, expected word at the end. A common phrase containing "{w_a}" is ideal.
+- One sentence, under 25 words, not a question.
+- Output only the sentence.
+
+Example (word "bed", meaning "a piece of furniture for sleeping"; situation "A baker comes home after a long night shift."):
+After a long night at the bakery, all he wanted was to crawl into bed.

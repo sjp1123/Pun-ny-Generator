@@ -1,0 +1,11 @@
+Two words sound alike: "{w_p}" ({g_p}) and "{w_a}" ({g_a}).
+
+Think of one everyday situation in which both meanings belong naturally: something in the situation relates to "{w_p}" in the meaning above, and the same situation would make a person naturally say "{w_a}".
+Then give three ordinary words from that situation that relate to "{w_p}" ({g_p}) and not to "{w_a}".
+Rules:
+- Do not write "{w_p}" or "{w_a}" (or any form of them) anywhere in your answer.
+- Describe the situation in one short sentence.
+- Output only JSON in this form, with no other text: {"scene": "...", "p_words": ["...", "...", "..."]}
+
+Example ("bagel", a ring-shaped bread roll; "beagle", a small hound):
+{"scene": "A baker goes to the animal shelter to adopt a dog.", "p_words": ["baker", "bakery", "dough"]}

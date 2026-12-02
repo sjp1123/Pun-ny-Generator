@@ -3,7 +3,8 @@
 - **A. 확인 검정 (prereg-v1)**: 끝 (2026-11-13, `results/pythia-1.4b/confirm/`).
 - **B. E5 파일럿 1 (v1 단일 프롬프트)**: 끝 (2026-11-13, `results/e5/pilot/`). 생성기가 말장난을 못 만들어 v2로 고쳤다.
 - **C. E5 파일럿 2 (v2 세 단계 생성)**: 끝. 이후 파일럿 3~7과 본 실행까지 끝났다(`PREREG_E5.md` 7절).
-- **D. E6 채점기 판정**: **지금 돌릴 것 (2회차: 새 문항 a2·a3만 새로 묻는다).** 설계 `docs/E6_DESIGN.md` 2절. 아래 맨 끝 절.
+- **D. E6 채점기 판정**: 끝 (2026-12-02, 확인에서 실패, `docs/E6_DESIGN.md` 2.4).
+- **E. E6 생성 파일럿 (v2 vs v3)**: **지금 돌릴 것.** 설계 `docs/E6_DESIGN.md` 3·4절. 아래 맨 끝 절.
 
 ## 0. 준비물
 
@@ -225,3 +226,19 @@ python -X utf8 experiments/e6_scorer.py judge --judge Qwen/Qwen2.5-14B-Instruct
 - 출력: `results/e6/scorer/judge_phi-4-4bit/`, `results/e6/scorer/judge_qwen2.5-14b-instruct-4bit/` (`answers.csv`, `calls.jsonl`, `config.json`).
   중간에 끊겨도 다시 실행하면 `calls.jsonl`에 있는 답은 다시 묻지 않는다.
 - 두 폴더를 커밋해서 올린다. `dev`와 `confirm`은 원래 PC에서 돌린다(연구자 라벨을 쓴다).
+
+## E — E6 생성 파일럿: v2 vs v3 (저장소 최상위에서)
+
+새 파일럿 10쌍 × 2형식 = 20칸을 두 방식으로 생성하고, phi-4로 보조 판정을 한다. 생성기는 E5와 같은 OLMo-2 32B(NF4)다.
+
+```bash
+git pull
+python -X utf8 experiments/e6_generate.py --split pilot --method v2 --model allenai/OLMo-2-0325-32B-Instruct --load-4bit
+python -X utf8 experiments/e6_generate.py --split pilot --method v3 --model allenai/OLMo-2-0325-32B-Instruct --load-4bit
+python -X utf8 experiments/e6_pilot.py judge
+```
+
+- 출력: `results/e6/pilot/v2/olmo-2-0325-32b-instruct-4bit/`, `results/e6/pilot/v3/olmo-2-0325-32b-instruct-4bit/`,
+  `results/e6/pilot/judge_phi-4-4bit/`. 끊겨도 다시 실행하면 끝난 시도는 다시 부르지 않는다.
+- 세 폴더를 커밋해서 올린다. **연구자는 후보 목록(candidates.csv, attempts.jsonl)과 판정 결과를 열지 않는다.** 평가지는 원래 PC에서
+  `e6_pilot.py sheet`로 만든다.
