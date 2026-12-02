@@ -2,12 +2,7 @@
   "judge": {
     "backend": "hf",
     "model": "Qwen/Qwen2.5-14B-Instruct",
-    "dtype": "bfloat16",
-    "device": "cuda",
-    "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
-    "quantization": "bitsandbytes nf4 (4bit)",
-    "transformers": "5.22.2",
-    "torch": "2.15.0+cu132"
+    "note": "모두 기록에서 읽음"
   },
   "temperature": 0.0,
   "limit": null,
@@ -15,12 +10,14 @@
     "a": "a584d66c1f0e57b4d3450d4f724296c9cf9588230949ee548da12f6ba910803b",
     "b": "e1224d8f1e68a40a77e98b975a310250d2bb18ed3c331a5c87a612ba9b9d8daa",
     "c0": "77f605141c9ab2776749666df8e1907a31227fe92bf799942ecde2a6b1383e4d",
-    "c1": "216de8575d9f986abd952cb1f56a31ddb6db0615f4e62b60f5b51fad447d4ae4"
+    "c1": "216de8575d9f986abd952cb1f56a31ddb6db0615f4e62b60f5b51fad447d4ae4",
+    "a2": "3f2a790ecbec21a12048811e8f5d0993a6c4c9a679a4dfe2bb33b123a8c55314",
+    "a3": "143e4af1a4292115b69fd121b84d20871ea80ecf4ab3144c71cbcd3c4bf848d5"
   },
   "n_sentences": 991,
   "seed": 20261112,
   "git": {
-    "commit": "24cb127357e898644334ba362a8117527ac234c4",
+    "commit": "cac0f8a2419cd7a7c6def082d5a5195327e78dd1",
     "dirty": false
   },
   "argv": [
