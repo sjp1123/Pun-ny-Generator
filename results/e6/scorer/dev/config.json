@@ -1,0 +1,37 @@
+{
+  "judges": [
+    "phi-4-4bit",
+    "qwen2.5-14b-instruct-4bit"
+  ],
+  "n_rules": 84,
+  "questions": [
+    "a",
+    "b",
+    "c0",
+    "c1",
+    "a2",
+    "a3"
+  ],
+  "invert": [
+    "a3"
+  ],
+  "listeners": [
+    "L0",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "a_no_yes_max": 0.35,
+  "seed": 20261112,
+  "git": {
+    "commit": "054d4e430e1d7b88ec37e65fc7e8d9a11a03c986",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e6_scorer.py",
+    "dev",
+    "--judges",
+    "phi-4-4bit",
+    "qwen2.5-14b-instruct-4bit"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "chosen": {
+    "rule": "qwen2.5-14b-instruct-4bit:c1 & qwen2.5-14b-instruct-4bit:b",
+    "terms": [
+      "qwen2.5-14b-instruct-4bit:c1",
+      "qwen2.5-14b-instruct-4bit:b"
+    ],
+    "listener": "L2",
+    "met_a_no_cap": true
+  },
+  "seed": 20261112,
+  "git": {
+    "commit": "054d4e430e1d7b88ec37e65fc7e8d9a11a03c986",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e6_scorer.py",
+    "confirm"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "chosen": {
+    "rule": "qwen2.5-14b-instruct-4bit:c1 & qwen2.5-14b-instruct-4bit:b",
+    "terms": [
+      "qwen2.5-14b-instruct-4bit:c1",
+      "qwen2.5-14b-instruct-4bit:b"
+    ],
+    "listener": "L2",
+    "met_a_no_cap": true
+  },
+  "scorer": {
+    "n": 175,
+    "bal_acc": 0.5716666666666667,
+    "kappa": 0.13169984686064312,
+    "yes": 0.26857142857142857,
+    "human_yes": 0.5714285714285714,
+    "yes_when_a_no": 0.25,
+    "yes_when_flat": 0.15384615384615385,
+    "all_bal_acc": 0.6153225806451612,
+    "by_source": {
+      "B0": {
+        "n": 40,
+        "yes": 0.225,
+        "human_yes": 0.375,
+        "bal_acc": 0.7466666666666666
+      },
+      "B1": {
+        "n": 40,
+        "yes": 0.2,
+        "human_yes": 0.375,
+        "bal_acc": 0.6066666666666667
+      },
+      "H": {
+        "n": 40,
+        "yes": 0.45,
+        "human_yes": 1.0,
+        "bal_acc": NaN
+      },
+      "P": {
+        "n": 135,
+        "yes": 0.28888888888888886,
+        "human_yes": 0.6296296296296297,
+        "bal_acc": 0.5547058823529412
+      }
+    }
+  },
+  "baseline_phi4_works_pair": {
+    "n": 175,
+    "bal_acc": 0.6699999999999999,
+    "kappa": 0.3422818791946309,
+    "yes": 0.5942857142857143,
+    "human_yes": 0.5714285714285714,
+    "yes_when_a_no": 0.5,
+    "yes_when_flat": 0.38461538461538464,
+    "all_bal_acc": 0.7082590612002377,
+    "by_source": {
+      "B0": {
+        "n": 37,
+        "yes": 0.5945945945945946,
+        "human_yes": 0.375,
+        "bal_acc": 0.8125
+      },
+      "B1": {
+        "n": 40,
+        "yes": 0.5,
+        "human_yes": 0.375,
+        "bal_acc": 0.7933333333333333
+      },
+      "H": {
+        "n": 40,
+        "yes": 0.925,
+        "human_yes": 1.0,
+        "bal_acc": NaN
+      },
+      "P": {
+        "n": 135,
+        "yes": 0.6222222222222222,
+        "human_yes": 0.6296296296296297,
+        "bal_acc": 0.6288235294117648
+      }
+    }
+  },
+  "criteria": {
+    "bal_acc_min": false,
+    "gain_over_phi4": false,
+    "a_no_yes_cap": true
+  },
+  "passed": false,
+  "pick_judge_listener": {
+    "cells": 40,
+    "pick": 0.675,
+    "random": 0.6520833333333333,
+    "best": 0.85
+  },
+  "pick_listener_L0": {
+    "cells": 40,
+    "pick": 0.675,
+    "random": 0.6520833333333333,
+    "best": 0.85
+  },
+  "pick_judge_only": {
+    "cells": 40,
+    "pick": 0.675,
+    "random": 0.6520833333333333,
+    "best": 0.85
+  }
+}
