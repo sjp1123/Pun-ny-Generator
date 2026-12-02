@@ -1,0 +1,387 @@
+{"call_id": "works|v2:e6p000:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:oneliner#0", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p000:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p000:oneliner#7", "raw": "No. \n\nThe sentence attempts to use \"vase\""}
+{"call_id": "works|v2:e6p000:oneliner#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p000:oneliner#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p001:riddle#0", "raw": "No. \n\nThe sentence attempts to use \"math\" to"}
+{"call_id": "works|v2:e6p001:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p001:riddle#2", "raw": "No. \n\nThe sentence attempts to use \"math\" to"}
+{"call_id": "works|v2:e6p001:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p001:riddle#4", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p001:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p001:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p001:riddle#7", "raw": "No. \n\nThe sentence attempts to create a pun by suggesting"}
+{"call_id": "works|v2:e6p001:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p001:riddle#9", "raw": "No. \n\nThe sentence attempts to use \"math\" to"}
+{"call_id": "works|v2:e6p001:oneliner#0", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v2:e6p001:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p001:oneliner#2", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v2:e6p001:oneliner#3", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p001:oneliner#4", "raw": "Yes, the sentence is a successful pun. It uses the"}
+{"call_id": "works|v2:e6p001:oneliner#5", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p001:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p001:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p001:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p001:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p002:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p002:riddle#1", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v2:e6p002:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p002:riddle#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p002:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p002:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p002:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p002:riddle#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p002:riddle#8", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|v2:e6p002:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p002:oneliner#0", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p002:oneliner#1", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p002:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p002:oneliner#3", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p002:oneliner#4", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p002:oneliner#5", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v2:e6p002:oneliner#6", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p002:oneliner#7", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p002:oneliner#8", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p002:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:oneliner#0", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|v2:e6p003:oneliner#1", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p003:oneliner#2", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p003:oneliner#3", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p003:oneliner#4", "raw": "No, this sentence is not a successful pun. A successful"}
+{"call_id": "works|v2:e6p003:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:oneliner#6", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p003:oneliner#7", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p003:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p003:oneliner#9", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p004:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p004:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p004:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p004:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p004:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p004:oneliner#0", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p004:oneliner#1", "raw": "No, this sentence is not a successful pun. A successful"}
+{"call_id": "works|v2:e6p004:oneliner#2", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p004:oneliner#3", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p004:oneliner#4", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p004:oneliner#5", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p004:oneliner#6", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v2:e6p004:oneliner#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p004:oneliner#8", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p004:oneliner#9", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p005:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:riddle#4", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|v2:e6p005:riddle#5", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|v2:e6p005:riddle#6", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|v2:e6p005:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:oneliner#6", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p005:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p005:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:riddle#1", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p006:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:riddle#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p006:riddle#6", "raw": "No. \n\nThe sentence attempts to use \"spy\" to"}
+{"call_id": "works|v2:e6p006:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:riddle#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p006:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:oneliner#1", "raw": "No. \n\nThe sentence attempts to use \"spy\" to"}
+{"call_id": "works|v2:e6p006:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:oneliner#3", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p006:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:oneliner#5", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p006:oneliner#6", "raw": "Yes, the sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p006:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p007:riddle#0", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p007:riddle#1", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|v2:e6p007:riddle#2", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p007:riddle#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p007:riddle#4", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p007:riddle#5", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p007:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p007:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p007:riddle#8", "raw": "No. \n\nThe sentence attempts to create a pun by suggesting"}
+{"call_id": "works|v2:e6p007:riddle#9", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p007:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p007:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p007:oneliner#2", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p007:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p007:oneliner#4", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v2:e6p007:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p007:oneliner#6", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p007:oneliner#7", "raw": "No. \n\nThe sentence attempts to use \"liar\""}
+{"call_id": "works|v2:e6p007:oneliner#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p007:oneliner#9", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p008:riddle#0", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p008:riddle#1", "raw": "No. The sentence is not a successful pun because it does"}
+{"call_id": "works|v2:e6p008:riddle#2", "raw": "No. \n\nThe sentence attempts to use \"seat\" to"}
+{"call_id": "works|v2:e6p008:riddle#3", "raw": "No. The sentence is not a successful pun because \"seat"}
+{"call_id": "works|v2:e6p008:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p008:riddle#5", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|v2:e6p008:riddle#6", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v2:e6p008:riddle#7", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v2:e6p008:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p008:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p008:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p008:oneliner#1", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p008:oneliner#2", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|v2:e6p008:oneliner#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p008:oneliner#4", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p008:oneliner#5", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p008:oneliner#6", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v2:e6p008:oneliner#7", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p008:oneliner#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p008:oneliner#9", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v2:e6p009:riddle#0", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v2:e6p009:riddle#1", "raw": "No. The sentence is not a successful pun because \"salt"}
+{"call_id": "works|v2:e6p009:riddle#2", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v2:e6p009:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:riddle#5", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v2:e6p009:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:riddle#8", "raw": "No. \n\nThe sentence attempts to use \"salt\" to"}
+{"call_id": "works|v2:e6p009:riddle#9", "raw": "No. The sentence does not successfully create a pun because \""}
+{"call_id": "works|v2:e6p009:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v2:e6p009:oneliner#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v2:e6p009:oneliner#9", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p000:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p000:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p000:riddle#2", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p000:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p000:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p000:riddle#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p000:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p000:riddle#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p000:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p000:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p000:oneliner#0", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v3:e6p000:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p000:oneliner#2", "raw": "No. \n\nThe sentence attempts to use \"vase\""}
+{"call_id": "works|v3:e6p000:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p000:oneliner#4", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p000:oneliner#5", "raw": "No. \n\nThe sentence attempts to use \"vase\""}
+{"call_id": "works|v3:e6p000:oneliner#6", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p000:oneliner#7", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v3:e6p000:oneliner#8", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v3:e6p000:oneliner#9", "raw": "No. \n\nThe sentence attempts to use \"vase\""}
+{"call_id": "works|v3:e6p001:riddle#0", "raw": "No, the sentence is not a successful pun. A successful"}
+{"call_id": "works|v3:e6p001:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p001:riddle#2", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p001:riddle#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p001:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p001:riddle#5", "raw": "No. The sentence is not a successful pun because \"scale"}
+{"call_id": "works|v3:e6p001:riddle#6", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p001:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p001:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p001:riddle#9", "raw": "No, the sentence is not a successful pun. While it"}
+{"call_id": "works|v3:e6p001:oneliner#0", "raw": "No, this sentence is not a successful pun. A successful"}
+{"call_id": "works|v3:e6p001:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p001:oneliner#2", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p001:oneliner#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p001:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p001:oneliner#5", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v3:e6p001:oneliner#6", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p001:oneliner#7", "raw": "No, the sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p001:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p001:oneliner#9", "raw": "No, this sentence is not a successful pun. A successful"}
+{"call_id": "works|v3:e6p002:riddle#0", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v3:e6p002:riddle#1", "raw": "No. The sentence is not a successful pun because \"ha"}
+{"call_id": "works|v3:e6p002:riddle#2", "raw": "No. The sentence is not a successful pun because \"habit"}
+{"call_id": "works|v3:e6p002:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p002:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p002:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p002:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p002:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p002:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p002:riddle#9", "raw": "No. The sentence is not a successful pun because \"ha"}
+{"call_id": "works|v3:e6p002:oneliner#0", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p002:oneliner#1", "raw": "Yes, the sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p002:oneliner#2", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p002:oneliner#3", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p002:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p002:oneliner#5", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p002:oneliner#6", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v3:e6p002:oneliner#7", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v3:e6p002:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p002:oneliner#9", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p003:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p003:riddle#1", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p003:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p003:riddle#3", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v3:e6p003:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p003:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p003:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p003:riddle#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p003:riddle#8", "raw": "No. \n\nThe sentence attempts to use \"divine\""}
+{"call_id": "works|v3:e6p003:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p003:oneliner#0", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p003:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p003:oneliner#2", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p003:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p003:oneliner#4", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p003:oneliner#5", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p003:oneliner#6", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p003:oneliner#7", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p003:oneliner#8", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p003:oneliner#9", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p004:riddle#0", "raw": "No. \n\nThe sentence attempts to use \"inhibit\""}
+{"call_id": "works|v3:e6p004:riddle#1", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|v3:e6p004:riddle#2", "raw": "No. \n\nThe sentence attempts to use \"inhibit\""}
+{"call_id": "works|v3:e6p004:riddle#3", "raw": "No, this sentence is not a successful pun. A successful"}
+{"call_id": "works|v3:e6p004:riddle#4", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p004:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p004:riddle#6", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p004:oneliner#0", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p004:oneliner#1", "raw": "No, the sentence is not a successful pun. While it"}
+{"call_id": "works|v3:e6p004:oneliner#2", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p004:oneliner#3", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v3:e6p004:oneliner#4", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v3:e6p004:oneliner#5", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p004:oneliner#6", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p004:oneliner#7", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p004:oneliner#8", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p004:oneliner#9", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p005:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p005:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p005:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p005:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p005:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p005:riddle#5", "raw": "No. \n\nThe sentence attempts to use \"cork\""}
+{"call_id": "works|v3:e6p005:riddle#6", "raw": "No. \n\nThe sentence \"What unit stops wine at the"}
+{"call_id": "works|v3:e6p005:riddle#7", "raw": "No. The sentence is not a successful pun because \"c"}
+{"call_id": "works|v3:e6p005:riddle#8", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|v3:e6p005:riddle#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p005:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p005:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p005:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p005:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p005:oneliner#4", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p005:oneliner#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p005:oneliner#6", "raw": "No. \n\nThe sentence attempts to use \"cork\""}
+{"call_id": "works|v3:e6p005:oneliner#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p005:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p005:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p006:riddle#0", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p006:riddle#1", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v3:e6p006:riddle#2", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v3:e6p006:riddle#3", "raw": "No. \n\nThe sentence attempts to use \"spy\" to"}
+{"call_id": "works|v3:e6p006:riddle#4", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p006:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p006:riddle#6", "raw": "No. The sentence does not successfully create a pun because the"}
+{"call_id": "works|v3:e6p006:riddle#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p006:riddle#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p006:riddle#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p006:oneliner#0", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p006:oneliner#1", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v3:e6p006:oneliner#2", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p006:oneliner#3", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p006:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p006:oneliner#5", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|v3:e6p006:oneliner#6", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p006:oneliner#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p006:oneliner#8", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p006:oneliner#9", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p007:riddle#0", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p007:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p007:riddle#2", "raw": "No. \n\nThe sentence attempts to use \"liar\""}
+{"call_id": "works|v3:e6p007:riddle#3", "raw": "No, this sentence is not a successful pun. A successful"}
+{"call_id": "works|v3:e6p007:riddle#4", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p007:riddle#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p007:riddle#6", "raw": "No. \n\nThe sentence attempts to use \"liar\""}
+{"call_id": "works|v3:e6p007:riddle#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p007:riddle#8", "raw": "No. The sentence is not a successful pun because \"li"}
+{"call_id": "works|v3:e6p007:riddle#9", "raw": "No. \n\nThe sentence attempts to use \"liar\""}
+{"call_id": "works|v3:e6p007:oneliner#0", "raw": "No, the sentence is not a successful pun. A successful"}
+{"call_id": "works|v3:e6p007:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p007:oneliner#2", "raw": "No. \n\nThe sentence attempts to use \"liar\""}
+{"call_id": "works|v3:e6p007:oneliner#3", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p007:oneliner#4", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p007:oneliner#5", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p007:oneliner#6", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p007:oneliner#7", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|v3:e6p007:oneliner#8", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|v3:e6p007:oneliner#9", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p008:riddle#0", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:riddle#1", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:riddle#2", "raw": "No. The sentence is not a successful pun because \"seat"}
+{"call_id": "works|v3:e6p008:riddle#3", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v3:e6p008:riddle#4", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:riddle#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:riddle#6", "raw": "No. The sentence is not a successful pun because \"seat"}
+{"call_id": "works|v3:e6p008:riddle#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:riddle#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:riddle#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:oneliner#0", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:oneliner#1", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:oneliner#2", "raw": "No, this sentence is not a successful pun. A successful"}
+{"call_id": "works|v3:e6p008:oneliner#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:oneliner#4", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:oneliner#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p008:oneliner#6", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|v3:e6p008:oneliner#7", "raw": "No. The sentence is not a successful pun because \"seat"}
+{"call_id": "works|v3:e6p008:oneliner#8", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|v3:e6p008:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p009:riddle#0", "raw": "No. \n\nThe sentence attempts to use \"salt\" as"}
+{"call_id": "works|v3:e6p009:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p009:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p009:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p009:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|v3:e6p009:riddle#5", "raw": "No. The sentence does not successfully create a pun because the"}
+{"call_id": "works|v3:e6p009:riddle#6", "raw": "No. \n\nThe sentence attempts to use \"salt\" as"}
+{"call_id": "works|v3:e6p009:riddle#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p009:riddle#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|v3:e6p009:riddle#9", "raw": "No. The sentence is not a successful pun because \"fl"}
+{"call_id": "works|v3:e6p009:oneliner#0", "raw": "No, this sentence is not a successful pun. While it"}
+{"call_id": "works|v3:e6p009:oneliner#1", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p009:oneliner#2", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p009:oneliner#3", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|v3:e6p009:oneliner#4", "raw": "No, this sentence is not a successful pun. While it"}
