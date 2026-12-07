@@ -1,0 +1,33 @@
+{
+  "all": {
+    "n": 40,
+    "ties": 0,
+    "decided": 40,
+    "v3": 19,
+    "v2": 21,
+    "share_v3": 0.475,
+    "p_two_sided": 0.8746293123804207
+  },
+  "by_format": {
+    "oneliner": {
+      "n": 20,
+      "ties": 0,
+      "decided": 20,
+      "v3": 6,
+      "v2": 14,
+      "share_v3": 0.3,
+      "p_two_sided": 0.11531829833984375
+    },
+    "riddle": {
+      "n": 20,
+      "ties": 0,
+      "decided": 20,
+      "v3": 13,
+      "v2": 7,
+      "share_v3": 0.65,
+      "p_two_sided": 0.26317596435546875
+    }
+  },
+  "share_min": 0.6,
+  "use_v3": false
+}
