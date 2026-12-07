@@ -4,7 +4,7 @@
 - **B. E5 파일럿 1 (v1 단일 프롬프트)**: 끝 (2026-11-13, `results/e5/pilot/`). 생성기가 말장난을 못 만들어 v2로 고쳤다.
 - **C. E5 파일럿 2 (v2 세 단계 생성)**: 끝. 이후 파일럿 3~7과 본 실행까지 끝났다(`PREREG_E5.md` 7절).
 - **D. E6 채점기 판정**: 끝 (2026-12-02, 확인에서 실패, `docs/E6_DESIGN.md` 2.4).
-- **E. E6 생성 파일럿 (v2 vs v3)**: **지금 돌릴 것.** 설계 `docs/E6_DESIGN.md` 3·4절. 아래 맨 끝 절.
+- **E. E6 생성 파일럿 (v2 vs v3)**: 1회차 끝(통과 못 함). **지금 돌릴 것: 2회차 (`--round 2`).** 설계 `docs/E6_DESIGN.md` 3·4절. 아래 맨 끝 절.
 
 ## 0. 준비물
 
@@ -242,3 +242,16 @@ python -X utf8 experiments/e6_pilot.py judge
   `results/e6/pilot/judge_phi-4-4bit/`. 끊겨도 다시 실행하면 끝난 시도는 다시 부르지 않는다.
 - 세 폴더를 커밋해서 올린다. **연구자는 후보 목록(candidates.csv, attempts.jsonl)과 판정 결과를 열지 않는다.** 평가지는 원래 PC에서
   `e6_pilot.py sheet`로 만든다.
+
+### E-2 — 2회차 (2026-12-07)
+
+1회차와 같은 명령에 `--round 2`를 붙인다. 출력 폴더 끝에 `-r2`가 붙고, 1회차 결과는 그대로 남는다.
+
+```bash
+git pull
+python -X utf8 experiments/e6_generate.py --split pilot --method v2 --round 2 --model allenai/OLMo-2-0325-32B-Instruct --load-4bit
+python -X utf8 experiments/e6_generate.py --split pilot --method v3 --round 2 --model allenai/OLMo-2-0325-32B-Instruct --load-4bit
+python -X utf8 experiments/e6_pilot.py judge --round 2
+```
+
+세 폴더(`v2/...-4bit-r2`, `v3/...-4bit-r2`, `judge_phi-4-4bit-r2`)를 커밋해서 올린다. 연구자는 후보 목록과 판정 결과를 열지 않는다.

@@ -9,7 +9,14 @@
   w_p 쪽 단어가 모두 걸러지면 그 시도는 S0 실패다.
 
 칸마다 시도 k = 0, 1, … (S1 최대 60회)를 규칙 통과 후보 10개가 찰 때까지. 끝난 시도는 기록에서 읽고 다시 부르지 않는다.
-시드: stable_seed("e6", split, method, 단계, 칸, k, …).
+시드: stable_seed("e6", split, method, 단계, 칸, k, …). 2회차부터는 끝에 "r<회차>"를 붙여 새 시드로 만든다.
+
+파일럿 회차 (docs/E6_DESIGN.md 4절)
+  1  s0_scene.txt, s1_*_scene.txt
+  2  S0을 "w_a를 자연스럽게 말할 상황 + w_p 쪽 작은 요소 하나"로 바꿈(s0_scene_r2.txt). 한 줄형 S1을 18단어 미만으로 줄임
+     (s1_oneliner_scene_r2.txt, 코드로도 검사). 수수께끼형 S1은 1회차와 같다. v2는 바꾸지 않고 새 시드로 다시 만든다
+     (연구자가 1회차 v2 문장을 알아보지 않게).
+  폴더 이름 끝에 -r<회차>를 붙인다(1회차는 붙이지 않음).
 
 사용 (GPU): python -X utf8 experiments/e6_generate.py --split pilot --method v3 --model allenai/OLMo-2-0325-32B-Instruct --load-4bit
       (CPU 시험) --backend ollama --model qwen3.5:4b --think false --limit 2 --max-s1 4
@@ -41,7 +48,10 @@ E6_DIR = ROOT / "e6"
 PROMPTS = E6_DIR / "prompts"
 SAMPLES = E6_DIR / "samples.json"
 S0_DECODE = dict(temperature=0.9, top_p=0.95, max_new_tokens=100)
-S0_NAMES = ("s0_scene", "s1_riddle_scene", "s1_oneliner_scene")
+S0_NAMES = ("s0_scene", "s1_riddle_scene", "s1_oneliner_scene", "s0_scene_r2", "s1_oneliner_scene_r2")
+ROUND_PROMPTS = {1: dict(s0="s0_scene", riddle="s1_riddle_scene", oneliner="s1_oneliner_scene"),
+                 2: dict(s0="s0_scene_r2", riddle="s1_riddle_scene", oneliner="s1_oneliner_scene_r2")}
+ONELINER_MAX_V3 = {1: None, 2: 17}  # 한 줄형 S1 문장 단어 수 상한 (2회차: 18단어 미만)
 GLOSS_RUN = 4
 
 
@@ -94,28 +104,33 @@ def gloss_copy(text: str, *glosses) -> bool:
     return False
 
 
-def run_attempt(gen, split, method, c, k, seen) -> dict:
+def run_attempt(gen, split, method, c, k, seen, rnd: int = 1) -> dict:
     w_p, w_a, fmt = c["w_p"], c["w_a"], c["format"]
     t0 = time.time()
-    rec = dict(cell=c["cell"], pair_id=c["pair_id"], format=fmt, k=k, method=method)
+    rec = dict(cell=c["cell"], pair_id=c["pair_id"], format=fmt, k=k, method=method, round=rnd)
+    rs = () if rnd == 1 else (f"r{rnd}",)
+    pr = ROUND_PROMPTS[rnd]
     hints = list(c.get("hints") or [])
     if method == "v3":
-        seed0 = stable_seed("e6", split, method, "S0", c["cell"], k)
-        raw0 = gen.chat(e6_prompt("s0_scene", w_p=w_p, g_p=c["gloss_p"], w_a=w_a, g_a=c["gloss_a"]), seed=seed0, system=None,
+        seed0 = stable_seed("e6", split, method, "S0", c["cell"], k, *rs)
+        raw0 = gen.chat(e6_prompt(pr["s0"], w_p=w_p, g_p=c["gloss_p"], w_a=w_a, g_a=c["gloss_a"]), seed=seed0, system=None,
                         **S0_DECODE)
         ck0 = s0_check(raw0, w_p, w_a)
         rec.update(seed_s0=seed0, s0_raw=raw0, s0_ok=ck0["ok"], s0_reasons=ck0["reasons"], scene=ck0["scene"], p_words=ck0["p_words"])
         if not ck0["ok"]:
             return dict(rec, fail_stage="S0", final_ok=False, sec=round(time.time() - t0, 1))
         hints = ck0["p_words"] + [h for h in hints if h.lower() not in {x.lower() for x in ck0["p_words"]}]
-        p1 = e6_prompt(f"s1_{fmt}_scene", scene=ck0["scene"], w_a=w_a, g_a=c["gloss_a"])
+        p1 = e6_prompt(pr[fmt], scene=ck0["scene"], w_a=w_a, g_a=c["gloss_a"])
     else:
         p1 = prompt_s1(c)
-    seed1 = stable_seed("e6", split, method, "S1", c["cell"], k)
+    seed1 = stable_seed("e6", split, method, "S1", c["cell"], k, *rs)
     raw1 = gen.chat(p1, seed=seed1, system=None, **S1_DECODE)
     ck1 = s1_check(raw1, w_a, fmt)
     if ck1["ok"] and c.get("pos_set_p") and not pos_fits(ck1["parts"]["text"], w_a, c["pos_set_p"]):
         ck1 = dict(ck1, ok=False, reasons=ck1["reasons"] + ["pos_mismatch"])
+    cap = ONELINER_MAX_V3[rnd]
+    if ck1["ok"] and method == "v3" and fmt == "oneliner" and cap and len(words(ck1["parts"]["text"])) > cap:
+        ck1 = dict(ck1, ok=False, reasons=ck1["reasons"] + ["s1_long"])
     rec.update(seed_s1=seed1, s1_raw=raw1, s1_ok=ck1["ok"], s1_reasons=ck1["reasons"], s1_text=(ck1["parts"] or {}).get("text"))
     if not ck1["ok"]:
         return dict(rec, fail_stage="S1", final_ok=False, sec=round(time.time() - t0, 1))
@@ -124,7 +139,7 @@ def run_attempt(gen, split, method, c, k, seen) -> dict:
     c3 = dict(c, hints=hints[:5])
     tries, ck3 = [], None
     for t in range(S3_TRIES):
-        seed3 = stable_seed("e6", split, method, "S3", c["cell"], k, t)
+        seed3 = stable_seed("e6", split, method, "S3", c["cell"], k, t, *rs)
         raw3 = gen.chat(prompt_s3(c3, s2), seed=seed3, system=None, **S3_DECODE)
         ck3 = s3_check(raw3, s2, w_p, w_a, fmt, c3["hints"])
         tries.append(dict(t=t, seed=seed3, raw=raw3, ok=ck3["ok"], reasons=ck3["reasons"], edited=ck3["edited"],
@@ -155,14 +170,18 @@ def main():
     ap.add_argument("--think", default=None, choices=["true", "false"])
     ap.add_argument("--limit", type=int, default=None, help="앞의 칸 몇 개만 (시험용, 폴더에 -limitN)")
     ap.add_argument("--max-s1", type=int, default=MAX_S1, help="칸당 S1 최대 횟수 (시험용으로만 줄임)")
+    ap.add_argument("--round", type=int, default=1, choices=sorted(ROUND_PROMPTS), help="파일럿 회차 (4절)")
     a = ap.parse_args()
     C = cells(a.split)[: a.limit]
-    tag = tag_of(a.model) + ("-4bit" if a.load_4bit else "") + (f"-limit{a.limit}" if a.limit else "")
+    tag = (tag_of(a.model) + ("-4bit" if a.load_4bit else "") + (f"-r{a.round}" if a.round > 1 else "")
+           + (f"-limit{a.limit}" if a.limit else ""))
     out = RESULTS / "e6" / a.split / a.method / tag
     out.mkdir(parents=True, exist_ok=True)
     gen = Generator(a.backend, a.model, a.device, think=None if a.think is None else a.think == "true", load_4bit=a.load_4bit)
     dump(out / "config.json", dict(
-        split=a.split, method=a.method, generator=gen.info, n_cells=len(C), limit=a.limit, n_cand=N_CAND, max_s1=a.max_s1,
+        split=a.split, method=a.method, round=a.round, round_prompts=ROUND_PROMPTS[a.round] if a.method == "v3" else None,
+        oneliner_max_v3=ONELINER_MAX_V3[a.round] if a.method == "v3" else None,
+        generator=gen.info, n_cells=len(C), limit=a.limit, n_cand=N_CAND, max_s1=a.max_s1,
         s0_decode=S0_DECODE if a.method == "v3" else None, s1_decode=S1_DECODE, s3_decode=S3_DECODE, s3_tries=S3_TRIES,
         s1_pos_check=True, gloss_copy_run=GLOSS_RUN, prompts_sha256=dict(v2=prompt_hashes(), e6=e6_prompt_hashes()),
         samples_sha256=hashlib.sha256(SAMPLES.read_bytes().replace(b"\r\n", b"\n")).hexdigest(), git=git_state(), argv=sys.argv))
@@ -175,7 +194,7 @@ def main():
             key = f"{c['cell']}|k{k}"
             rec = att.rec.get(key)
             if rec is None:
-                rec = dict(run_attempt(gen, a.split, a.method, c, k, seen), key=key)
+                rec = dict(run_attempt(gen, a.split, a.method, c, k, seen, a.round), key=key)
                 att.add(rec)
             if rec["final_ok"]:
                 seen.add(norm_dup(rec["final_text"]))

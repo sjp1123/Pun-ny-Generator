@@ -7,7 +7,7 @@
   judge  [GPU] phi-4(NF4) works_pair를 두 방식의 모든 후보에 묻는다(보조) → results/e6/pilot/judge_<판정기>/answers.csv, calls.jsonl
   phi    judge 결과 요약: 방식별 성립과 칸별 차이(v3 − v2), 쌍 묶음 재표집 95% 구간 → results/e6/pilot/judge_<판정기>/summary.json
 
-사용: python -X utf8 experiments/e6_pilot.py sheet
+사용: python -X utf8 experiments/e6_pilot.py sheet            (2회차는 모든 명령에 --round 2)
       python -X utf8 experiments/e6_pilot.py judge          (GPU)
       python -X utf8 experiments/e6_pilot.py score
       python -X utf8 experiments/e6_pilot.py phi
@@ -42,6 +42,10 @@ GUIDE = """E6 파일럿 A/B 평가 방법
 """
 
 
+def rsuf(a) -> str:
+    return "" if a.round == 1 else f"-r{a.round}"
+
+
 def pairs() -> dict:
     return {p["pair_id"]: p for p in json.loads(SAMPLES.read_text(encoding="utf-8"))["pilot"]}
 
@@ -52,7 +56,7 @@ def load(method: str, gen: str) -> pd.DataFrame:
 
 def sheet(a):
     V2, V3 = load("v2", a.gen), load("v3", a.gen)
-    rng = np.random.default_rng(stable_seed("e6", "pilot_ab"))
+    rng = np.random.default_rng(stable_seed("e6", "pilot_ab", *(() if a.round == 1 else (f"r{a.round}",))))
     gl = pairs()
     rows, key, n = [], [], 0
     cells_ = sorted(set(V2.cell) | set(V3.cell))
@@ -110,7 +114,7 @@ def judge(a):
     from judge_validate import Judge, yes_no
     T = pd.concat([load("v2", a.gen), load("v3", a.gen)], ignore_index=True)
     tag = tag_of(a.judge) + ("" if a.no_4bit else "-4bit")
-    out = PILOT / f"judge_{tag}"
+    out = PILOT / f"judge_{tag}{rsuf(a)}"
     out.mkdir(parents=True, exist_ok=True)
     tmpl = WORKS_PAIR.read_text(encoding="utf-8").replace("\r\n", "\n").rstrip("\n")
     J = Judge(lambda: Generator(a.backend, a.judge, a.device, load_4bit=not a.no_4bit), out / "calls.jsonl")
@@ -126,7 +130,7 @@ def judge(a):
 
 
 def phi(a):
-    out = PILOT / f"judge_{a.judge_tag}"
+    out = PILOT / f"judge_{a.judge_tag}{rsuf(a)}"
     A = pd.read_csv(out / "answers.csv")
     A["w"] = A.works.map(lambda v: 1.0 if str(v) == "True" else 0.0 if str(v) == "False" else np.nan).fillna(0.0)
     by_m = A.groupby("method").w.agg(["size", "mean"]).to_dict("index")
@@ -151,7 +155,9 @@ def main():
     ap.add_argument("--judge-tag", default="phi-4-4bit")
     ap.add_argument("--no-4bit", action="store_true")
     ap.add_argument("--device", default=None)
+    ap.add_argument("--round", type=int, default=1, help="파일럿 회차. 2 이상이면 생성기 폴더·평가지·판정 폴더 끝에 -r<회차>")
     a = ap.parse_args()
+    a.gen = a.gen + rsuf(a)
     {"sheet": sheet, "score": score, "judge": judge, "phi": phi}[a.cmd](a)
 
 
