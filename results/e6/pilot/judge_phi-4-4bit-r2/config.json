@@ -1,0 +1,27 @@
+{
+  "judge": {
+    "backend": "hf",
+    "model": "microsoft/phi-4",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+    "quantization": "bitsandbytes nf4 (4bit)",
+    "transformers": "5.22.2",
+    "torch": "2.15.0+cu132"
+  },
+  "gen": "olmo-2-0325-32b-instruct-4bit-r2",
+  "temperature": 0.0,
+  "prompt": "e5/judge_val/prompts/works_pair.txt",
+  "n": 391,
+  "seed": 20261112,
+  "git": {
+    "commit": "37637de00471eaa517d2f0db567105dfa1628be1",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e6_pilot.py",
+    "judge",
+    "--round",
+    "2"
+  ]
+}

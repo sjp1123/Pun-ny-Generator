@@ -1,0 +1,75 @@
+{
+  "split": "pilot",
+  "method": "v2",
+  "round": 2,
+  "round_prompts": null,
+  "oneliner_max_v3": null,
+  "generator": {
+    "backend": "hf",
+    "model": "allenai/OLMo-2-0325-32B-Instruct",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "revision": "6be039a1d9a088cf7f1b835cf1f570d0eac956f8",
+    "quantization": "bitsandbytes nf4 (4bit)",
+    "transformers": "5.22.2",
+    "torch": "2.15.0+cu132"
+  },
+  "n_cells": 20,
+  "limit": null,
+  "n_cand": 10,
+  "max_s1": 60,
+  "s0_decode": null,
+  "s1_decode": {
+    "temperature": 0.9,
+    "top_p": 0.95,
+    "max_new_tokens": 60
+  },
+  "s3_decode": {
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "max_new_tokens": 60
+  },
+  "s3_tries": 2,
+  "s1_pos_check": true,
+  "gloss_copy_run": 4,
+  "prompts_sha256": {
+    "v2": {
+      "s1_riddle": "bd224dac6979fa29a92209c74cc660f631bd63f4332f5d4972a0fb47f94ffbf0",
+      "s1_oneliner": "3f917e2c95e390cd4842874d8f5b02789a2872a034b50e119cc5f7c482f1d04d",
+      "s3_riddle": "964de3201588086f53fafb419408ec356939e10387ab3d03964d9af40bc1832b",
+      "s3_oneliner": "b99296396c6e6e6f13bbac3b85099f2f66d45b1a126f7353386d4208dd78fdc6",
+      "s4_riddle": "1868c4ae3b4c619aef65ce70785146c67a2aceec09a7db523d025ca7f64bd3ce",
+      "s4_oneliner": "62920935b4273eb9bd4315b06d7b7fbc48984fa2ff5979698a753151d7d2d795",
+      "b1_single": "6379893bf9cd1b8e0131fc70519ef34ca24d18d3fd9b4b95fe5a883f8fb7bd58",
+      "b0_free": "4000b94b62732a44cfe3da1906a55ecfde287d5e024f693bf13cefab96fa3eb8",
+      "pick": "4e0aa97c182c72b41170979f22fb8ba11c14a888cec34670a5335d05a0cdc359",
+      "judge_success": "4fb80b6f21d24d51bebd5e573a9d3797321bf8ad2c6115c8455cee272d1c3a3a",
+      "judge_works": "10e2cb6844fdb420796f15dff240123e571d0376cd7af3bf82c8ec2ed907c305",
+      "judge_funny": "870dd9000e523f9058afb2b34ab02b9a1f342274b52f234e48c15b3dfc441bb4"
+    },
+    "e6": {
+      "s0_scene": "5d28142fd236066bdc956608417aa2156f6873a81427a7ccc279be30382b7ed3",
+      "s1_riddle_scene": "2488a74972ed57454cf36efe2859b079b5ae54b8cb11bad74c65e2ea509e3076",
+      "s1_oneliner_scene": "39dcedf7aef5d07b2b0bbd19b67c7210bb2e89abf51aed124ff5c82659ac6c52",
+      "s0_scene_r2": "ec9caeee1cda825800953691855765bba150a6d79d5d7f00d0b68ee5ec644aa1",
+      "s1_oneliner_scene_r2": "4cf9b51c7fdd8a6f4e91b57be1eb6ebea2e8b0419de6e31fd58ea83adef1804b"
+    }
+  },
+  "samples_sha256": "ce5fbc7dae867128f7ad2e46cadac1e58116bab07aff899594fb686085d1f325",
+  "git": {
+    "commit": "37637de00471eaa517d2f0db567105dfa1628be1",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e6_generate.py",
+    "--split",
+    "pilot",
+    "--method",
+    "v2",
+    "--round",
+    "2",
+    "--model",
+    "allenai/OLMo-2-0325-32B-Instruct",
+    "--load-4bit"
+  ]
+}
