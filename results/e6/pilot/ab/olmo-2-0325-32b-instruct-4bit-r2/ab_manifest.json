@@ -1,0 +1,8 @@
+{
+ "received": "2026-12-07",
+ "round": 2,
+ "sheet_sha256": "77f49b9788b383edd01401f1fef4002e55698658e925d7fde741127fdca69ff1",
+ "last_saved_by_rater": "2026-12-07T14:13:58",
+ "key_sha256": "08bc1f10a1e3038299bd12ca17d804bbf9aad5b6110b707208f7149b0f71803a",
+ "note": "연구자 블라인드 A/B 답(2회차). 답을 받을 때까지 열쇠와 phi-4 판정 결과는 열지 않았다. 개발 판단에만 쓴다(E6_DESIGN 4.2)."
+}
