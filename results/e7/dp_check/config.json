@@ -1,0 +1,19 @@
+{
+  "model": "pythia-1.4b",
+  "device": "cuda",
+  "neutral": "This is a sentence.",
+  "formula": "src/e7.py delta_p, docs/E7_DESIGN.md 7.7",
+  "criteria": {
+    "a_min": 0.6,
+    "c_min": 0.58
+  },
+  "test_run": false,
+  "seed": 20261112,
+  "git": {
+    "commit": "37e2a8646a6d05256174b4d0e0eaabf203d41483",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e7_dp_check.py"
+  ]
+}
