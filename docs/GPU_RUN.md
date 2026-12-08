@@ -255,3 +255,17 @@ python -X utf8 experiments/e6_pilot.py judge --round 2
 ```
 
 세 폴더(`v2/...-4bit-r2`, `v3/...-4bit-r2`, `judge_phi-4-4bit-r2`)를 커밋해서 올린다. 연구자는 후보 목록과 판정 결과를 열지 않는다.
+
+## F — E7 Δ_p 검증 (docs/E7_DESIGN.md 8.2, 한 번만)
+
+E5 본 실행에서 연구자가 평가한 P 문장 268개에 Δ_p를 재고, 미리 정한 기준으로 통과 여부를 본다. 청자 모델(Pythia-1.4B-deduped)만
+쓰므로 몇 분이면 끝난다. 식(`src/e7.py`)과 기준은 이 명령을 돌리기 전에 커밋되어 있다.
+
+```bash
+git pull
+python -X utf8 -m pytest -q tests/test_e7.py
+python -X utf8 experiments/e7_dp_check.py
+```
+
+- 출력: `results/e7/dp_check/` (`metrics.json`, `rows.csv`, `config.json`). 커밋해서 올린다.
+- 한 번만 돌린다. 결과를 보고 식이나 기준을 바꿔 다시 재지 않는다(8.2).
