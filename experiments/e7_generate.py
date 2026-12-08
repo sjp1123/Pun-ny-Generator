@@ -102,21 +102,30 @@ def frames(a):
                 ok, bad = e7.parse_frames(raw, p["w_a"], p["w_p"])
                 r = dict(key=key, pair_id=p["pair_id"], t=t, seed=seed, raw=raw, valid=ok, rejected=bad)
                 log.add(r)
-            good += [f for f in r["valid"] if f.lower() not in {g.lower() for g in good}]
+            good = frame_list(log, p)
             if len(good) >= e7.MIN_FRAMES_RETRY:
                 break
         print(f"{p['pair_id']} {p['w_a']}: 구절 {len(good)}개", flush=True)
     config(a, d["v4"], "frames", generator=(gen.info if gen else None), decode=F1_DECODE)
 
 
-def valid_frames(d, p) -> list[str]:
-    log = Log(d["v4"] / "frames.jsonl", key="key")
+def frame_list(log, p) -> list[str]:
+    """F1 유효 구절. 기록의 원문(raw)을 지금의 parse_frames로 다시 읽는다(기록의 valid는 쓰지 않는다: 2026-12-08에 파서가
+    {"phrases": [...]} 꼴을 읽지 못해 고쳤다). 7.2대로 t0의 유효 구절이 6개 미만일 때만 t1을 더한다."""
     good = []
     for t in range(2):
         r = log.rec.get(f"{p['pair_id']}|t{t}")
-        if r:
-            good += [f for f in r["valid"] if f.lower() not in {g.lower() for g in good}]
+        if r is None:
+            break
+        ok, _ = e7.parse_frames(r["raw"], p["w_a"], p["w_p"])
+        good += [f for f in ok if f.lower() not in {g.lower() for g in good}]
+        if len(good) >= e7.MIN_FRAMES_RETRY:
+            break
     return good
+
+
+def valid_frames(d, p) -> list[str]:
+    return frame_list(Log(d["v4"] / "frames.jsonl", key="key"), p)
 
 
 # ---------------------------------------------------------------- F2
@@ -132,7 +141,8 @@ def frame_gate(a):
             rows.append(dict(cand_id=f"{p['pair_id']}|f{i}", pair_id=p["pair_id"], frame_a=fa, frame_p=fp, start=s, end=e,
                              w_p=p["w_p"], w_a=p["w_a"], text=fp, source="F2",
                              pos_ok=bool(pos_fits(fa, p["w_a"], p.get("pos_set_p", "")))))
-    F = pd.DataFrame(rows)
+    F = pd.DataFrame(rows, columns=["cand_id", "pair_id", "frame_a", "frame_p", "start", "end", "w_p", "w_a", "text", "source", "pos_ok"])
+    F["pos_ok"] = F.pos_ok.astype(bool)
     X = pd.DataFrame()
     if len(F):
         its = e7_items(items_to_score, F[F.pos_ok])

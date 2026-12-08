@@ -107,7 +107,9 @@ def parse_frames(raw: str, w_a: str, w_p: str) -> tuple[list[str], list[dict]]:
     from e5 import extract_json
     from e5v2 import exact_re, lemma_of, words
     obj = extract_json(raw or "")
-    items = [str(x).strip() for x in obj] if isinstance(obj, list) else []
+    if isinstance(obj, dict):  # OLMo-2 32B는 {"phrases": [...]}처럼 객체로 감싸 낸다 (2026-12-08 파일럿 A에서 확인)
+        obj = next((v for v in obj.values() if isinstance(v, list)), None)
+    items = [str(x).strip() for x in obj if isinstance(x, (str, int, float))] if isinstance(obj, list) else []
     good, bad, seen = [], [], set()
     lem_a = lemma_of([w_a])[w_a.lower()]
     for f in items:
@@ -149,6 +151,8 @@ def front_of(frame_p: str, start: int) -> str:
 def parse_scene(raw: str) -> dict:
     from e5 import extract_json
     obj = extract_json(raw or "")
+    if isinstance(obj, dict) and "possible" not in obj:  # 한 겹 더 감싼 경우
+        obj = next((v for v in obj.values() if isinstance(v, dict) and "possible" in v), obj)
     if not isinstance(obj, dict) or "possible" not in obj:
         return dict(ok_parse=False, possible=None, situation="")
     pos = obj.get("possible")

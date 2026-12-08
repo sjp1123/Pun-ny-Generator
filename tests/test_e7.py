@@ -143,3 +143,11 @@ def test_v4_dp_split_uses_text_before_frame():
     s2 = t2.index("bread")
     sp2 = e7.split_v4(t2, s2, s2 + 5, "crawl into bread", len("crawl into "))
     assert sp2.prev == "After a long day the tired ant was ready to" and sp2.front == "crawl into"
+
+
+def test_f1_parse_accepts_wrapped_object():
+    """OLMo-2 32B는 {"phrases": [...]}로 감싸 낸다 (파일럿 A, 2026-12-08)."""
+    raw = '{"phrases": ["in debt", "pay off debt", "debt relief", "credit card debt"]}'
+    good, bad = e7.parse_frames(raw, "debt", "bet")
+    assert good == ["in debt", "pay off debt", "debt relief", "credit card debt"] and bad == []
+    assert e7.parse_scene('{"answer": {"possible": true, "situation": "A man returns all the money he lost."}}')["possible"] is True
