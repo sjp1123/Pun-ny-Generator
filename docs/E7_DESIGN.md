@@ -225,6 +225,12 @@
 2. 접사 파생 쌍을 뺀다. 한 단어가 다른 단어에 흔한 접사(`-er`, `-or`, `-y`, `-ly`, `-ed`, `-ing`, `-s`, `un-`, `re-`)를 붙인 꼴이면 뺀다(`lay → layer`). 코드가 고른 목록을 연구자가 한 번 훑어 확정한다. `TODO(연구자)`: 접사 목록 확정.
 3. 뜻풀이는 `e5.gloss_common`(SemCor 빈도 최대 뜻)을 쓴다. 빈도가 모두 0이면 뺀다(기존 규칙).
 4. 층은 sub·indel을 반씩 뽑는다. d0는 거의 다 썼다(E6 1절).
+5. **메타 단어 (2026-12-08 추가, 표본을 뽑기 전)**: 한 단어가 pun·joke·wordplay이면 뺀다. F5의 메타 검사(7.6)에 늘 걸려 후보가 나올 수 없다
+   (첫 시험 표본에 pun → pin이 뽑혀 알게 되었다).
+
+**구현과 표본 (2026-12-08)**: `experiments/e7_pairs.py` → `e7/samples.json`, 뺀 쌍과 이유는 `e7/f0_excluded.csv`.
+sub·indel 후보 2,819쌍에서 쓴 단어로 906쌍, F0로 371쌍(원형 아님 348, 접사 21, 메타 8, 겹침 있음)이 빠졌다.
+접사 규칙(2)은 끝을 그대로 붙이는 경우 외에 e 탈락(create → creator)과 끝 자음 겹침(run → runner)도 본다.
 
 **E6 시험 40쌍 (2026-12-08 결정, 연구자가 Claude에 맡김)**: E6 시험 40쌍을 그대로 쓰지 않는다. v4의 파일럿 20쌍과 시험 40쌍은 F0를 거친 뒤 `stable_seed("e7", "samples")`로 새로 뽑는다.
 - 이유: F0는 모든 v4 쌍에 같은 규칙으로 걸려야 한다. E6 시험 40쌍은 F0 없이 뽑혔고, 그중 3쌍(leaving → living, boring → bearing, cooling → schooling)이 원형 규칙에 걸려 손으로 바꿔야 한다. 손으로 바꾸면 표본 규칙이 둘이 된다.
@@ -262,6 +268,7 @@ Example (word "bed", meaning "a piece of furniture for sleeping"):
    - 이 두 조건이 He et al.의 "가까운 맥락은 w_a를 받친다"에 해당한다. "먼 맥락은 w_p를 받친다"는 F3의 장면이 맡는다.
 4. **순위**: π_→(w_a | frame_p)가 큰 순서로 최대 4개를 남긴다.
 5. **기록(판단에 쓰지 않음)**: frame_a의 infini-gram 빈도(OLMo-mix 색인, `e5_novelty`와 같은 API). 관용 정도의 참고값이다.
+   구현에서는 선택 사항이다(`frame_gate --freq`, 기본은 끔). GPU PC에서 네트워크가 막히면 조회마다 재시도로 오래 걸리기 때문이다.
 
 구절 관문을 통과한 구절이 하나도 없으면 그 쌍은 F3로 가지 않는다(`no_frame`).
 
@@ -472,6 +479,12 @@ GPU PC에서 커밋 37e2a86(dirty false), Pythia-1.4B-deduped(cuda)로 돌렸다
 
 `src/e5v2.py`의 바꿔 끼우기, a/an, `pos_fits`, `gloss_common`, 청자 채점 함수는 복사하지 말고 불러 쓴다.
 
+**구현 상태 (2026-12-08)**: `src/e7.py`, `experiments/e7_pairs.py`, `e7_generate.py`(하위 명령 frames, frame_gate, scenes, scene_dp,
+write, v2, score, report), `e7_pilot.py`(sheet, score, judge, phi), `e7_dp_check.py`, `tests/test_e7.py`(12개)를 만들었다.
+F6의 청자 채점은 `e7_score.py`를 따로 두지 않고 `e7_generate.py score`에 넣었다. v2 대조군은 `e6_generate.run_attempt`를
+시드 이름 "e7"과 메타 검사로 부른다(E6의 기본 동작은 그대로). CPU에서 작은 모델(qwen3.5:4b, pythia-160m)로 모든 단계가 끝까지
+도는 것을 확인했다. 시험 출력은 지웠다.
+
 ### 10.2 기록
 
 - `frames.jsonl`: 쌍마다 F1 원문, 유효 구절, F2 결과(바꾼 구절, 품사, 구절 관문, π_→(w_a), 빈도).
@@ -539,4 +552,5 @@ GPU PC에서 커밋 37e2a86(dirty false), Pythia-1.4B-deduped(cuda)로 돌렸다
 |---|---|
 | 2026-12-08 | 초안. v1~v3 회고와 v4 설계 (연구자) |
 | 2026-12-08 | 저장소에 넣으며 고침 (Claude, 연구자 결정 반영): 연구자 평가는 결과 수치로 쓰지 않고 phi-4를 주 측정으로(5·9.2·9.3·11.5절). E6 시험 40쌍을 쓰지 않고 F0 뒤 새로 뽑음(7.1). F3의 Δ_p_frame은 8.2 통과 뒤에만 거르개(7.4·8.2). 8.2에 −S_← 선행 노출과 칸 수·전체 AUC 보고를 더함. GPU 단계별 명령(7절 머리, 10.1). 쌍 분산 31%의 보정 전 값 주(3.3) |
+| 2026-12-08 | 구현. F0에 메타 단어 규칙 추가(7.1의 5), 빈도 기록은 선택(7.3의 5), F6은 `e7_generate.py score`(10.1) |
 | 2026-12-08 | 8.2 Δ_p 검증 결과: (a) 0.714 통과, (c) 0.562 미달 → 통과 못 함. V4-S 제외, F3의 Δ_p_frame은 기록만, Δ_p를 보조 측정으로도 쓰지 않음 |

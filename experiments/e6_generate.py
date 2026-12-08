@@ -104,7 +104,8 @@ def gloss_copy(text: str, *glosses) -> bool:
     return False
 
 
-def run_attempt(gen, split, method, c, k, seen, rnd: int = 1) -> dict:
+def run_attempt(gen, split, method, c, k, seen, rnd: int = 1, tag: str = "e6", meta: bool = False) -> dict:
+    """tag: 시드 이름 앞부분(E7의 v2 대조군은 "e7"). meta: 최종 검사에 메타 단어 검사를 더한다(E7 7.6). 기본값은 E6와 같다."""
     w_p, w_a, fmt = c["w_p"], c["w_a"], c["format"]
     t0 = time.time()
     rec = dict(cell=c["cell"], pair_id=c["pair_id"], format=fmt, k=k, method=method, round=rnd)
@@ -112,7 +113,7 @@ def run_attempt(gen, split, method, c, k, seen, rnd: int = 1) -> dict:
     pr = ROUND_PROMPTS[rnd]
     hints = list(c.get("hints") or [])
     if method == "v3":
-        seed0 = stable_seed("e6", split, method, "S0", c["cell"], k, *rs)
+        seed0 = stable_seed(tag, split, method, "S0", c["cell"], k, *rs)
         raw0 = gen.chat(e6_prompt(pr["s0"], w_p=w_p, g_p=c["gloss_p"], w_a=w_a, g_a=c["gloss_a"]), seed=seed0, system=None,
                         **S0_DECODE)
         ck0 = s0_check(raw0, w_p, w_a)
@@ -123,7 +124,7 @@ def run_attempt(gen, split, method, c, k, seen, rnd: int = 1) -> dict:
         p1 = e6_prompt(pr[fmt], scene=ck0["scene"], w_a=w_a, g_a=c["gloss_a"])
     else:
         p1 = prompt_s1(c)
-    seed1 = stable_seed("e6", split, method, "S1", c["cell"], k, *rs)
+    seed1 = stable_seed(tag, split, method, "S1", c["cell"], k, *rs)
     raw1 = gen.chat(p1, seed=seed1, system=None, **S1_DECODE)
     ck1 = s1_check(raw1, w_a, fmt)
     if ck1["ok"] and c.get("pos_set_p") and not pos_fits(ck1["parts"]["text"], w_a, c["pos_set_p"]):
@@ -139,7 +140,7 @@ def run_attempt(gen, split, method, c, k, seen, rnd: int = 1) -> dict:
     c3 = dict(c, hints=hints[:5])
     tries, ck3 = [], None
     for t in range(S3_TRIES):
-        seed3 = stable_seed("e6", split, method, "S3", c["cell"], k, t, *rs)
+        seed3 = stable_seed(tag, split, method, "S3", c["cell"], k, t, *rs)
         raw3 = gen.chat(prompt_s3(c3, s2), seed=seed3, system=None, **S3_DECODE)
         ck3 = s3_check(raw3, s2, w_p, w_a, fmt, c3["hints"])
         tries.append(dict(t=t, seed=seed3, raw=raw3, ok=ck3["ok"], reasons=ck3["reasons"], edited=ck3["edited"],
@@ -154,6 +155,10 @@ def run_attempt(gen, split, method, c, k, seen, rnd: int = 1) -> dict:
     reasons = final_check(parts["text"], w_p, w_a, fmt, parts, seen)
     if not reasons and gloss_copy(parts["text"], c["gloss_p"], c["gloss_a"]):
         reasons = ["gloss_copy"]
+    if not reasons and meta:
+        from e7 import META_RE
+        if META_RE.search(parts["text"]):
+            reasons = ["meta"]
     rec.update(final_text=parts["text"], final_reasons=reasons, final_ok=not reasons,
                fail_stage="final" if reasons else None, sec=round(time.time() - t0, 1))
     return rec

@@ -19,3 +19,5 @@ ko/k1/local/
 results/e6/scorer/judge_*-limit*/
 results/e6/*/v2/*-limit*/
 results/e6/*/v3/*-limit*/
+# E7: 시험 실행 결과는 올리지 않는다
+results/e7/*/*/*-limit*/

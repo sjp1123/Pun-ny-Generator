@@ -4,7 +4,9 @@
 - **B. E5 파일럿 1 (v1 단일 프롬프트)**: 끝 (2026-11-13, `results/e5/pilot/`). 생성기가 말장난을 못 만들어 v2로 고쳤다.
 - **C. E5 파일럿 2 (v2 세 단계 생성)**: 끝. 이후 파일럿 3~7과 본 실행까지 끝났다(`PREREG_E5.md` 7절).
 - **D. E6 채점기 판정**: 끝 (2026-12-02, 확인에서 실패, `docs/E6_DESIGN.md` 2.4).
-- **E. E6 생성 파일럿 (v2 vs v3)**: 1회차 끝(통과 못 함). **지금 돌릴 것: 2회차 (`--round 2`).** 설계 `docs/E6_DESIGN.md` 3·4절. 아래 맨 끝 절.
+- **E. E6 생성 파일럿 (v2 vs v3)**: 끝(두 회차 모두 통과 못 함, E6_DESIGN 4.3).
+- **F. E7 Δ_p 검증**: 끝(통과 못 함, E7_DESIGN 8.2).
+- **G. E7 파일럿 A (v4 vs v2)**: **지금 돌릴 것.** 아래 맨 끝 절. 설계 `docs/E6_DESIGN.md` 3·4절. 아래 맨 끝 절.
 
 ## 0. 준비물
 
@@ -269,3 +271,28 @@ python -X utf8 experiments/e7_dp_check.py
 
 - 출력: `results/e7/dp_check/` (`metrics.json`, `rows.csv`, `config.json`). 커밋해서 올린다.
 - 한 번만 돌린다. 결과를 보고 식이나 기준을 바꿔 다시 재지 않는다(8.2).
+
+## G — E7 파일럿 A: v4 vs v2 (docs/E7_DESIGN.md 9.1)
+
+새 파일럿 20쌍 × 2형식. 단계마다 모델 하나만 올리도록 명령을 나눴다(생성기 = OLMo-2 32B NF4, 청자 = Pythia-1.4B).
+각 명령은 끊겨도 다시 돌리면 끝난 호출을 기록에서 읽고 이어 간다. 순서대로 돌린다.
+
+```bash
+git pull
+python -X utf8 -m pytest -q tests/test_e7.py
+M="--model allenai/OLMo-2-0325-32B-Instruct --load-4bit"
+python -X utf8 experiments/e7_generate.py frames     --split pilot $M
+python -X utf8 experiments/e7_generate.py frame_gate --split pilot
+python -X utf8 experiments/e7_generate.py scenes     --split pilot $M
+python -X utf8 experiments/e7_generate.py scene_dp   --split pilot
+python -X utf8 experiments/e7_generate.py write      --split pilot $M
+python -X utf8 experiments/e7_generate.py v2         --split pilot $M
+python -X utf8 experiments/e7_generate.py score      --split pilot
+python -X utf8 experiments/e7_generate.py report     --split pilot
+python -X utf8 experiments/e7_pilot.py judge
+```
+
+- 출력: `results/e7/pilot/v4/olmo-2-0325-32b-instruct-4bit/`, `results/e7/pilot/v2/...`, `results/e7/pilot/scores/...`,
+  `results/e7/pilot/judge_phi-4-4bit/`. 모두 커밋해서 올린다.
+- **연구자는 후보 목록(candidates.csv, attempts.jsonl, scenes.jsonl)과 판정 결과를 열지 않는다.** `report`가 화면에 내는 것은
+  파일럿 A 기준(가능 쌍 수, 채운 칸 비율, F5 통과율)뿐이다. A/B 평가지는 원래 PC에서 `e7_pilot.py sheet`로 만든다.

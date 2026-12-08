@@ -1,0 +1,12 @@
+Here is a short phrase: "{frame_p}"
+In this phrase, "{w_p}" means: {g_p}.
+
+Read the phrase literally, with "{w_p}" in that meaning. Could someone say this exact phrase and mean it literally in some real or imaginable situation? Odd or silly situations are fine.
+
+If yes, describe one such situation in one sentence of at most 20 words. Do not use the phrase itself or the word "{w_p}" in the description.
+If no, say so.
+
+Output only JSON: {"possible": true, "situation": "..."} or {"possible": false, "situation": ""}
+
+Example (phrase "crawl into bread", "bread" means "food made from baked dough"):
+{"possible": true, "situation": "A tiny ant has walked across the kitchen all day and finds a soft loaf."}

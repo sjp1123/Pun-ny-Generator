@@ -1,0 +1,12 @@
+Write the question of a short riddle.
+The answer to the riddle is: "{answer}"
+The question must fit this situation: {situation}
+In the answer, "{w_p}" means: {g_p}.
+
+Rules:
+- One question, at most 14 words, ending with "?".
+- Do not use the word "{w_p}" in the question. Do not explain.
+- Output only the question.
+
+Example (answer "Crawl into bread.", situation "A tiny ant has walked across the kitchen all day and finds a soft loaf."):
+What does a tired ant do at the end of a long day in the kitchen?

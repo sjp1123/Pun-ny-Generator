@@ -1,0 +1,10 @@
+List common English phrases that contain the word "{w_a}" in this meaning: {g_a}.
+
+Rules:
+- Each phrase has 2 to 6 words and contains "{w_a}" exactly once, in exactly this form.
+- Choose fixed expressions, idioms, and everyday word combinations. A native speaker who hears the other words of the phrase should expect "{w_a}".
+- Do not write full sentences. Do not explain.
+- Output only a JSON list of up to 12 phrases.
+
+Example (word "bed", meaning "a piece of furniture for sleeping"):
+["crawl into bed", "go to bed", "make the bed", "early to bed", "bed and breakfast", "wet the bed"]

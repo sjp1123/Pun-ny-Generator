@@ -55,3 +55,91 @@ def test_only_wp_tokens_are_scored_and_empty_prev_is_undefined():
     assert all(c == (" bagel",) for _, c in calls)  # 구절 앞쪽(A)은 조건에만, 뒤 마침표는 재지 않음
     t2 = "Bread is good."
     assert delta_p(Fake(), split_e5(t2, *span(t2, "Bread"), "oneliner"))["dp"] is None
+
+
+# ---------------------------------------------------------------- v4 (10.3)
+import e7
+
+
+def test_f1_parse_filters():
+    raw = 'Sure! ["crawl into bed", "go to bed", "a bed and a bed", "made the beds", ' \
+          '"one two three four five six bed", "bread and bed", "go to bed"] thanks'
+    good, bad = e7.parse_frames(raw, "bed", "bread")
+    assert good == ["crawl into bed", "go to bed"]
+    why = {b["frame"]: b["reasons"] for b in bad}
+    assert "wa_count" in why["a bed and a bed"]
+    assert "wa_count" in why["made the beds"] or "wa_other_form" in why["made the beds"]
+    assert "length" in why["one two three four five six bed"]
+    assert "wp_present" in why["bread and bed"]
+    assert "duplicate" in why["go to bed"]
+
+
+def test_f2_swap_case_and_article():
+    assert e7.swap_frame("crawl into bed", "bed", "bread")[0] == "crawl into bread"
+    assert e7.swap_frame("Bed and breakfast", "bed", "bread")[0] == "Bread and breakfast"
+    assert e7.swap_frame("wait for an hour", "hour", "tower")[0] == "wait for a tower"
+    fp, s, e = e7.swap_frame("crawl into bed", "bed", "bread")
+    assert fp[s:e] == "bread" and e7.front_of(fp, s) == "crawl into"
+
+
+def test_f3_scene_checks():
+    ok = dict(ok_parse=True, possible=True, situation="A tiny ant has walked across the kitchen all day and finds a soft loaf.")
+    assert e7.scene_reasons(ok, "crawl into bread", "bread", "bed") == []
+    assert "scene_names_word" in e7.scene_reasons(dict(ok, situation="An ant finds some bread."), "crawl into bread", "bread", "bed")
+    assert "scene_names_word" in e7.scene_reasons(dict(ok, situation="An ant goes to its beds."), "crawl into bread", "bread", "bed")
+    # 두 단어("crawl into")만 겹치면 통과, 세 단어가 겹치면 실패
+    assert e7.scene_reasons(dict(ok, situation="The ant wants to crawl into the loaf."), "crawl into bread", "bread", "bed") == []
+    assert "scene_copies_frame" in e7.scene_reasons(dict(ok, situation="Ants crawl into bread crumbs."), "crawl into bread", "bread", "bed")
+    assert "not_possible" in e7.scene_reasons(dict(ok, possible=False), "crawl into bread", "bread", "bed")
+    assert e7.parse_scene("no json here")["ok_parse"] is False
+
+
+def test_f5_checks():
+    fr = "crawl into bread"
+    ok = e7.assemble("After marching across the counter all day, the tired ant was ready to crawl into bread", "oneliner", fr)
+    assert ok["added_period"] and e7.f5_reasons(ok, "oneliner", fr, "bread", "bed", "food made from dough", "furniture", set()) == []
+    bad = e7.assemble("The ant was ready to crawl into the bread.", "oneliner", fr)
+    assert "ending" in e7.f5_reasons(bad, "oneliner", fr, "bread", "bed", "", "", set())
+    meta = e7.assemble("This joke is about an ant ready to crawl into bread.", "oneliner", fr)
+    assert "meta" in e7.f5_reasons(meta, "oneliner", fr, "bread", "bed", "", "", set())
+    wa = e7.assemble("Too tired for bed, the ant chose to crawl into bread.", "oneliner", fr)
+    assert "wa_present" in e7.f5_reasons(wa, "oneliner", fr, "bread", "bed", "", "", set())
+    rid = e7.assemble("What does a tired ant do at night?", "riddle", fr)
+    assert rid["text"] == "What does a tired ant do at night? Crawl into bread."
+    assert e7.f5_reasons(rid, "riddle", fr, "bread", "bed", "", "", set()) == []
+    two_q = e7.assemble("Why? What does a tired ant do at night?", "riddle", fr)
+    assert "shape" in e7.f5_reasons(two_q, "riddle", fr, "bread", "bed", "", "", set())
+    from e5v2 import norm_dup
+    assert "duplicate" in e7.f5_reasons(rid, "riddle", fr, "bread", "bed", "", "", {norm_dup(rid["text"])})
+
+
+def test_prompts_never_carry_the_other_word():
+    """11절 1 (MUST NOT): F3·F4에는 w_a·g_a·frame_a가, F1에는 w_p·g_p가 들어갈 자리가 없다."""
+    for n in ("f3_situation", "f4_riddle", "f4_oneliner"):
+        t = (e7.PROMPTS / f"{n}.txt").read_text(encoding="utf-8")
+        assert "{w_a}" not in t and "{g_a}" not in t and "{frame_a}" not in t
+    t = (e7.PROMPTS / "f1_frames.txt").read_text(encoding="utf-8")
+    assert "{w_p}" not in t and "{g_p}" not in t
+    p = e7.f4_prompt("oneliner", "crawl into bread", "A tiny ant finds a soft loaf.", "bread", "food made from dough")
+    assert not e7.leaks(p, "bed", "a piece of furniture for sleeping", "crawl into bed")
+    p = e7.prompt("f3_situation", frame_p="crawl into bread", w_p="bread", g_p="food made from dough")
+    assert not e7.leaks(p, "bed", "crawl into bed")
+    assert e7.leaks("go to bed now", "bed")
+
+
+def test_affix_rule():
+    assert e7.affix_derived("lay", "layer") == "-er"
+    assert e7.affix_derived("create", "creator") == "-or"
+    assert e7.affix_derived("liar", "liner") is None
+    assert e7.affix_derived("do", "redo") == "re-"
+
+
+def test_v4_dp_split_uses_text_before_frame():
+    t = "What does a tired ant do at night? Crawl into bread."
+    s = t.index("bread")
+    sp = e7.split_v4(t, s, s + 5, "crawl into bread", len("crawl into "))
+    assert sp.prev == "What does a tired ant do at night?" and sp.front == "Crawl into" and sp.cont == " bread"
+    t2 = "After a long day the tired ant was ready to crawl into bread."
+    s2 = t2.index("bread")
+    sp2 = e7.split_v4(t2, s2, s2 + 5, "crawl into bread", len("crawl into "))
+    assert sp2.prev == "After a long day the tired ant was ready to" and sp2.front == "crawl into"

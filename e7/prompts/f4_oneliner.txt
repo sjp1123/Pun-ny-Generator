@@ -1,0 +1,11 @@
+Write one sentence that ends with exactly these words: "{frame_p}"
+The sentence must fit this situation: {situation}
+In these words, "{w_p}" means: {g_p}.
+
+Rules:
+- At most 18 words in total. Not a question.
+- Use "{w_p}" only in the ending. Do not explain the joke.
+- Output only the sentence.
+
+Example (ending "crawl into bread", situation "A tiny ant has walked across the kitchen all day and finds a soft loaf."):
+After marching across the kitchen counter all day, the tired ant was ready to crawl into bread.
