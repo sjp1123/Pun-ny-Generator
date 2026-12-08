@@ -6,7 +6,7 @@
 - **D. E6 채점기 판정**: 끝 (2026-12-02, 확인에서 실패, `docs/E6_DESIGN.md` 2.4).
 - **E. E6 생성 파일럿 (v2 vs v3)**: 끝(두 회차 모두 통과 못 함, E6_DESIGN 4.3).
 - **F. E7 Δ_p 검증**: 끝(통과 못 함, E7_DESIGN 8.2).
-- **G. E7 파일럿 A (v4 vs v2)**: **지금 돌릴 것.** 설계 `docs/E7_DESIGN.md` 7·9절. 아래 맨 끝 절.
+- **G. E7 파일럿 A (v4 vs v2)**: 1회차 끝(가능 쌍 11/20). **지금 돌릴 것: G-2 (쌍 늘리기).** 설계 `docs/E7_DESIGN.md` 9.3b.
 
 ## 0. 준비물
 
@@ -296,3 +296,26 @@ python -X utf8 experiments/e7_pilot.py judge
   `results/e7/pilot/judge_phi-4-4bit/`. 모두 커밋해서 올린다.
 - **연구자는 후보 목록(candidates.csv, attempts.jsonl, scenes.jsonl)과 판정 결과를 열지 않는다.** `report`가 화면에 내는 것은
   파일럿 A 기준(가능 쌍 수, 채운 칸 비율, F5 통과율)뿐이다. A/B 평가지는 원래 PC에서 `e7_pilot.py sheet`로 만든다.
+
+### G-2 — 파일럿 쌍 늘리기 (E7_DESIGN 9.3b)
+
+새 쌍 24개(pilot_extra)에 F1~F3를 돌리고, 말장난 가능 쌍을 골라 파일럿 B를 20쌍으로 채운다. pilot의 1회차 결과는 그대로 쓴다.
+
+```bash
+git pull
+python -X utf8 -m pytest -q tests/test_e7.py
+M="--model allenai/OLMo-2-0325-32B-Instruct --load-4bit"
+python -X utf8 experiments/e7_generate.py frames     --split pilot_extra $M
+python -X utf8 experiments/e7_generate.py frame_gate --split pilot_extra
+python -X utf8 experiments/e7_generate.py scenes     --split pilot_extra $M
+python -X utf8 experiments/e7_generate.py scene_dp   --split pilot_extra
+python -X utf8 experiments/e7_generate.py select     --split pilot_extra
+python -X utf8 experiments/e7_generate.py write      --split pilot_extra --only-selected $M
+python -X utf8 experiments/e7_generate.py v2         --split pilot_extra --only-selected $M
+python -X utf8 experiments/e7_generate.py score      --split pilot_extra
+python -X utf8 experiments/e7_generate.py report     --split pilot_extra
+python -X utf8 experiments/e7_pilot.py judge
+```
+
+- `select`는 "pilot 가능 11쌍, 더 필요 9쌍, pilot_extra 가능 N/24쌍 → 고름 9쌍"처럼 한 줄을 낸다. 모자라면 그 수도 낸다.
+- `results/e7/pilot_extra/`와 `results/e7/pilot/judge_phi-4-4bit/`를 커밋해서 올린다. 후보 목록과 판정 결과는 열지 않는다.

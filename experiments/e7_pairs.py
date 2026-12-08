@@ -8,6 +8,8 @@ e5/pairs_v4.csv(sub·indel 층)에서 다음을 뺀 뒤, 층마다 섞어 파일
   F0-3 뜻풀이: 두 단어 모두 e5.gloss_common이 있음. 방향은 e5v4_pairs.direction(w_a 흔한 뜻의 품사를 w_p가 가짐)
   F0-4 메타 단어: 한 단어가 pun·joke·wordplay이면 뺀다. F5의 메타 검사(7.6)에 늘 걸려 후보가 나올 수 없다(2026-12-08 추가)
 시드 stable_seed("e7", "samples"). v2 대조군의 S3 힌트(word2vec 이웃)도 함께 적는다.
+pilot_extra(24쌍, 2026-12-08 추가): 파일럿 A 1회차에서 말장난 가능 쌍이 11/20이라, 12절의 대응대로 파일럿 쌍을 늘린다.
+  같은 순서로 이어서 뽑으므로 pilot과 test는 바뀌지 않는다. 시험 쌍과 단어가 겹치지 않는다.
 
 사용: python -X utf8 experiments/e7_pairs.py
 출력: e7/samples.json (커밋해서 고정), e7/f0_excluded.csv (원형·접사로 빠진 쌍과 이유)
@@ -31,7 +33,8 @@ META_WORDS = {"pun", "puns", "joke", "jokes", "wordplay"}
 from rules import lemmas
 
 ROOT = Path(__file__).resolve().parents[1]
-SPLITS = (("pilot", "e7p", dict(sub=10, indel=10)), ("test", "e7t", dict(sub=20, indel=20)))
+SPLITS = (("pilot", "e7p", dict(sub=10, indel=10)), ("test", "e7t", dict(sub=20, indel=20)),
+          ("pilot_extra", "e7x", dict(sub=12, indel=12)))  # 파일럿 A 1회차 뒤 더함(9.3a·9.3b). 앞 두 묶음은 그대로 나온다
 
 
 def main():

@@ -8,6 +8,8 @@
   v2          [생성기]  대조군 v2(E5 설정 + 뜻풀이·메타 검사, 7.8)         → v2/<gen>/attempts.jsonl, candidates.csv, cells.csv
   score       [청자]    F6 두 방식 후보의 관문·log F_→, Δ_p(기록)        → scores/<gen>/scores.csv
   report      [CPU]     파일럿 A 기준(9.1)과 진단                         → v4/<gen>/pilotA.json
+  select      [CPU]     pilot_extra에서 말장난 가능 쌍을 뽑힌 순서대로 골라 파일럿 B를 20쌍으로 채움(9.3b) → v4/<gen>/selected.json
+  --only-selected       write·v2를 selected.json의 쌍에만 돌림 (pilot_extra)
 결과 폴더: results/e7/<split>/. 각 단계는 앞 단계의 기록 파일을 읽고, 끝난 호출은 기록에서 읽어 다시 부르지 않는다.
 LLM 단계 프롬프트에는 다른 쪽 단어가 들어가지 않는지 부르기 전에 검사한다(11절 1). 걸리면 멈춘다.
 
@@ -44,6 +46,7 @@ F1_DECODE = dict(temperature=0.7, top_p=1.0, max_new_tokens=200)
 F3_DECODE = dict(temperature=0.8, top_p=1.0, max_new_tokens=80)
 F4_DECODE = dict(temperature=0.9, top_p=1.0, max_new_tokens=60)
 F3_TRIES, N_CAND, MAX_CALLS, PER_FRAME_CAP = 2, 10, 60, 4
+PILOT_B_PAIRS = 20  # 9.3b: 파일럿 B에 쓸 말장난 가능 쌍 수
 SAMPLES = e7.E7_DIR / "samples.json"
 
 
@@ -51,9 +54,13 @@ class Leak(RuntimeError):
     pass
 
 
-def pairs(a) -> list[dict]:
+def pairs(a, selected_only: bool | None = None) -> list[dict]:
     ps = json.loads(SAMPLES.read_text(encoding="utf-8"))[a.split]
-    return ps[: a.limit] if a.limit else ps
+    ps = ps[: a.limit] if a.limit else ps
+    if a.only_selected if selected_only is None else selected_only:
+        sel = set(json.loads((dirs(a)["v4"] / "selected.json").read_text(encoding="utf-8"))["selected"])
+        ps = [p for p in ps if p["pair_id"] in sel]
+    return ps
 
 
 def dirs(a) -> dict:
@@ -398,10 +405,35 @@ def report(a):
     print(json.dumps(dict(criteria=crit, passed=res["passed"]), ensure_ascii=False, indent=1, default=float))
 
 
+# ---------------------------------------------------------------- 9.3b 파일럿 B 쌍 채우기
+def select(a):
+    """pilot의 말장난 가능 쌍 수를 세고, 모자란 만큼 pilot_extra의 가능 쌍을 뽑힌 순서대로 고른다. 생성 문장은 보지 않는다."""
+    if a.split != "pilot_extra":
+        sys.exit("select는 --split pilot_extra에만 쓴다")
+    gen = a.gen + (f"-limit{a.limit}" if a.limit else "")
+
+    def possible(split):
+        S = scene_table({"v4": RESULTS / "e7" / split / "v4" / gen})
+        return set(S[S.ok.astype(bool)].pair_id) if len(S) else set()
+
+    base = possible("pilot")
+    need = max(0, PILOT_B_PAIRS - len(base))
+    pe = possible("pilot_extra")
+    order = [p["pair_id"] for p in pairs(a, selected_only=False)]
+    sel = [pid for pid in order if pid in pe][:need]
+    res = dict(rule="9.3b: pilot의 가능 쌍 + pilot_extra의 가능 쌍을 뽑힌 순서대로, 합이 20쌍이 될 때까지",
+               pilot_possible=sorted(base), need=need, extra_possible_in_order=[pid for pid in order if pid in pe],
+               extra_checked=len(order), selected=sel, short_by=need - len(sel))
+    (dirs(a)["v4"] / "selected.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"pilot 가능 {len(base)}쌍, 더 필요 {need}쌍, pilot_extra 가능 {len(pe)}/{len(order)}쌍 → 고름 {len(sel)}쌍"
+          + (f" (모자람 {need - len(sel)})" if need > len(sel) else ""), flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["frames", "frame_gate", "scenes", "scene_dp", "write", "v2", "score", "report"])
-    ap.add_argument("--split", default="pilot", choices=["pilot", "test"])
+    ap.add_argument("cmd", choices=["frames", "frame_gate", "scenes", "scene_dp", "write", "v2", "score", "report", "select"])
+    ap.add_argument("--split", default="pilot", choices=["pilot", "test", "pilot_extra"])
+    ap.add_argument("--only-selected", action="store_true", help="selected.json의 쌍만 (pilot_extra의 write·v2)")
     ap.add_argument("--gen", default="olmo-2-0325-32b-instruct-4bit", help="결과 폴더 이름(생성기)")
     ap.add_argument("--backend", default="hf", choices=["hf", "ollama"])
     ap.add_argument("--model", default="allenai/OLMo-2-0325-32B-Instruct")
@@ -415,7 +447,7 @@ def main():
     a = ap.parse_args()
     t0 = time.time()
     {"frames": frames, "frame_gate": frame_gate, "scenes": scenes, "scene_dp": scene_dp, "write": write, "v2": v2,
-     "score": score, "report": report}[a.cmd](a)
+     "score": score, "report": report, "select": select}[a.cmd](a)
     print(f"끝: {a.cmd} ({(time.time() - t0) / 60:.1f}분)", flush=True)
 
 

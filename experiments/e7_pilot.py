@@ -1,5 +1,6 @@
 """E7 파일럿 B (docs/E7_DESIGN.md 9.2): v4와 v2를 연구자가 블라인드 A/B로 비교한다. phi-4 성립은 보조로 함께 본다.
 
+  묶음  pilot의 말장난 가능 쌍 + pilot_extra에서 select로 고른 쌍(9.3b). 두 폴더의 후보·칸을 합쳐 쓴다.
   sheet  말장난 가능 쌍(v4 cells.csv의 possible)의 칸마다 v4 후보 2개와 v2 후보 2개를 고정 시드로 뽑아 짝짓는다(20쌍이면 80문항).
          A/B 중 어느 쪽이 v4인지는 문항마다 무작위. → results/e7/pilot/ab/<생성기>/ab_sheet.csv, ab_key.csv(답이 오기 전에 열지 않는다), ab_guide.txt
   score  '답' 열(A / B / =)을 읽어 v4를 고른 비율(= 제외), 양측 이항 검정, 형식별·층별 값 → ab_result.json
@@ -27,6 +28,7 @@ from rules import dump
 
 ROOT = Path(__file__).resolve().parents[1]
 PILOT = RESULTS / "e7" / "pilot"
+SPLITS = ("pilot", "pilot_extra")  # 9.3b
 SAMPLES = ROOT / "e7" / "samples.json"
 WORKS_PAIR = ROOT / "e5" / "judge_val" / "prompts" / "works_pair.txt"
 PER_CELL, SHARE_MIN, B_BOOT, SEED = 2, 0.60, 5000, 20261112
@@ -45,16 +47,33 @@ def rsuf(a) -> str:
 
 
 def pairs() -> dict:
-    return {p["pair_id"]: p for p in json.loads(SAMPLES.read_text(encoding="utf-8"))["pilot"]}
+    S = json.loads(SAMPLES.read_text(encoding="utf-8"))
+    return {p["pair_id"]: p for sp in SPLITS for p in S.get(sp, [])}
 
 
 def load(method: str, gen: str) -> pd.DataFrame:
-    return pd.read_csv(PILOT / method / gen / "candidates.csv")
+    fs = [RESULTS / "e7" / sp / method / gen / "candidates.csv" for sp in SPLITS]
+    return pd.concat([pd.read_csv(f) for f in fs if f.exists()], ignore_index=True)
+
+
+def v4_cells(gen: str) -> pd.DataFrame:
+    """파일럿 B의 칸: pilot의 모든 칸 + pilot_extra 중 selected.json의 쌍."""
+    out = []
+    for sp in SPLITS:
+        f = RESULTS / "e7" / sp / "v4" / gen / "cells.csv"
+        if not f.exists():
+            continue
+        c = pd.read_csv(f)
+        if sp == "pilot_extra":
+            sel = json.loads((f.parent / "selected.json").read_text(encoding="utf-8"))["selected"]
+            c = c[c.pair_id.isin(sel)]
+        out.append(c)
+    return pd.concat(out, ignore_index=True)
 
 
 def sheet(a):
     V4, V2 = load("v4", a.gen), load("v2", a.gen)
-    cells = pd.read_csv(PILOT / "v4" / a.gen / "cells.csv")
+    cells = v4_cells(a.gen)
     poss = sorted(cells[cells.possible.astype(bool)].cell)
     rng = np.random.default_rng(stable_seed("e7", "pilot_ab", *(() if a.round == 1 else (f"r{a.round}",))))
     gl = pairs()
@@ -133,7 +152,7 @@ def phi(a):
     out = PILOT / f"judge_{a.judge_tag}{rsuf(a)}"
     A = pd.read_csv(out / "answers.csv")
     A["w"] = A.works.map(lambda v: 1.0 if str(v) == "True" else 0.0 if str(v) == "False" else np.nan).fillna(0.0)
-    cells = pd.read_csv(PILOT / "v4" / a.gen / "cells.csv")
+    cells = v4_cells(a.gen)
     by_m = A.groupby("method").w.agg(["size", "mean"]).to_dict("index")
     C = A.groupby(["cell", "method"]).w.mean().unstack().reindex(cells.cell)
     C["v4"] = C["v4"].fillna(0.0)  # 말장난 불가·후보 없는 칸의 v4는 실패(0)
