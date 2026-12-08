@@ -1,0 +1,215 @@
+cand_id,pair_id,frame_a,frame_p,start,end,w_p,w_a,pos_ok,rank_g,L_g,logpi_wa_g,A_g,gate_ok,rank_in_pair,kept
+e7p000|f0,e7p000,in debt,in bet,3,6,bet,debt,True,24.0,-3.78515625,-5.564506369945809,0.1064865059825707,False,,False
+e7p000|f1,e7p000,pay off debt,pay off bet,8,11,bet,debt,True,1.0,2.67578125,-0.23669366412613968,0.23895370710654756,True,2.0,True
+e7p000|f2,e7p000,debt relief,bet relief,0,3,bet,debt,True,1.0,2.790437698364258,-1.0170784095268708,0.22099101416558808,True,4.0,True
+e7p000|f3,e7p000,debt collector,bet collector,0,3,bet,debt,True,1.0,4.098237991333008,-1.1208749452635942,0.08339302164593744,True,5.0,False
+e7p000|f4,e7p000,debt settlement,bet settlement,0,3,bet,debt,True,1.0,2.522859573364258,-1.4168059397233748,0.26454939293149343,True,6.0,False
+e7p000|f5,e7p000,debt free,bet free,0,3,bet,debt,True,10.0,1.2191486358642578,-4.238598724078518,0.5369536482876962,False,,False
+e7p000|f6,e7p000,mounting debt,mounting bet,9,12,bet,debt,True,20.0,-2.76953125,-4.893070506364079,0.22418777151446762,False,,False
+e7p000|f7,e7p000,student debt,student bet,8,11,bet,debt,True,19.0,-2.6796875,-4.660824042213115,0.23832438140224585,False,,False
+e7p000|f8,e7p000,credit card debt,credit card bet,12,15,bet,debt,True,1.0,4.54296875,-0.13813039494728585,0.058421694931429596,True,1.0,True
+e7p000|f9,e7p000,debt burden,bet burden,0,3,bet,debt,True,1.0,2.688631057739258,-1.938119344539441,0.23688811835449722,True,7.0,False
+e7p000|f10,e7p000,manage debt,manage bet,7,10,bet,debt,True,12.0,-0.97265625,-4.007101213841189,0.5875389413608423,False,,False
+e7p000|f11,e7p000,debt consolidation,bet consolidation,0,3,bet,debt,True,1.0,4.171297073364258,-0.5663643760997346,0.07870846968324094,True,3.0,True
+e7p001|f0,e7p001,lease agreement,leaf agreement,0,4,leaf,lease,True,1.0,3.8293985388884253,-0.6474627770476019,0.1029063114899731,True,1.0,True
+e7p001|f1,e7p001,lease the land,leaf the land,0,4,leaf,lease,True,2.0,3.369289896246785,-1.8471806742702932,0.14592852355847533,False,,False
+e7p001|f2,e7p001,lease options,leaf options,0,4,leaf,lease,True,3.0,0.9275035403998015,-2.043595567525496,0.5961650742960501,False,,False
+e7p001|f3,e7p001,lease terms,leaf terms,0,4,leaf,lease,True,9.0,-0.4302403619931052,-3.7998473424704624,0.6705334185079339,False,,False
+e7p001|f4,e7p001,lease signed,leaf signed,0,4,leaf,lease,True,4.0,0.3136986569738083,-2.5428357495812905,0.6809959983665329,False,,False
+e7p001|f5,e7p001,lease expires,leaf expires,0,4,leaf,lease,True,1.0,2.090270155023437,-1.1373119930468711,0.3466117378291276,True,3.0,True
+e7p001|f6,e7p001,lease period,leaf period,0,4,leaf,lease,True,10.0,0.5178404292980288,-4.441999823896382,0.6607183717594668,False,,False
+e7p001|f7,e7p001,lease contract,leaf contract,0,4,leaf,lease,True,1.0,2.5122238063352382,-1.0475198154922414,0.2663987236266031,True,2.0,True
+e7p001|f8,e7p001,lease duration,leaf duration,0,4,leaf,lease,True,5.0,2.038559964763497,-3.0394336400899995,0.3572783663203144,False,,False
+e7p001|f9,e7p001,lease deal,leaf deal,0,4,leaf,lease,True,1.0,1.873496059415465,-1.7325906757832648,0.39230814714511475,True,4.0,True
+e7p001|f10,e7p001,lease length,leaf length,0,4,leaf,lease,True,5.0,-0.9334844049825008,-2.5100859793399444,0.595036268397789,False,,False
+e7p001|f11,e7p001,lease arrangement,leaf arrangement,0,4,leaf,lease,True,2.0,-1.28574952000046,-2.161821574615067,0.5225363251354294,False,,False
+e7p002|f0,e7p002,campus life,compass life,0,7,compass,campus,True,1.0,6.220991160077461,-1.0846668005959854,0.014323600237185347,True,5.0,False
+e7p002|f1,e7p002,campus tour,compass tour,0,7,compass,campus,True,1.0,4.902750673274803,-0.784830653300623,0.043538763886117715,True,3.0,True
+e7p002|f2,e7p002,campus safety,compass safety,0,7,compass,campus,True,2.0,2.6956453338400346,-1.8042261914366007,0.23576617299399472,False,,False
+e7p002|f3,e7p002,campus housing,compass housing,0,7,compass,campus,True,1.0,4.067121081129117,-1.1748812644588424,0.08546478356884743,True,6.0,False
+e7p002|f4,e7p002,campus shuttle,compass shuttle,0,7,compass,campus,True,1.0,2.963341106950762,-0.8860415628974455,0.1958855603619851,True,4.0,True
+e7p002|f5,e7p002,campus events,compass events,0,7,compass,campus,True,2.0,5.52868774133259,-1.953530730625186,0.025831995422431312,False,,False
+e7p002|f6,e7p002,campus police,compass police,0,7,compass,campus,True,1.0,6.403198634277567,-0.6468157568965593,0.01224264943744191,True,2.0,True
+e7p002|f7,e7p002,campus bookstore,compass bookstore,0,7,compass,campus,True,1.0,5.879444687764426,-0.35942600910486505,0.019187501807379024,True,1.0,True
+e7p002|f8,e7p002,campus food,compass food,0,7,compass,campus,True,2.0,5.876871767024803,-2.9535584876800938,0.01922961202432965,False,,False
+e7p002|f9,e7p002,campus tradition,compass tradition,0,7,compass,campus,True,6.0,4.101176031911853,-3.1215919621605166,0.08319980277863355,False,,False
+e7p002|f10,e7p002,campus layout,compass layout,0,7,compass,campus,True,4.0,1.5854540216109125,-3.0564089576055036,0.4559249729350239,False,,False
+e7p002|f11,e7p002,campus security,compass security,0,7,compass,campus,True,1.0,4.732745083586608,-1.2969626909368077,0.05005919005519281,True,7.0,False
+e7p003|f0,e7p003,bark of a tree,park of a tree,0,4,park,bark,True,1.0,5.38601353474437,-0.4534902609553927,0.029126261391325934,True,1.0,True
+e7p003|f1,e7p003,tree bark,tree park,5,9,park,bark,True,3.0,-0.8303721194594273,-2.5418919854181268,0.6138558837247146,False,,False
+e7p003|f2,e7p003,bark is thick,park is thick,0,4,park,bark,True,25.0,-1.8319528596998476,-5.1999524220385505,0.4013268458615788,False,,False
+e7p003|f3,e7p003,bark of tree,park of tree,0,4,park,bark,True,2.0,3.1986598890802425,-1.4029246959871504,0.1654450903749616,False,,False
+e7p003|f4,e7p003,stripped of bark,stripped of park,12,16,park,bark,True,9.0,1.232936140813842,-3.736158151520317,0.533988652512137,False,,False
+e7p003|f5,e7p003,bark texture,park texture,0,4,park,bark,True,34.0,0.11233668448973333,-5.848469112086558,0.6915722240614658,False,,False
+e7p004|f0,e7p004,Gulf of Mexico,Golf of Mexico,0,4,golf,gulf,True,1.0,5.776121139526367,-0.04994753572392696,0.020950690130438942,True,1.0,True
+e7p004|f1,e7p004,Persian Gulf,Persian Golf,8,12,golf,gulf,True,1.0,2.566406726837158,-0.2013935689438675,0.25707079118193465,True,2.0,True
+e7p004|f2,e7p004,Gulf Coast,Golf Coast,0,4,golf,gulf,True,2.0,5.04888916015625,-1.9734984569872758,0.0385853980917963,False,,False
+e7p004|f3,e7p004,South China Gulf,South China Golf,12,16,golf,gulf,True,1.0,0.77734375,-1.1626408873633167,0.622959573105299,True,5.0,False
+e7p004|f4,e7p004,Gulf Stream,Golf Stream,0,4,golf,gulf,True,1.0,4.08013916015625,-0.815017259380582,0.08459237570377424,True,4.0,True
+e7p004|f5,e7p004,Gulf War,Golf War,0,4,golf,gulf,True,1.0,3.27545166015625,-0.8148570609879968,0.15640469831747641,True,3.0,True
+e7p005|f0,e7p005,lost lover,lost liver,5,10,liver,lover,True,21.0,-3.270537399863989,-5.126778357445498,0.15697048807650535,False,,False
+e7p005|f1,e7p005,secret lover,secret liver,7,12,liver,lover,True,29.0,-1.19206772952667,-5.761373614418908,0.5427440483831814,False,,False
+e7p005|f2,e7p005,faithful lover,faithful liver,9,14,liver,lover,True,2.0,3.0034947733137063,-1.7141532315659498,0.19039179768967932,False,,False
+e7p005|f3,e7p005,true lover,true liver,5,10,liver,lover,True,4.0,0.9061036962559359,-2.9929964079896085,0.6001680758115535,False,,False
+e7p005|f4,e7p005,former lover,former liver,7,12,liver,lover,True,9.0,-0.13131315821329803,-3.3931988758336145,0.6909964242052745,False,,False
+e7p005|f5,e7p005,first lover,first liver,6,11,liver,lover,True,19.0,-1.6255993670183244,-5.909744360245156,0.44695001668254036,False,,False
+e7p005|f6,e7p005,one-night lover,one-night liver,10,15,liver,lover,True,4.0,1.005810394339889,-3.484038261062615,0.5810589379524654,False,,False
+e7p005|f7,e7p005,abandoned lover,abandoned liver,10,15,liver,lover,True,15.0,-1.8319422654390785,-4.057955920205302,0.40132915466541497,False,,False
+e7p006|f0,e7p006,extensive injuries,expensive injuries,0,9,expensive,extensive,True,1.0,-0.9725322723388672,-1.4681267313037623,0.5875629474163209,False,,False
+e7p006|f1,e7p006,extensive damage,expensive damage,0,9,expensive,extensive,True,1.0,0.5665302276611328,-0.552486833108027,0.6545816910248209,True,3.0,True
+e7p006|f2,e7p006,extensive research,expensive research,0,9,expensive,extensive,True,1.0,0.7774677276611328,-0.5413969354783497,0.6229387808133237,True,1.0,True
+e7p006|f3,e7p006,extensive experience,expensive experience,0,9,expensive,extensive,True,1.0,-0.0037822723388671875,-1.1005573820031884,0.6931453923651373,False,,False
+e7p006|f4,e7p006,extensive knowledge,expensive knowledge,0,9,expensive,extensive,True,1.0,1.0665302276611328,-0.9487311540151921,0.5688990572063082,True,6.0,False
+e7p006|f5,e7p006,extensive library,expensive library,0,9,expensive,extensive,True,2.0,-0.9412822723388672,-2.0547001521921473,0.5935580774696448,False,,False
+e7p006|f6,e7p006,extensive collection,expensive collection,0,9,expensive,extensive,True,1.0,0.2891864776611328,-0.8792810320681781,0.6828018495297803,True,5.0,False
+e7p006|f7,e7p006,extensive vocabulary,expensive vocabulary,0,9,expensive,extensive,True,3.0,0.05090522766113281,-2.875490221990219,0.6928233676770648,False,,False
+e7p006|f8,e7p006,extensive testing,expensive testing,0,9,expensive,extensive,True,1.0,1.3204364776611328,-0.5498734537078498,0.5149429720895216,True,2.0,True
+e7p006|f9,e7p006,extensive renovation,expensive renovation,0,9,expensive,extensive,True,1.0,-1.1307353973388672,-1.482064630175298,0.5556756870137466,False,,False
+e7p006|f10,e7p006,extensive training,expensive training,0,9,expensive,extensive,True,2.0,-0.6209697723388672,-2.0835719181452923,0.6471744099786212,False,,False
+e7p006|f11,e7p006,extensive analysis,expensive analysis,0,9,expensive,extensive,True,1.0,0.7540302276611328,-0.8432737761441906,0.6268270651711401,True,4.0,True
+e7p007|f0,e7p007,cuff links,calf links,0,4,calf,cuff,True,9.0,5.813432223091741,-3.7317978944021455,0.02029663905635113,False,,False
+e7p007|f1,e7p007,cuff of the sleeve,calf of the sleeve,0,4,calf,cuff,True,23.0,2.1249202605032522,-6.177933394637606,0.3395559406610131,False,,False
+e7p007|f2,e7p007,cuff your pants,calf your pants,0,4,calf,cuff,False,,,,,False,,False
+e7p007|f3,e7p007,loose cuff,loose calf,6,10,calf,cuff,True,11.0,1.0108571591353348,-4.162151062074776,0.5800622750850661,False,,False
+e7p007|f4,e7p007,tight cuff,tight calf,6,10,calf,cuff,True,6.0,0.6635747499663114,-3.5647257968227852,0.6409937155564724,False,,False
+e7p007|f5,e7p007,cuff length,calf length,0,4,calf,cuff,True,26.0,0.36696939801788364,-6.607203247462418,0.6765930436655351,False,,False
+e7p007|f6,e7p007,cuff of the shirt,calf of the shirt,0,4,calf,cuff,True,31.0,1.2185140533194527,-8.512527011574136,0.5370898475081586,False,,False
+e7p007|f7,e7p007,cuff of the pants,calf of the pants,0,4,calf,cuff,True,33.0,-0.01714108132098069,-8.183334945600299,0.6931104548251733,False,,False
+e7p007|f8,e7p007,cuff hem,calf hem,0,4,calf,cuff,False,,,,,False,,False
+e7p007|f9,e7p007,cuff adjustment,calf adjustment,0,4,calf,cuff,True,35.0,0.8697618610862214,-8.583540248083583,0.6068326022709731,False,,False
+e7p007|f10,e7p007,cuff size,calf size,0,4,calf,cuff,True,25.0,-0.08577336379215339,-7.381893168812859,0.6922283918533364,False,,False
+e7p007|f11,e7p007,cuff roll,calf roll,0,4,calf,cuff,True,43.0,-0.03233107941732705,-8.520338874666225,0.6930165352935728,False,,False
+e7p007|f12,e7p007,cuff detail,calf detail,0,4,calf,cuff,True,33.0,1.838433627561372,-8.053601162252036,0.3999153157034646,False,,False
+e7p008|f0,e7p008,bump into,pump into,0,4,pump,bump,True,8.0,2.4437851037918428,-4.571062326971532,0.27851094931465425,False,,False
+e7p008|f1,e7p008,bump on head,pump on head,0,4,pump,bump,True,4.0,4.557172238758518,-2.3958150268087306,0.057753020461564095,False,,False
+e7p008|f2,e7p008,bump in the road,pump in the road,0,4,pump,bump,True,1.0,8.86195433694264,-0.21974632711396425,0.0013970331570303243,True,1.0,True
+e7p008|f3,e7p008,bump and grind,pump and grind,0,4,pump,bump,True,1.0,4.955839508871884,-1.0320236834982615,0.041673277435356086,True,2.0,True
+e7p008|f4,e7p008,bump up,pump up,0,4,pump,bump,True,9.0,0.8371204237308358,-4.580718127099358,0.61266797183431,False,,False
+e7p008|f5,e7p008,bump into someone,pump into someone,0,4,pump,bump,True,5.0,3.2991477024068256,-2.84885899330172,0.15370069730790425,False,,False
+e7p009|f0,e7p009,beef cattle,buff cattle,0,4,buff,beef,True,16.0,0.2671661376953125,-4.474525981390823,0.6843039418039165,False,,False
+e7p009|f1,e7p009,beef roast,buff roast,0,4,buff,beef,True,12.0,0.1118927001953125,-3.990113074174385,0.6915846293284719,False,,False
+e7p009|f2,e7p009,beef stew,buff stew,0,4,buff,beef,True,17.0,-1.1210174560546875,-5.409995654127023,0.5576990972664047,False,,False
+e7p009|f3,e7p009,beef ribs,buff ribs,0,4,buff,beef,True,20.0,0.5493927001953125,-5.340631086636833,0.6567953639378914,False,,False
+e7p009|f4,e7p009,beef tenderloin,buff tenderloin,0,4,buff,beef,True,3.0,2.6022377014160156,-2.1771250108514124,0.2510303466465783,False,,False
+e7p009|f5,e7p009,beef burgers,buff burgers,0,4,buff,beef,True,8.0,-0.2133026123046875,-3.310814412328561,0.687492112099652,False,,False
+e7p009|f6,e7p009,beef mince,buff mince,0,4,buff,beef,True,11.0,1.6860179901123047,-4.886348069439606,0.43348357365319456,False,,False
+e7p009|f7,e7p009,beef brisket,buff brisket,0,4,buff,beef,True,7.0,0.5240211486816406,-4.874490716459764,0.659965671884357,False,,False
+e7p009|f8,e7p009,beef patties,buff patties,0,4,buff,beef,True,10.0,1.3009357452392578,-3.6182666039662195,0.5192182272714991,False,,False
+e7p009|f9,e7p009,grilled beef,grilled buff,8,12,buff,beef,True,1.0,2.554687976837158,-0.3405681696029319,0.25906853276720015,True,1.0,True
+e7p009|f10,e7p009,lean beef,lean buff,5,9,buff,beef,True,8.0,1.2813720703125,-4.138927493880754,0.5234908313990435,False,,False
+e7p009|f11,e7p009,beef steaks,buff steaks,0,4,buff,beef,True,11.0,2.2239513397216797,-3.6656747290912293,0.31982227468780655,False,,False
+e7p010|f0,e7p010,create a mess,crate a mess,0,5,crate,create,True,1.0,9.186811752748374,-0.7894070299523339,0.0010428320049484891,True,3.0,True
+e7p010|f1,e7p010,create tension,crate tension,0,5,crate,create,True,5.0,7.360976657935105,-2.646497392431222,0.0053108743924153885,False,,False
+e7p010|f2,e7p010,create a stir,crate a stir,0,5,crate,create,True,1.0,7.901898624268029,-0.42626844613783543,0.0032929112337275347,True,2.0,True
+e7p010|f3,e7p010,create a fuss,crate a fuss,0,5,crate,create,True,1.0,9.409964415593377,-1.0025256279224466,0.0008525498137438869,True,5.0,False
+e7p010|f4,e7p010,create a vacuum,crate a vacuum,0,5,crate,create,True,1.0,8.903771074445814,-0.24425188018095112,0.0013455068724216217,True,1.0,True
+e7p010|f5,e7p010,create jobs,crate jobs,0,5,crate,create,True,3.0,7.046958530347528,-1.8344523513276485,0.006995557587237642,False,,False
+e7p010|f6,e7p010,create chaos,crate chaos,0,5,crate,create,True,2.0,8.870519310832575,-1.7109709525583898,0.0013863232390571882,False,,False
+e7p010|f7,e7p010,create a storm,crate a storm,0,5,crate,create,True,1.0,8.755809511375666,-0.9601471626063924,0.0015367338159016377,True,4.0,True
+e7p010|f8,e7p010,create awareness,crate awareness,0,5,crate,create,True,3.0,8.153614451634002,-3.437008884483695,0.0026327204719534666,False,,False
+e7p010|f9,e7p010,create history,crate history,0,5,crate,create,True,9.0,7.5860931313468285,-3.4390101152962664,0.004355015541869994,False,,False
+e7p010|f10,e7p010,create demand,crate demand,0,5,crate,create,True,3.0,6.571631932689943,-3.1807331743653147,0.010582755184856064,False,,False
+e7p010|f11,e7p010,create opportunity,crate opportunity,0,5,crate,create,True,3.0,8.548406434381626,-2.7396804394961722,0.001850654638366183,False,,False
+e7p011|f0,e7p011,young widow,young window,6,12,window,widow,True,1.0,2.0131914400742996,-0.4451484254992427,0.36256863258480365,True,1.0,True
+e7p011|f1,e7p011,widow woman,window woman,0,6,window,widow,True,10.0,-1.286116788914085,-3.638622630953484,0.522456201550977,False,,False
+e7p011|f2,e7p011,poor widow,poor window,5,11,window,widow,True,1.0,0.4748713003620919,-1.4136127949484356,0.6657344489132532,True,2.0,True
+e7p011|f3,e7p011,old widow,old window,4,10,window,widow,True,4.0,-1.8208553284369215,-3.0124018847458642,0.4037476901902435,False,,False
+e7p011|f4,e7p011,rich widow,rich window,5,11,window,widow,True,2.0,0.7403243191219673,-1.861800677215804,0.6290607042055609,False,,False
+e7p011|f5,e7p011,widow maker,window maker,0,6,window,widow,True,5.0,-4.413425591228432,-4.667884092931139,0.06486347562341731,False,,False
+e7p012|f0,e7p012,ore extraction,soar extraction,0,4,soar,ore,True,8.0,5.936977386474609,-3.610769383065275,0.018268853541593175,False,,False
+e7p012|f1,e7p012,ore body,soar body,0,4,soar,ore,True,6.0,6.153774261474609,-4.221755540091859,0.015174954711586384,False,,False
+e7p012|f2,e7p012,ore processing,soar processing,0,4,soar,ore,True,7.0,7.336391448974609,-4.962978860348159,0.005426976409425641,False,,False
+e7p012|f3,e7p012,iron ore,iron soar,5,9,soar,ore,True,1.0,8.863428115844727,-0.7344523323337349,0.0013951844966683298,True,1.0,True
+e7p012|f4,e7p012,copper ore,copper soar,7,11,soar,ore,True,3.0,8.827390670776367,-2.0549641678751627,0.0014410887054579712,False,,False
+e7p012|f5,e7p012,gold ore,gold soar,5,9,soar,ore,True,3.0,9.077873229980469,-2.0665796036455504,0.0011504070157856514,False,,False
+e7p012|f6,e7p012,silver ore,silver soar,7,11,soar,ore,True,3.0,5.309050559997559,-2.7439137180510826,0.0310670196791668,False,,False
+e7p012|f7,e7p012,nickel ore,nickel soar,7,11,soar,ore,True,3.0,7.886508941650391,-1.8222052820734582,0.0033381809956572225,False,,False
+e7p012|f8,e7p012,ore deposit,soar deposit,0,4,soar,ore,True,4.0,6.448696136474609,-3.3958974460055664,0.011770812869110567,False,,False
+e7p012|f9,e7p012,ore concentration,soar concentration,0,4,soar,ore,True,22.0,3.8774070739746094,-4.987645335046409,0.09914413460974228,False,,False
+e7p012|f10,e7p012,hard rock ore,hard rock soar,10,14,soar,ore,True,33.0,1.1603612899780273,-7.1666857812887805,0.5494627033718659,False,,False
+e7p012|f11,e7p012,ore mining,soar mining,0,4,soar,ore,True,5.0,6.854946136474609,-3.724550661409303,0.00827274158737617,False,,False
+e7p013|f0,e7p013,latitude lines,attitude lines,0,8,attitude,latitude,True,18.0,0.6883296966552734,-6.271577369524142,0.6372542317852066,False,,False
+e7p013|f1,e7p013,high latitude,high attitude,5,13,attitude,latitude,True,2.0,2.22265625,-2.1819170738760434,0.3200760526583055,False,,False
+e7p013|f2,e7p013,low latitude,low attitude,4,12,attitude,latitude,True,4.0,-0.37890625,-2.7599932221867007,0.6755179444457251,False,,False
+e7p013|f3,e7p013,latitude variance,attitude variance,0,8,attitude,latitude,True,17.0,-2.8995609283447266,-4.809841497791044,0.2048710609066011,False,,False
+e7p013|f4,e7p013,latitude variation,attitude variation,0,8,attitude,latitude,True,15.0,-0.30190467834472656,-4.25758969288076,0.6818823815955434,False,,False
+e7p013|f5,e7p013,latitude range,attitude range,0,8,attitude,latitude,True,9.0,1.2957515716552734,-3.7228393227255303,0.5203520879057355,False,,False
+e7p013|f6,e7p013,latitude adjustment,attitude adjustment,0,8,attitude,latitude,True,6.0,-1.3878421783447266,-2.8653538388337765,0.500059074563264,False,,False
+e7p013|f7,e7p013,latitude degree,attitude degree,0,8,attitude,latitude,True,3.0,2.6248531341552734,-2.35696287644636,0.24727054657243275,False,,False
+e7p013|f8,e7p013,latitude measurement,attitude measurement,0,8,attitude,latitude,True,11.0,-0.28237342834472656,-4.099136427112558,0.6832788017302518,False,,False
+e7p013|f9,e7p013,latitude difference,attitude difference,0,8,attitude,latitude,True,11.0,0.43637657165527344,-3.8722234869027083,0.6698989522276052,False,,False
+e7p013|f10,e7p013,latitude circle,attitude circle,0,8,attitude,latitude,True,8.0,1.5437984466552734,-3.632626159796189,0.46524852534064676,False,,False
+e7p013|f11,e7p013,latitude location,attitude location,0,8,attitude,latitude,True,3.0,4.840673446655273,-2.339154795290778,0.04582050511851824,False,,False
+e7p014|f0,e7p014,sing a song,sting a song,0,5,sting,sing,True,1.0,9.098163604736328,-0.6585744032950522,0.001129572151914155,True,1.0,True
+e7p014|f1,e7p014,sing along,sting along,0,5,sting,sing,True,9.0,4.570756912231445,-3.6457414603173817,0.05712019477115876,False,,False
+e7p014|f2,e7p014,sing out,sting out,0,5,sting,sing,True,16.0,4.844194412231445,-4.832297544749938,0.045688113995323465,False,,False
+e7p014|f3,e7p014,sing loudly,sting loudly,0,5,sting,sing,True,21.0,2.6381397247314453,-4.659445619748649,0.24508073858584326,False,,False
+e7p014|f4,e7p014,sing solo,sting solo,0,5,sting,sing,True,23.0,0.9477100372314453,-5.32159981671251,0.5923341850345093,False,,False
+e7p014|f5,e7p014,sing together,sting together,0,5,sting,sing,True,11.0,3.2602100372314453,-4.001449315970103,0.1581651400726815,False,,False
+e7p014|f6,e7p014,sing happily,sting happily,0,5,sting,sing,True,25.0,1.0492725372314453,-5.939549841047011,0.5723914878029915,False,,False
+e7p014|f7,e7p014,sing softly,sting softly,0,5,sting,sing,True,6.0,2.3441944122314453,-3.1910590567483723,0.2967816939416327,False,,False
+e7p014|f8,e7p014,sing karaoke,sting karaoke,0,5,sting,sing,True,14.0,2.2612781524658203,-4.938399630145145,0.3125585012823404,False,,False
+e7p014|f9,e7p014,sing live,sting live,0,5,sting,sing,True,22.0,-0.4761180877685547,-5.750682690718097,0.6655943102705404,False,,False
+e7p014|f10,e7p014,sing harmony,sting harmony,0,5,sting,sing,True,16.0,2.2260303497314453,-4.641631216946447,0.3194151284773626,False,,False
+e7p014|f11,e7p014,sing a capella,sting a capella,0,5,sting,sing,True,2.0,4.513286590576172,-1.6300557708946997,0.05984255108896913,False,,False
+e7p015|f0,e7p015,country inn,country min,8,11,min,inn,True,15.0,-1.962890625,-7.304121253660387,0.3731634580880535,False,,False
+e7p015|f1,e7p015,small inn,small min,6,9,min,inn,True,23.0,-3.48828125,-5.054787200440597,0.1335147356462773,False,,False
+e7p015|f2,e7p015,cozy inn,cozy min,5,8,min,inn,True,2.0,-0.6953125,-2.5899021091619936,0.6361802380280998,False,,False
+e7p015|f3,e7p015,bed and inn,bed and min,8,11,min,inn,True,22.0,-1.1875,-5.409885619557983,0.543716135470077,False,,False
+e7p015|f4,e7p015,quaint inn,quaint min,7,10,min,inn,True,5.0,-0.92578125,-4.472198019170225,0.5964893289406002,False,,False
+e7p015|f5,e7p015,traditional inn,traditional min,12,15,min,inn,True,25.0,-2.26171875,-5.199090378333025,0.3124733500171707,False,,False
+e7p015|f6,e7p015,local inn,local min,6,9,min,inn,True,23.0,-2.720703125,-5.183530953790875,0.23179038174142413,False,,False
+e7p015|f7,e7p015,old inn,old min,4,7,min,inn,True,20.0,-2.484375,-5.992042814431009,0.27128319002985873,False,,False
+e7p015|f8,e7p015,historic inn,historic min,9,12,min,inn,True,10.0,-1.5703125,-4.237342502158551,0.45931329418039735,False,,False
+e7p015|f9,e7p015,comfortable inn,comfortable min,12,15,min,inn,True,9.0,-0.40234375,-6.76808411219659,0.6733143364037784,False,,False
+e7p015|f10,e7p015,inn at,min at,0,3,min,inn,True,28.0,-2.9300670623779297,-5.662515851346992,0.20053341318666698,False,,False
+e7p015|f11,e7p015,guest inn,guest min,6,9,min,inn,True,7.0,-1.1953125,-4.400840282958722,0.5420526849682806,False,,False
+e7p016|f0,e7p016,ease in,cheese in,0,6,cheese,ease,True,14.0,0.3372001647949219,-4.225160666246353,0.6791336741963484,False,,False
+e7p016|f1,e7p016,ease out,cheese out,0,6,cheese,ease,True,8.0,1.8762626647949219,-3.745410065118705,0.3917101063573798,False,,False
+e7p016|f2,e7p016,ease up,cheese up,0,6,cheese,ease,True,9.0,0.8762626647949219,-3.7352100350833233,0.6056531547113683,False,,False
+e7p016|f3,e7p016,ease off,cheese off,0,6,cheese,ease,True,17.0,-0.049518585205078125,-4.609439102902005,0.6928407631984339,False,,False
+e7p016|f4,e7p016,ease into,cheese into,0,6,cheese,ease,True,11.0,1.0286064147949219,-3.4271237513908908,0.5765363218621102,False,,False
+e7p016|f5,e7p016,ease down,cheese down,0,6,cheese,ease,True,8.0,-0.10029983520507812,-3.539025854144011,0.6918912530006343,False,,False
+e7p016|f6,e7p016,ease through,cheese through,0,6,cheese,ease,True,24.0,0.055950164794921875,-5.15663391692123,0.692756031006871,False,,False
+e7p016|f7,e7p016,ease back,cheese back,0,6,cheese,ease,True,12.0,0.4036064147949219,-4.1809370340351,0.6731921583790228,False,,False
+e7p016|f8,e7p016,ease forward,cheese forward,0,6,cheese,ease,True,16.0,0.5500907897949219,-6.274848852035515,0.6567063204328182,False,,False
+e7p016|f9,e7p016,ease gently,cheese gently,0,6,cheese,ease,True,20.0,-2.533893585205078,-6.2216129783036145,0.26264025340416963,False,,False
+e7p016|f10,e7p016,ease smoothly,cheese smoothly,0,6,cheese,ease,True,9.0,1.0386161804199219,-3.7149253454937323,0.574533937290321,False,,False
+e7p016|f11,e7p016,ease carefully,cheese carefully,0,6,cheese,ease,True,32.0,-2.350299835205078,-8.68832302271263,0.29564000311990346,False,,False
+e7p017|f0,e7p017,treat someone badly,tree someone badly,0,4,tree,treat,True,1.0,5.547477738514343,-0.05610593437268408,0.025425813162542044,True,1.0,True
+e7p017|f1,e7p017,treat with respect,tree with respect,0,4,tree,treat,True,14.0,-1.7745285231766719,-3.953492353606668,0.41390175920129807,False,,False
+e7p017|f2,e7p017,treat like a king,tree like a king,0,4,tree,treat,True,2.0,0.8601584802917639,-1.8602635947464226,0.6085645744911242,False,,False
+e7p017|f3,e7p017,treat someone well,tree someone well,0,4,tree,treat,True,1.0,4.042959697844602,-0.11795044253156113,0.08710579648465636,True,2.0,True
+e7p017|f4,e7p017,treat with kindness,tree with kindness,0,4,tree,treat,True,4.0,0.31604457423423415,-2.990746184558705,0.680815835283308,False,,False
+e7p017|f5,e7p017,treat as equals,tree as equals,0,4,tree,treat,True,1.0,1.7533044141792153,-1.5713972758868096,0.41857753678170784,True,4.0,True
+e7p017|f6,e7p017,treat unfairly,tree unfairly,0,4,tree,treat,True,4.0,1.2503663222412134,-3.0157901365605215,0.5302249861489365,False,,False
+e7p017|f7,e7p017,treat with care,tree with care,0,4,tree,treat,True,2.0,1.055595752121171,-1.7758052852201978,0.5711150905784899,False,,False
+e7p017|f8,e7p017,treat someone nice,tree someone nice,0,4,tree,treat,True,1.0,2.88308223659073,-0.6449496946871538,0.20724470572196216,True,3.0,True
+e7p017|f9,e7p017,treat with disdain,tree with disdain,0,4,tree,treat,True,5.0,0.5532087224924789,-3.1954173595989053,0.656307442754019,False,,False
+e7p017|f10,e7p017,treat with contempt,tree with contempt,0,4,tree,treat,True,6.0,0.4862806950277756,-3.279059970370146,0.6644398846575377,False,,False
+e7p017|f11,e7p017,treat as a friend,tree as a friend,0,4,tree,treat,True,6.0,-0.8730147534029209,-3.7712326582544735,0.6062431308092787,False,,False
+e7p018|f0,e7p018,epic poem,pick poem,0,4,pick,epic,True,8.0,0.6359291076660156,-3.385280630680633,0.6450417389270513,False,,False
+e7p018|f1,e7p018,epic story,pick story,0,4,pick,epic,True,19.0,-0.5671958923339844,-4.6293727103766535,0.6544945459903935,False,,False
+e7p018|f2,e7p018,epic journey,pick journey,0,4,pick,epic,False,,,,,False,,False
+e7p018|f3,e7p018,epic tale,pick tale,0,4,pick,epic,False,,,,,False,,False
+e7p018|f4,e7p018,epic battle,pick battle,0,4,pick,epic,False,,,,,False,,False
+e7p018|f5,e7p018,epic saga,pick saga,0,4,pick,epic,False,,,,,False,,False
+e7p018|f6,e7p018,epic adventure,pick adventure,0,4,pick,epic,False,,,,,False,,False
+e7p018|f7,e7p018,epic quest,pick quest,0,4,pick,epic,True,28.0,-2.3035240173339844,-5.644208844549432,0.30445745573811667,False,,False
+e7p018|f8,e7p018,epic hero,pick hero,0,4,pick,epic,False,,,,,False,,False
+e7p018|f9,e7p018,epic legend,pick legend,0,4,pick,epic,False,,,,,False,,False
+e7p018|f10,e7p018,epic narrative,pick narrative,0,4,pick,epic,False,,,,,False,,False
+e7p018|f11,e7p018,epic myth,pick myth,0,4,pick,epic,False,,,,,False,,False
+e7p019|f0,e7p019,ping of the ball,pink of the ball,0,4,pink,ping,True,8.0,1.1730022430419922,-3.1324939890789842,0.5467923019923242,False,,False
+e7p019|f1,e7p019,ping of metal,pink of metal,0,4,pink,ping,True,10.0,1.00347900390625,-3.5232977349949834,0.5815184567313314,False,,False
+e7p019|f2,e7p019,ping off the wall,pink off the wall,0,4,pink,ping,True,5.0,-0.75067138671875,-3.4651649833700304,0.6273772269798894,False,,False
+e7p019|f3,e7p019,ping off,pink off,0,4,pink,ping,True,2.0,0.5438766479492188,-2.8341240657610847,0.657495557372437,False,,False
+e7p019|f4,e7p019,ping pong,pink pong,0,4,pink,ping,True,1.0,2.4484691619873047,-0.18494420348404006,0.27767032953016274,True,1.0,True
+e7p019|f5,e7p019,ping the ball,pink the ball,0,4,pink,ping,True,3.0,3.1874008178710938,-2.17120824954371,0.16680669080312732,False,,False
+e7p019|f6,e7p019,ping the sound,pink the sound,0,4,pink,ping,True,3.0,2.2811508178710938,-2.4880131457201173,0.30873167590775263,False,,False
+e7p019|f7,e7p019,ping sound,pink sound,0,4,pink,ping,True,9.0,-1.6397171020507812,-3.5214942948445973,0.4437981331587993,False,,False
+e7p019|f8,e7p019,ping into,pink into,0,4,pink,ping,True,3.0,1.4208297729492188,-2.3284733119730987,0.49272742164496686,False,,False
+e7p019|f9,e7p019,ping the surface,pink the surface,0,4,pink,ping,True,2.0,2.1952133178710938,-2.370953206666627,0.3254808382454334,False,,False
+e7p019|f10,e7p019,ping against,pink against,0,4,pink,ping,True,10.0,0.14934539794921875,-3.724060154678895,0.6903669283335849,False,,False
+e7p019|f11,e7p019,ping and echo,pink and echo,0,4,pink,ping,True,1.0,0.41381072998046875,-1.9618072422783541,0.672191874321287,True,2.0,True
+e7p019|f12,e7p019,ping the wall,pink the wall,0,4,pink,ping,True,2.0,2.4530258178710938,-2.4008121159965405,0.27685420624704493,False,,False

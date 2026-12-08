@@ -1,0 +1,229 @@
+{
+ "criteria": {
+  "possible_pairs": {
+   "value": 11,
+   "of": 20,
+   "min": 14,
+   "ok": false
+  },
+  "filled_cells": {
+   "value": 0.9545454545454546,
+   "min": 0.9,
+   "ok": true
+  },
+  "f5_pass_rate": {
+   "value": 0.697452229299363,
+   "min": 0.4,
+   "ok": true
+  }
+ },
+ "passed": false,
+ "diagnostics": {
+  "f1_rejected": {},
+  "f2": {
+   "frames": 214,
+   "pos_ok": 203,
+   "gate_ok": 48,
+   "kept": 38
+  },
+  "f3": {
+   "scenes": 76,
+   "ok": 23,
+   "reasons": {
+    "not_possible": 49,
+    "scene_length": 49,
+    "scene_names_word": 4
+   }
+  },
+  "f5_reasons": {
+   "shape": 11,
+   "length": 4,
+   "duplicate": 54,
+   "meta": 1,
+   "ending": 11,
+   "gloss_copy": 1,
+   "wp_count": 9,
+   "wa_present": 6
+  },
+  "per_pair": {
+   "e7p000": {
+    "w_p": "bet",
+    "w_a": "debt",
+    "stratum": "sub",
+    "frames_kept": 4,
+    "scenes_ok": 1,
+    "possible": true
+   },
+   "e7p001": {
+    "w_p": "leaf",
+    "w_a": "lease",
+    "stratum": "sub",
+    "frames_kept": 4,
+    "scenes_ok": 1,
+    "possible": true
+   },
+   "e7p002": {
+    "w_p": "compass",
+    "w_a": "campus",
+    "stratum": "sub",
+    "frames_kept": 4,
+    "scenes_ok": 2,
+    "possible": true
+   },
+   "e7p003": {
+    "w_p": "park",
+    "w_a": "bark",
+    "stratum": "sub",
+    "frames_kept": 1,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7p004": {
+    "w_p": "golf",
+    "w_a": "gulf",
+    "stratum": "sub",
+    "frames_kept": 4,
+    "scenes_ok": 2,
+    "possible": true
+   },
+   "e7p005": {
+    "w_p": "liver",
+    "w_a": "lover",
+    "stratum": "sub",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7p006": {
+    "w_p": "expensive",
+    "w_a": "extensive",
+    "stratum": "sub",
+    "frames_kept": 4,
+    "scenes_ok": 8,
+    "possible": true
+   },
+   "e7p007": {
+    "w_p": "calf",
+    "w_a": "cuff",
+    "stratum": "sub",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7p008": {
+    "w_p": "pump",
+    "w_a": "bump",
+    "stratum": "sub",
+    "frames_kept": 2,
+    "scenes_ok": 2,
+    "possible": true
+   },
+   "e7p009": {
+    "w_p": "buff",
+    "w_a": "beef",
+    "stratum": "sub",
+    "frames_kept": 1,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7p010": {
+    "w_p": "crate",
+    "w_a": "create",
+    "stratum": "indel",
+    "frames_kept": 4,
+    "scenes_ok": 1,
+    "possible": true
+   },
+   "e7p011": {
+    "w_p": "window",
+    "w_a": "widow",
+    "stratum": "indel",
+    "frames_kept": 2,
+    "scenes_ok": 2,
+    "possible": true
+   },
+   "e7p012": {
+    "w_p": "soar",
+    "w_a": "ore",
+    "stratum": "indel",
+    "frames_kept": 1,
+    "scenes_ok": 1,
+    "possible": true
+   },
+   "e7p013": {
+    "w_p": "attitude",
+    "w_a": "latitude",
+    "stratum": "indel",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7p014": {
+    "w_p": "sting",
+    "w_a": "sing",
+    "stratum": "indel",
+    "frames_kept": 1,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7p015": {
+    "w_p": "min",
+    "w_a": "inn",
+    "stratum": "indel",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7p016": {
+    "w_p": "cheese",
+    "w_a": "ease",
+    "stratum": "indel",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7p017": {
+    "w_p": "tree",
+    "w_a": "treat",
+    "stratum": "indel",
+    "frames_kept": 4,
+    "scenes_ok": 1,
+    "possible": true
+   },
+   "e7p018": {
+    "w_p": "pick",
+    "w_a": "epic",
+    "stratum": "indel",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7p019": {
+    "w_p": "pink",
+    "w_a": "ping",
+    "stratum": "indel",
+    "frames_kept": 2,
+    "scenes_ok": 2,
+    "possible": true
+   }
+  },
+  "candidates": {
+   "v4": 219,
+   "v2": 399
+  },
+  "diversity": {
+   "v4": {
+    "distinct2": 0.6155143338954469,
+    "template_rate": 0.2876712328767123
+   },
+   "v2": {
+    "distinct2": 0.6656591490351081,
+    "template_rate": 0.42355889724310775
+   }
+  },
+  "gate_pass": {
+   "v2": 0.496,
+   "v4": 0.671
+  }
+ }
+}

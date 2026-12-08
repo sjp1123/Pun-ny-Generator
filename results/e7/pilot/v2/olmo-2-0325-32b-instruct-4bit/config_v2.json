@@ -1,0 +1,44 @@
+{
+  "step": "v2",
+  "split": "pilot",
+  "gen": "olmo-2-0325-32b-instruct-4bit",
+  "limit": null,
+  "prompts_sha256": {
+    "f1_frames": "7a2d69cd4872a3764f74ef2dc2f219905bb532cac62c7a81875b6c046f69e779",
+    "f3_situation": "32e0671ffedf7696534076edb65ebf9ba19a82cd8806f365d96c5456406c0810",
+    "f4_riddle": "44b7faa4dc7009f6fd41e03f7d753d8bf5fabc87da38b3b60371651ec9e57a64",
+    "f4_oneliner": "d8b2cd219bc195bed84afe54f4c34459333fb8ebde690a8860d03bbf8c70cc61"
+  },
+  "samples_sha256": "ef818040e32f6d8857a8fdacd245eecc794cc52856365c39ffd8bd5a2942696e",
+  "seed": 20261112,
+  "git": {
+    "commit": "6decbeba030eaf4bf06f49400c36b10f883957f5",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e7_generate.py",
+    "v2",
+    "--split",
+    "pilot",
+    "--model",
+    "allenai/OLMo-2-0325-32B-Instruct",
+    "--load-4bit"
+  ],
+  "generator": null,
+  "v2_prompts_sha256": {
+    "s1_riddle": "bd224dac6979fa29a92209c74cc660f631bd63f4332f5d4972a0fb47f94ffbf0",
+    "s1_oneliner": "3f917e2c95e390cd4842874d8f5b02789a2872a034b50e119cc5f7c482f1d04d",
+    "s3_riddle": "964de3201588086f53fafb419408ec356939e10387ab3d03964d9af40bc1832b",
+    "s3_oneliner": "b99296396c6e6e6f13bbac3b85099f2f66d45b1a126f7353386d4208dd78fdc6",
+    "s4_riddle": "1868c4ae3b4c619aef65ce70785146c67a2aceec09a7db523d025ca7f64bd3ce",
+    "s4_oneliner": "62920935b4273eb9bd4315b06d7b7fbc48984fa2ff5979698a753151d7d2d795",
+    "b1_single": "6379893bf9cd1b8e0131fc70519ef34ca24d18d3fd9b4b95fe5a883f8fb7bd58",
+    "b0_free": "4000b94b62732a44cfe3da1906a55ecfde287d5e024f693bf13cefab96fa3eb8",
+    "pick": "4e0aa97c182c72b41170979f22fb8ba11c14a888cec34670a5335d05a0cdc359",
+    "judge_success": "4fb80b6f21d24d51bebd5e573a9d3797321bf8ad2c6115c8455cee272d1c3a3a",
+    "judge_works": "10e2cb6844fdb420796f15dff240123e571d0376cd7af3bf82c8ec2ed907c305",
+    "judge_funny": "870dd9000e523f9058afb2b34ab02b9a1f342274b52f234e48c15b3dfc441bb4"
+  },
+  "max_calls": 60,
+  "checks": "E5 v2 + 뜻풀이 베끼기 + 메타 (7.8)"
+}
