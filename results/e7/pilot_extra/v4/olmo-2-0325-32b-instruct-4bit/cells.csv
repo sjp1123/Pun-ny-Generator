@@ -1,0 +1,19 @@
+cell,pair_id,format,possible,n_frames,cap_lifted,n_cand,n_calls,underfilled,generation_failed,fails
+e7x000:riddle,e7x000,riddle,True,1,True,10,12,False,False,"{""length"": 1, ""shape"": 1}"
+e7x000:oneliner,e7x000,oneliner,True,1,True,10,14,False,False,"{""ending"": 3, ""duplicate"": 1}"
+e7x001:riddle,e7x001,riddle,True,3,False,10,10,False,False,{}
+e7x001:oneliner,e7x001,oneliner,True,3,False,10,13,False,False,"{""ending"": 3}"
+e7x006:riddle,e7x006,riddle,True,1,True,10,12,False,False,"{""shape"": 2}"
+e7x006:oneliner,e7x006,oneliner,True,1,True,10,22,False,False,"{""duplicate"": 12}"
+e7x007:riddle,e7x007,riddle,True,2,True,10,11,False,False,"{""shape"": 1}"
+e7x007:oneliner,e7x007,oneliner,True,2,True,10,13,False,False,"{""wp_count"": 2, ""duplicate"": 1}"
+e7x008:riddle,e7x008,riddle,True,4,False,10,11,False,False,"{""shape"": 1}"
+e7x008:oneliner,e7x008,oneliner,True,4,False,10,14,False,False,"{""ending"": 3, ""duplicate"": 1}"
+e7x009:riddle,e7x009,riddle,True,2,True,10,10,False,False,{}
+e7x009:oneliner,e7x009,oneliner,True,2,True,10,10,False,False,{}
+e7x011:riddle,e7x011,riddle,True,4,False,10,12,False,False,"{""length"": 2}"
+e7x011:oneliner,e7x011,oneliner,True,4,False,10,12,False,False,"{""ending"": 2}"
+e7x012:riddle,e7x012,riddle,True,3,False,10,11,False,False,"{""shape"": 1}"
+e7x012:oneliner,e7x012,oneliner,True,3,False,10,10,False,False,{}
+e7x013:riddle,e7x013,riddle,True,3,False,10,12,False,False,"{""shape"": 2}"
+e7x013:oneliner,e7x013,oneliner,True,3,False,10,11,False,False,"{""duplicate"": 1}"

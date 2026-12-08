@@ -1,0 +1,28 @@
+{
+  "step": "frame_gate",
+  "split": "pilot_extra",
+  "gen": "olmo-2-0325-32b-instruct-4bit",
+  "limit": null,
+  "prompts_sha256": {
+    "f1_frames": "7a2d69cd4872a3764f74ef2dc2f219905bb532cac62c7a81875b6c046f69e779",
+    "f3_situation": "32e0671ffedf7696534076edb65ebf9ba19a82cd8806f365d96c5456406c0810",
+    "f4_riddle": "44b7faa4dc7009f6fd41e03f7d753d8bf5fabc87da38b3b60371651ec9e57a64",
+    "f4_oneliner": "d8b2cd219bc195bed84afe54f4c34459333fb8ebde690a8860d03bbf8c70cc61"
+  },
+  "samples_sha256": "ccb0228d26f25c9649957e8a5c3530a8e3b11a8c285f1c50dcd265d7970d9356",
+  "seed": 20261112,
+  "git": {
+    "commit": "379133223bfcff08b0a90f5d7e655f17fae78493",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e7_generate.py",
+    "frame_gate",
+    "--split",
+    "pilot_extra"
+  ],
+  "listener": "pythia-1.4b",
+  "gamma": 1.0,
+  "A_threshold": 0.0003307445991248063,
+  "freq": false
+}

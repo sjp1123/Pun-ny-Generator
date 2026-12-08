@@ -1,0 +1,42 @@
+{
+  "step": "frames",
+  "split": "pilot_extra",
+  "gen": "olmo-2-0325-32b-instruct-4bit",
+  "limit": null,
+  "prompts_sha256": {
+    "f1_frames": "7a2d69cd4872a3764f74ef2dc2f219905bb532cac62c7a81875b6c046f69e779",
+    "f3_situation": "32e0671ffedf7696534076edb65ebf9ba19a82cd8806f365d96c5456406c0810",
+    "f4_riddle": "44b7faa4dc7009f6fd41e03f7d753d8bf5fabc87da38b3b60371651ec9e57a64",
+    "f4_oneliner": "d8b2cd219bc195bed84afe54f4c34459333fb8ebde690a8860d03bbf8c70cc61"
+  },
+  "samples_sha256": "ccb0228d26f25c9649957e8a5c3530a8e3b11a8c285f1c50dcd265d7970d9356",
+  "seed": 20261112,
+  "git": {
+    "commit": "379133223bfcff08b0a90f5d7e655f17fae78493",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e7_generate.py",
+    "frames",
+    "--split",
+    "pilot_extra",
+    "--model",
+    "allenai/OLMo-2-0325-32B-Instruct",
+    "--load-4bit"
+  ],
+  "generator": {
+    "backend": "hf",
+    "model": "allenai/OLMo-2-0325-32B-Instruct",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "revision": "6be039a1d9a088cf7f1b835cf1f570d0eac956f8",
+    "quantization": "bitsandbytes nf4 (4bit)",
+    "transformers": "5.22.2",
+    "torch": "2.15.0+cu132"
+  },
+  "decode": {
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "max_new_tokens": 200
+  }
+}

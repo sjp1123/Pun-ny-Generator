@@ -12,10 +12,10 @@
   "gen": "olmo-2-0325-32b-instruct-4bit",
   "temperature": 0.0,
   "prompt": "e5/judge_val/prompts/works_pair.txt",
-  "n": 618,
+  "n": 973,
   "seed": 20261112,
   "git": {
-    "commit": "6decbeba030eaf4bf06f49400c36b10f883957f5",
+    "commit": "379133223bfcff08b0a90f5d7e655f17fae78493",
     "dirty": false
   },
   "argv": [

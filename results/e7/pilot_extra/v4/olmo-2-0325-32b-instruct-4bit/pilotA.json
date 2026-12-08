@@ -1,0 +1,263 @@
+{
+ "criteria": {
+  "possible_pairs": {
+   "value": 13,
+   "of": 24,
+   "min": 14,
+   "ok": false
+  },
+  "filled_cells": {
+   "value": 1.0,
+   "min": 0.9,
+   "ok": true
+  },
+  "f5_pass_rate": {
+   "value": 0.8181818181818182,
+   "min": 0.4,
+   "ok": true
+  }
+ },
+ "passed": false,
+ "diagnostics": {
+  "f1_rejected": {
+   "wa_count": 5,
+   "wa_other_form": 1,
+   "length": 2,
+   "duplicate": 2
+  },
+  "f2": {
+   "frames": 262,
+   "pos_ok": 260,
+   "gate_ok": 92,
+   "kept": 52
+  },
+  "f3": {
+   "scenes": 104,
+   "ok": 50,
+   "reasons": {
+    "not_possible": 51,
+    "scene_length": 51,
+    "scene_names_word": 3
+   }
+  },
+  "f5_reasons": {
+   "length": 3,
+   "shape": 8,
+   "ending": 11,
+   "duplicate": 16,
+   "wp_count": 2
+  },
+  "per_pair": {
+   "e7x000": {
+    "w_p": "core",
+    "w_a": "care",
+    "stratum": "sub",
+    "frames_kept": 3,
+    "scenes_ok": 2,
+    "possible": true
+   },
+   "e7x001": {
+    "w_p": "damp",
+    "w_a": "dump",
+    "stratum": "sub",
+    "frames_kept": 4,
+    "scenes_ok": 4,
+    "possible": true
+   },
+   "e7x002": {
+    "w_p": "pale",
+    "w_a": "bale",
+    "stratum": "sub",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7x003": {
+    "w_p": "dame",
+    "w_a": "dime",
+    "stratum": "sub",
+    "frames_kept": 1,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7x004": {
+    "w_p": "slim",
+    "w_a": "slam",
+    "stratum": "sub",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7x005": {
+    "w_p": "bitter",
+    "w_a": "deter",
+    "stratum": "sub",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7x006": {
+    "w_p": "pearl",
+    "w_a": "pull",
+    "stratum": "sub",
+    "frames_kept": 4,
+    "scenes_ok": 1,
+    "possible": true
+   },
+   "e7x007": {
+    "w_p": "line",
+    "w_a": "lane",
+    "stratum": "sub",
+    "frames_kept": 2,
+    "scenes_ok": 4,
+    "possible": true
+   },
+   "e7x008": {
+    "w_p": "file",
+    "w_a": "fail",
+    "stratum": "sub",
+    "frames_kept": 4,
+    "scenes_ok": 6,
+    "possible": true
+   },
+   "e7x009": {
+    "w_p": "dry",
+    "w_a": "try",
+    "stratum": "sub",
+    "frames_kept": 4,
+    "scenes_ok": 3,
+    "possible": true
+   },
+   "e7x010": {
+    "w_p": "hare",
+    "w_a": "hear",
+    "stratum": "sub",
+    "frames_kept": 1,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7x011": {
+    "w_p": "fender",
+    "w_a": "vendor",
+    "stratum": "sub",
+    "frames_kept": 4,
+    "scenes_ok": 8,
+    "possible": true
+   },
+   "e7x012": {
+    "w_p": "alley",
+    "w_a": "algae",
+    "stratum": "indel",
+    "frames_kept": 3,
+    "scenes_ok": 5,
+    "possible": true
+   },
+   "e7x013": {
+    "w_p": "complete",
+    "w_a": "compete",
+    "stratum": "indel",
+    "frames_kept": 4,
+    "scenes_ok": 4,
+    "possible": true
+   },
+   "e7x014": {
+    "w_p": "role",
+    "w_a": "roller",
+    "stratum": "indel",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7x015": {
+    "w_p": "quote",
+    "w_a": "quota",
+    "stratum": "indel",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7x016": {
+    "w_p": "twin",
+    "w_a": "tin",
+    "stratum": "indel",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7x017": {
+    "w_p": "tanker",
+    "w_a": "anchor",
+    "stratum": "indel",
+    "frames_kept": 4,
+    "scenes_ok": 6,
+    "possible": true
+   },
+   "e7x018": {
+    "w_p": "cell",
+    "w_a": "spell",
+    "stratum": "indel",
+    "frames_kept": 2,
+    "scenes_ok": 4,
+    "possible": true
+   },
+   "e7x019": {
+    "w_p": "oppose",
+    "w_a": "suppose",
+    "stratum": "indel",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7x020": {
+    "w_p": "health",
+    "w_a": "hell",
+    "stratum": "indel",
+    "frames_kept": 4,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7x021": {
+    "w_p": "pan",
+    "w_a": "plan",
+    "stratum": "indel",
+    "frames_kept": 4,
+    "scenes_ok": 2,
+    "possible": true
+   },
+   "e7x022": {
+    "w_p": "board",
+    "w_a": "border",
+    "stratum": "indel",
+    "frames_kept": 0,
+    "scenes_ok": 0,
+    "possible": false
+   },
+   "e7x023": {
+    "w_p": "dive",
+    "w_a": "drive",
+    "stratum": "indel",
+    "frames_kept": 4,
+    "scenes_ok": 1,
+    "possible": true
+   }
+  },
+  "candidates": {
+   "v4": 180,
+   "v2": 175
+  },
+  "diversity": {
+   "v4": {
+    "distinct2": 0.6326021934197408,
+    "template_rate": 0.2777777777777778
+   },
+   "v2": {
+    "distinct2": 0.6817713697219362,
+    "template_rate": 0.4228571428571429
+   }
+  },
+  "gate_pass": {
+   "v2": 0.629,
+   "v4": 0.622
+  }
+ }
+}
