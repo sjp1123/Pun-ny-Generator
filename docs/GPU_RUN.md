@@ -6,7 +6,8 @@
 - **D. E6 채점기 판정**: 끝 (2026-12-02, 확인에서 실패, `docs/E6_DESIGN.md` 2.4).
 - **E. E6 생성 파일럿 (v2 vs v3)**: 끝(두 회차 모두 통과 못 함, E6_DESIGN 4.3).
 - **F. E7 Δ_p 검증**: 끝(통과 못 함, E7_DESIGN 8.2).
-- **G. E7 파일럿 A (v4 vs v2)**: 1회차 끝(가능 쌍 11/20). **지금 돌릴 것: G-2 (쌍 늘리기).** 설계 `docs/E7_DESIGN.md` 9.3b.
+- **G. E7 파일럿 (v4 vs v2)**: 끝(파일럿 B 40:40, 통과 못 함, E7_DESIGN 9.3c).
+- **H. E8 생성기 비교 (OLMo vs Qwen2.5-32B)**: **지금 돌릴 것.** 아래 맨 끝 절.
 
 ## 0. 준비물
 
@@ -319,3 +320,19 @@ python -X utf8 experiments/e7_pilot.py judge
 
 - `select`는 "pilot 가능 11쌍, 더 필요 9쌍, pilot_extra 가능 N/24쌍 → 고름 9쌍"처럼 한 줄을 낸다. 모자라면 그 수도 낸다.
 - `results/e7/pilot_extra/`와 `results/e7/pilot/judge_phi-4-4bit/`를 커밋해서 올린다. 후보 목록과 판정 결과는 열지 않는다.
+
+## H — E8 파일럿: 생성기 비교 (docs/E8_DESIGN.md)
+
+새 파일럿 20쌍 × 2형식을 v2로, 생성기만 바꿔 두 번 만든다. Qwen2.5-32B-Instruct는 처음 실행할 때 Hugging Face에서 받는다
+(원본 가중치 약 65GB, 4비트로 올림). 받기 전에 디스크 여유를 확인한다: `df -h ~/.cache/huggingface`
+
+```bash
+git pull
+python -X utf8 experiments/e8_generate.py --split pilot --model allenai/OLMo-2-0325-32B-Instruct --load-4bit
+python -X utf8 experiments/e8_generate.py --split pilot --model Qwen/Qwen2.5-32B-Instruct --load-4bit
+python -X utf8 experiments/e8_pilot.py judge
+```
+
+- 출력: `results/e8/pilot/olmo-2-0325-32b-instruct-4bit/`, `results/e8/pilot/qwen2.5-32b-instruct-4bit/`, `results/e8/pilot/judge_phi-4-4bit/`.
+  커밋해서 올린다. 끊겨도 다시 돌리면 끝난 시도는 기록에서 읽는다.
+- 연구자는 후보 목록과 판정 결과를 열지 않는다. A/B 평가지는 원래 PC에서 `e8_pilot.py sheet`로 만든다.
