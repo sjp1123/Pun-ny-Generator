@@ -1,0 +1,20 @@
+{
+  "judge": {
+    "model": "microsoft/phi-4",
+    "note": "모두 기록에서 읽음"
+  },
+  "base": "olmo-2-0325-32b-instruct-4bit",
+  "new": "qwen2.5-32b-instruct-4bit-dq",
+  "temperature": 0.0,
+  "prompt": "e5/judge_val/prompts/works_pair.txt",
+  "n": 782,
+  "seed": 20261112,
+  "git": {
+    "commit": "f36202c5b531d63c4b984f1ec353d712d8801f73",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e8_pilot.py",
+    "judge"
+  ]
+}

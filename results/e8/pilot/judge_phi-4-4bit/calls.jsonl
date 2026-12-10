@@ -1,0 +1,782 @@
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:riddle#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:riddle#8", "raw": "No. The sentence is not a successful pun because \"lush"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:oneliner#1", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:oneliner#4", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:oneliner#6", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:oneliner#8", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p000:oneliner#9", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:riddle#0", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:riddle#1", "raw": "No. \n\nThe sentence \"What's a fanatic at the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:riddle#2", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:riddle#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:riddle#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:riddle#6", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:riddle#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:riddle#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:oneliner#0", "raw": "No. \n\nThe sentence attempts to use \"nut\" to"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:oneliner#1", "raw": "No, this sentence is not a successful pun. A successful"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:oneliner#5", "raw": "No. \n\nThe sentence attempts to use \"nut\" to"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:oneliner#7", "raw": "No. \n\nThe sentence attempts to use \"nut\" to"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:oneliner#8", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p001:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:riddle#5", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:riddle#7", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:oneliner#4", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:oneliner#6", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p002:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:oneliner#5", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p003:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:riddle#1", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:riddle#3", "raw": "No. The sentence does not successfully create a pun because the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:riddle#4", "raw": "No. The sentence is not a successful pun because \"fr"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:riddle#8", "raw": "No. \n\nThe sentence is not a successful pun because \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:riddle#9", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:oneliner#3", "raw": "Yes, the sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p004:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:riddle#1", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:riddle#2", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:riddle#4", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:riddle#6", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:riddle#8", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:oneliner#1", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:oneliner#4", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:oneliner#5", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:oneliner#6", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:oneliner#7", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p005:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:oneliner#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:oneliner#8", "raw": "Yes, the sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p006:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:riddle#1", "raw": "Yes, this sentence is a successful pun. It uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:riddle#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:riddle#4", "raw": "No. \n\nThe sentence attempts to create a pun by using"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:riddle#5", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:riddle#6", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:riddle#8", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:riddle#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:oneliner#6", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p007:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:riddle#0", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:riddle#1", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:riddle#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:riddle#5", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:riddle#6", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:riddle#8", "raw": "No. \n\nThe sentence attempts to use \"bit\" to"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:riddle#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:oneliner#0", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:oneliner#1", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:oneliner#2", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:oneliner#3", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:oneliner#4", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:oneliner#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:oneliner#6", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:oneliner#7", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:oneliner#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p008:oneliner#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:riddle#1", "raw": "Yes, this sentence is a successful pun. It uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:riddle#7", "raw": "No. The sentence is not a successful pun because \"weight"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:oneliner#0", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:oneliner#1", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:oneliner#2", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:oneliner#3", "raw": "No. The sentence is not a successful pun because \"weight"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:oneliner#4", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:oneliner#5", "raw": "No, this sentence is not a successful pun. The word"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:oneliner#6", "raw": "No. The sentence is not a successful pun because \"weight"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:oneliner#7", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p009:oneliner#9", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:riddle#6", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:oneliner#1", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:oneliner#2", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:oneliner#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:oneliner#4", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:oneliner#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:oneliner#6", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:oneliner#7", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:oneliner#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p010:oneliner#9", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:riddle#6", "raw": "No. The sentence is not a successful pun because it does"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:riddle#8", "raw": "Yes, this sentence is a successful pun. It plays on"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:oneliner#5", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p011:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:riddle#1", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:riddle#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:riddle#4", "raw": "No, this sentence is not a successful pun. The word"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:riddle#7", "raw": "No. The sentence is not a successful pun because \"pace"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:riddle#8", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:riddle#9", "raw": "No. The sentence is not a successful pun because \"pace"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:oneliner#0", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:oneliner#1", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:oneliner#2", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:oneliner#3", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:oneliner#4", "raw": "No. \n\nThe sentence \"At our present tempo, so"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:oneliner#5", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:oneliner#6", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:oneliner#8", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p012:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:oneliner#0", "raw": "No. The sentence is not a successful pun because \"know"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:oneliner#6", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p013:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:oneliner#1", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:oneliner#7", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p014:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:riddle#7", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:riddle#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p015:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:riddle#2", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:riddle#4", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:oneliner#2", "raw": "No. The sentence does not successfully create a pun because the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:oneliner#3", "raw": "No. The sentence does not successfully create a pun because the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:oneliner#4", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:oneliner#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:oneliner#6", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:oneliner#7", "raw": "No. \n\nThe sentence attempts to use \"bend\""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:oneliner#8", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p016:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:riddle#0", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:riddle#6", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p017:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:riddle#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:riddle#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:riddle#8", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:oneliner#2", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:oneliner#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p018:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:riddle#1", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:riddle#2", "raw": "No. \n\nThe sentence attempts to use \"stock\" to"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:riddle#3", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:riddle#4", "raw": "No. \n\nThe sentence \"What's the market like in"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:oneliner#0", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:oneliner#1", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:oneliner#2", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:oneliner#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:oneliner#4", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:oneliner#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:oneliner#6", "raw": "No, the sentence is not a successful pun. For a"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:oneliner#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:oneliner#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|olmo-2-0325-32b-instruct-4bit:e8p019:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:riddle#0", "raw": "No. The sentence is not a successful pun because \"lush"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:riddle#3", "raw": "No. The sentence is not a successful pun because \"lush"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:riddle#4", "raw": "No. The sentence is not a successful pun because \"lush"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:riddle#6", "raw": "No. The sentence is not a successful pun because \"lush"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:riddle#7", "raw": "No. \n\nThe sentence is not a successful pun because \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:riddle#8", "raw": "No. \n\nThe sentence is not a successful pun because \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:riddle#9", "raw": "No. The sentence is not a successful pun because \"lush"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:oneliner#0", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:oneliner#1", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:oneliner#2", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:oneliner#3", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:oneliner#4", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p000:oneliner#9", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:riddle#0", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:riddle#1", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:riddle#2", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:riddle#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:riddle#4", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:riddle#6", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:riddle#8", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:riddle#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:oneliner#2", "raw": "No. \n\nThe sentence attempts to use \"nut\" to"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:oneliner#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p001:oneliner#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p002:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:oneliner#1", "raw": "No. The sentence is not a successful pun because \"sell"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:oneliner#2", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:oneliner#4", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:oneliner#7", "raw": "No. The sentence is not a successful pun because \"sell"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:oneliner#8", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p003:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:riddle#0", "raw": "No. The sentence is not a successful pun because \"fr"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:riddle#1", "raw": "No. The sentence is not a successful pun because \"fr"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:riddle#2", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:riddle#3", "raw": "Yes, the sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:riddle#4", "raw": "No. The sentence is not a successful pun because \"fr"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:riddle#5", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:riddle#6", "raw": "Yes, the sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:riddle#7", "raw": "No. The sentence is not a successful pun because it does"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:riddle#8", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:riddle#9", "raw": "No. The sentence is not a successful pun because it does"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:oneliner#2", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:oneliner#4", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:oneliner#6", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:oneliner#7", "raw": "No. \n\nThe sentence attempts to use \"frank\""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p004:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:riddle#1", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:oneliner#0", "raw": "Yes, the sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p005:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:riddle#8", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p006:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:riddle#2", "raw": "Yes, this sentence is a successful pun. It uses the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:riddle#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:riddle#9", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:oneliner#1", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:oneliner#5", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:oneliner#8", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p007:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:riddle#0", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:riddle#1", "raw": "No, this sentence is not a successful pun. A successful"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:riddle#2", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:riddle#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:riddle#4", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:riddle#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:riddle#6", "raw": "No. \n\nThe sentence is intended to be a pun,"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:riddle#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:riddle#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:oneliner#0", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:oneliner#1", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:oneliner#2", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:oneliner#3", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:oneliner#4", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:oneliner#5", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:oneliner#6", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:oneliner#7", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:oneliner#8", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p008:oneliner#9", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:oneliner#0", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:oneliner#1", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:oneliner#2", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:oneliner#4", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:oneliner#5", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:oneliner#7", "raw": "No, this sentence is not a successful pun. The word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p009:oneliner#9", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p010:riddle#0", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p010:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p010:riddle#2", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p010:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p010:riddle#4", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p010:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p010:riddle#6", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p010:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p010:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p010:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p010:oneliner#0", "raw": "No. \n\nThe sentence attempts to use \"task\" to"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:oneliner#0", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:oneliner#1", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:oneliner#4", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:oneliner#5", "raw": "No, this sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:oneliner#6", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p011:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:riddle#0", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:riddle#2", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:riddle#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:riddle#6", "raw": "No. \n\nThe sentence attempts to use \"pace\" to"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:riddle#9", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:oneliner#3", "raw": "No, this sentence is not a successful pun. For a"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p012:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:oneliner#7", "raw": "No, the sentence is not a successful pun. While \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p013:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:oneliner#1", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p014:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:oneliner#0", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:oneliner#2", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:oneliner#5", "raw": "No. The sentence does not successfully create a pun because the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:oneliner#7", "raw": "No. \n\nThe sentence attempts to use \"flavor\""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p015:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:riddle#3", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:riddle#5", "raw": "Yes, the sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:oneliner#0", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:oneliner#1", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:oneliner#3", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:oneliner#4", "raw": "No. The sentence is not a successful pun because \"b"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:oneliner#7", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:oneliner#8", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p016:oneliner#9", "raw": "No. \n\nThe sentence is not a successful pun because the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:riddle#2", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:riddle#7", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:riddle#8", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p017:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:riddle#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:riddle#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:riddle#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:riddle#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:oneliner#0", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:oneliner#1", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:oneliner#2", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:oneliner#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:oneliner#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:oneliner#5", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:oneliner#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:oneliner#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:oneliner#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p018:oneliner#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:riddle#0", "raw": "No. The sentence is not a successful pun because the word"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:riddle#1", "raw": "No. \n\nThe sentence attempts to use \"stock\" to"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:riddle#2", "raw": "Yes. The sentence is a successful pun because it uses the"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:riddle#3", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:riddle#4", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:riddle#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:riddle#6", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:riddle#7", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:riddle#8", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:riddle#9", "raw": "Yes, this sentence is a successful pun. The word \""}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:oneliner#0", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:oneliner#1", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:oneliner#2", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:oneliner#3", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:oneliner#4", "raw": "No. \n\nFor a pun to be successful, both meanings"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:oneliner#5", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:oneliner#6", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:oneliner#7", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:oneliner#8", "raw": "No. \n\nThe sentence does not successfully create a pun because"}
+{"call_id": "works|qwen2.5-32b-instruct-4bit-dq:e8p019:oneliner#9", "raw": "No, this sentence is not a successful pun. A successful"}
