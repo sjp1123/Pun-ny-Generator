@@ -1,0 +1,53 @@
+{
+  "all": {
+    "n": 79,
+    "ties": 0,
+    "decided": 79,
+    "new": 43,
+    "base": 36,
+    "share_new": 0.5443037974683544,
+    "p_two_sided": 0.499896876860327
+  },
+  "by_format": {
+    "oneliner": {
+      "n": 39,
+      "ties": 0,
+      "decided": 39,
+      "new": 20,
+      "base": 19,
+      "share_new": 0.5128205128205128,
+      "p_two_sided": 1.0
+    },
+    "riddle": {
+      "n": 40,
+      "ties": 0,
+      "decided": 40,
+      "new": 23,
+      "base": 17,
+      "share_new": 0.575,
+      "p_two_sided": 0.42959050784338615
+    }
+  },
+  "by_stratum": {
+    "indel": {
+      "n": 39,
+      "ties": 0,
+      "decided": 39,
+      "new": 23,
+      "base": 16,
+      "share_new": 0.5897435897435898,
+      "p_two_sided": 0.3367836351899315
+    },
+    "sub": {
+      "n": 40,
+      "ties": 0,
+      "decided": 40,
+      "new": 20,
+      "base": 20,
+      "share_new": 0.5,
+      "p_two_sided": 1.0
+    }
+  },
+  "share_min": 0.6,
+  "use_new": false
+}

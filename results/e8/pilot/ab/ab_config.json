@@ -1,0 +1,6 @@
+{
+  "base": "olmo-2-0325-32b-instruct-4bit",
+  "new": "qwen2.5-32b-instruct-4bit-dq",
+  "per_cell": 2,
+  "seed": "stable_seed(\"e8\", \"pilot_ab\")"
+}

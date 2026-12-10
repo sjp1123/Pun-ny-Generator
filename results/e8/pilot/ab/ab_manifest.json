@@ -1,0 +1,8 @@
+{
+ "received": "2026-12-10",
+ "round": 1,
+ "sheet_sha256": "8247efea268d79bc4f7dc5a3c0c5c66d6344dcc0fd3ce088657de4e8e2b22c4c",
+ "last_saved_by_rater": "2026-12-10T21:18:40",
+ "key_sha256": "c8d86ae9229766a91612d8373bab28d08321379b3ad74456dece521961578ab4",
+ "note": "연구자 블라인드 A/B 답(1회차, 79문항). 답을 받을 때까지 열쇠와 phi-4 판정 결과는 열지 않았다. 판단에만 쓰고 결과 수치로 보고하지 않는다(E8_DESIGN 4절)."
+}

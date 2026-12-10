@@ -119,6 +119,9 @@ def judge(a):
         p = re.sub(r"\{(\w+)\}", lambda m: str(dict(text=r.text, w_p=wp, w_a=r.w_a).get(m.group(1), m.group(0))), tmpl)
         rows.append(dict(cand_id=r.cand_id, gen=r.gen, cell=r.cell, pair_id=r.pair_id, works=yes_no(J.ask(f"works|{r.cand_id}", p))))
     pd.DataFrame(rows).to_csv(out / "answers.csv", index=False)
+    if J.gen is None and (out / "config.json").exists():  # 모두 기록에서 읽은 재실행이면 처음 실행의 기록(판정기 해시)을 남겨 둔다
+        print(f"판정 {len(rows)}개 → {out} (모두 기록에서 읽음: config.json은 그대로 둔다)")
+        return
     info = J.gen.info if J.gen is not None else dict(model=a.judge, note="모두 기록에서 읽음")
     write_config(out, dict(judge=info, base=a.base, new=a.new, temperature=0.0, prompt="e5/judge_val/prompts/works_pair.txt", n=len(rows)))
     print(f"판정 {len(rows)}개 → {out}")
