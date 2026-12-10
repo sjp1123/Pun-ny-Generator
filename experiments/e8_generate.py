@@ -7,9 +7,9 @@ v2 한 번의 시도는 e6_generate.run_attempt(E5 본 실행 설정 + 뜻풀이
 
 사용 (GPU):
   python -X utf8 experiments/e8_generate.py --split pilot --model allenai/OLMo-2-0325-32B-Instruct --load-4bit
-  python -X utf8 experiments/e8_generate.py --split pilot --model Qwen/Qwen2.5-32B-Instruct --load-4bit
+  python -X utf8 experiments/e8_generate.py --split pilot --model Qwen/Qwen2.5-32B-Instruct --load-4bit --double-quant
   (CPU 시험) --backend ollama --model qwen3.5:4b --think false --limit 2 --max-calls 4
-출력: results/e8/<split>/<생성기>[-4bit][-limitN]/ attempts.jsonl, candidates.csv, cells.csv, config.json
+출력: results/e8/<split>/<생성기>[-4bit][-dq][-limitN]/ attempts.jsonl, candidates.csv, cells.csv, config.json
 """
 import argparse
 import hashlib
@@ -48,12 +48,14 @@ def main():
     ap.add_argument("--backend", default="hf", choices=["hf", "ollama"])
     ap.add_argument("--model", required=True)
     ap.add_argument("--load-4bit", action="store_true")
+    ap.add_argument("--double-quant", action="store_true", help="NF4 양자화 상수도 8비트로 (Qwen2.5-32B를 20GB GPU에 올릴 때, 폴더에 -dq)")
     ap.add_argument("--think", default=None, choices=["true", "false"])
     ap.add_argument("--device", default=None)
     ap.add_argument("--limit", type=int, default=None, help="앞의 쌍 몇 개만 (시험용, 폴더에 -limitN)")
     ap.add_argument("--max-calls", type=int, default=MAX_CALLS, help="칸당 시도 상한. 시험용으로만 줄임")
     a = ap.parse_args()
-    tag = tag_of(a.model) + ("-4bit" if a.load_4bit else "") + (f"-limit{a.limit}" if a.limit else "")
+    tag = (tag_of(a.model) + ("-4bit" if a.load_4bit else "") + ("-dq" if a.double_quant else "")
+           + (f"-limit{a.limit}" if a.limit else ""))
     out = RESULTS / "e8" / a.split / tag
     out.mkdir(parents=True, exist_ok=True)
     log = Log(out / "attempts.jsonl", key="key")
@@ -69,7 +71,7 @@ def main():
                 r = log.rec.get(key)
                 if r is None:
                     gen = gen or Generator(a.backend, a.model, a.device, think=None if a.think is None else a.think == "true",
-                                           load_4bit=a.load_4bit)
+                                           load_4bit=a.load_4bit, double_quant=a.double_quant)
                     r = dict(run_attempt(gen, a.split, "v2", c, k, seen, 1, tag="e8", meta=True), key=key)
                     log.add(r)
                 if r["final_ok"]:

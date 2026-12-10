@@ -41,7 +41,8 @@ def hf_revision(name: str, model=None) -> str | None:
 
 class Generator:
     def __init__(self, backend: str, model: str, device: str | None = None, dtype: str = "bfloat16",
-                 host: str = "http://localhost:11434", think: bool | None = None, load_4bit: bool = False):
+                 host: str = "http://localhost:11434", think: bool | None = None, load_4bit: bool = False,
+                 double_quant: bool = False):
         self.backend, self.model_name, self.host, self.think = backend, model, host, think
         self.info = dict(backend=backend, model=model)
         if backend == "hf":
@@ -52,14 +53,15 @@ class Generator:
             self.tok = AutoTokenizer.from_pretrained(model)
             if load_4bit:  # bitsandbytes NF4, 계산은 dtype(bf16). 32B를 24~48GB GPU에 올릴 때
                 from transformers import BitsAndBytesConfig
+                # double_quant: 양자화 상수도 8비트로 줄인다(약 1.4GB 절약). 어휘가 큰 Qwen2.5-32B를 20GB GPU에 올릴 때(E8)
                 q = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
-                                       bnb_4bit_compute_dtype=getattr(torch, dtype))
+                                       bnb_4bit_compute_dtype=getattr(torch, dtype), bnb_4bit_use_double_quant=double_quant)
                 self.model = AutoModelForCausalLM.from_pretrained(model, quantization_config=q,
                                                                   device_map={"": self.device}).eval()
             else:
                 self.model = AutoModelForCausalLM.from_pretrained(model, dtype=getattr(torch, dtype)).to(self.device).eval()
             self.info.update(dtype=dtype, device=self.device, revision=hf_revision(model, self.model),
-                             quantization="bitsandbytes nf4 (4bit)" if load_4bit else None,
+                             quantization=("bitsandbytes nf4 (4bit)" + (" + double quant" if double_quant else "")) if load_4bit else None,
                              transformers=__import__("transformers").__version__, torch=torch.__version__)
         elif backend == "ollama":
             import requests

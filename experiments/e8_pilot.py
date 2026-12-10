@@ -144,7 +144,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["sheet", "score", "judge", "phi"])
     ap.add_argument("--base", default="olmo-2-0325-32b-instruct-4bit")
-    ap.add_argument("--new", default="qwen2.5-32b-instruct-4bit")
+    ap.add_argument("--new", default="qwen2.5-32b-instruct-4bit-dq")
     ap.add_argument("--backend", default="hf", choices=["hf", "ollama"])
     ap.add_argument("--judge", default="microsoft/phi-4")
     ap.add_argument("--judge-tag", default="phi-4-4bit")

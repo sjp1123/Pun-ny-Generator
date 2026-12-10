@@ -12,7 +12,7 @@
 | 조건 | 생성기 | 나머지 |
 |---|---|---|
 | OLMo | `allenai/OLMo-2-0325-32B-Instruct`, NF4 | v2 (E5 본 실행 설정 + E7의 뜻풀이 베끼기·메타 검사, `e6_generate.run_attempt`) |
-| Qwen | `Qwen/Qwen2.5-32B-Instruct`, NF4 | 같음 |
+| Qwen | `Qwen/Qwen2.5-32B-Instruct`, NF4 + 이중 양자화 (8절 2026-12-10) | 같음 |
 
 - 두 조건은 같은 칸에서 같은 시드 규칙(`stable_seed("e8", …)`)으로 만든다. 무작위 고르기(P1과 같은 방식)로 비교한다.
 - 연구자가 고른 모델(2026-12-09). 크기가 OLMo와 같아 크기 차이로 설명되지 않는다.
@@ -50,11 +50,12 @@
 - Qwen2.5의 학습 자료는 공개되어 있지 않다. 외운 농담 확인(infini-gram 오염 조회)은 OLMo 쪽만 할 수 있다.
 - v2 프롬프트는 E5 파일럿 동안 OLMo의 출력을 보며 다듬었다. Qwen에 조금 불리할 수 있다.
 - phi-4는 연구자가 w_p 실패로 본 문장에 너그럽다(57% yes). Qwen이 w_p 실패를 줄여도 phi-4로는 작게 보일 수 있다.
+- Qwen만 이중 양자화로 올렸다. 양자화 상수만 8비트로 줄이는 것이라 차이는 작다고 보지만, 두 조건의 양자화 설정이 완전히 같지는 않다.
 
 ## 7. 구현
 
 - `experiments/e8_pairs.py` → `e8/samples.json`
-- `experiments/e8_generate.py --split pilot|test --model … --load-4bit`: v2 생성. 결과 `results/e8/<split>/<생성기>/`
+- `experiments/e8_generate.py --split pilot|test --model … --load-4bit [--double-quant]`: v2 생성. 결과 `results/e8/<split>/<생성기>/`
 - `experiments/e8_pilot.py sheet|score|judge|phi`: A/B 평가지, 채점, phi-4 보조 판정과 요약
 - GPU 명령: `docs/GPU_RUN.md`의 H절
 
@@ -63,3 +64,4 @@
 | 날짜 | 내용 |
 |---|---|
 | 2026-12-09 | 초안. 연구자가 생성기 바꾸기(Qwen2.5-32B-Instruct)를 골랐다 |
+| 2026-12-10 | Qwen2.5-32B NF4가 GPU 메모리(19.55GiB)에 다 올라가지 않았다(가중치를 올리는 중 메모리 부족). 어휘가 OLMo보다 커서(152k 대 100k) 양자화하지 않는 입력·출력 층이 더 크다. Qwen에만 이중 양자화(`--double-quant`, 약 1.4GB 절약)를 켰다. 결과 폴더는 `qwen2.5-32b-instruct-4bit-dq`. OLMo는 다시 돌리지 않았다. Qwen 문장이 하나도 나오기 전의 수정이라 4절의 2회차가 아니다 |

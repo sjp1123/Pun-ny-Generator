@@ -329,10 +329,11 @@ python -X utf8 experiments/e7_pilot.py judge
 ```bash
 git pull
 python -X utf8 experiments/e8_generate.py --split pilot --model allenai/OLMo-2-0325-32B-Instruct --load-4bit
-python -X utf8 experiments/e8_generate.py --split pilot --model Qwen/Qwen2.5-32B-Instruct --load-4bit
+PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python -X utf8 experiments/e8_generate.py --split pilot --model Qwen/Qwen2.5-32B-Instruct --load-4bit --double-quant
 python -X utf8 experiments/e8_pilot.py judge
 ```
 
-- 출력: `results/e8/pilot/olmo-2-0325-32b-instruct-4bit/`, `results/e8/pilot/qwen2.5-32b-instruct-4bit/`, `results/e8/pilot/judge_phi-4-4bit/`.
+- 출력: `results/e8/pilot/olmo-2-0325-32b-instruct-4bit/`, `results/e8/pilot/qwen2.5-32b-instruct-4bit-dq/`, `results/e8/pilot/judge_phi-4-4bit/`.
+  Qwen은 어휘가 커서 NF4만으로는 20GB GPU에 다 올라가지 않는다. 그래서 `--double-quant`를 붙인다(E8_DESIGN 8절).
   커밋해서 올린다. 끊겨도 다시 돌리면 끝난 시도는 기록에서 읽는다.
 - 연구자는 후보 목록과 판정 결과를 열지 않는다. A/B 평가지는 원래 PC에서 `e8_pilot.py sheet`로 만든다.
