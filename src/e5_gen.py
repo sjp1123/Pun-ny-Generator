@@ -39,6 +39,21 @@ def hf_revision(name: str, model=None) -> str | None:
         return None
 
 
+def yes_prob_from_top(top) -> dict:
+    """첫 토큰 상위 후보 [(토큰, 로그 확률), ...]에서 P(yes)를 낸다(E9). 대소문자·앞뒤 공백·문장 부호가 다른 yes/no 변형을 합친다.
+    p_yes = P(yes 변형) / (P(yes 변형) + P(no 변형)). 둘 다 없으면 nan. mass는 yes·no 변형 확률의 합."""
+    import math
+    y = n = 0.0
+    for tok, lp in top:
+        w = re.sub(r"[^a-z]", "", str(tok).lower())
+        if w == "yes":
+            y += math.exp(lp)
+        elif w == "no":
+            n += math.exp(lp)
+    best = max(top, key=lambda t: t[1])[0] if top else None
+    return dict(p_yes=y / (y + n) if y + n > 0 else float("nan"), mass=y + n, top=best)
+
+
 class Generator:
     def __init__(self, backend: str, model: str, device: str | None = None, dtype: str = "bfloat16",
                  host: str = "http://localhost:11434", think: bool | None = None, load_4bit: bool = False,
@@ -100,3 +115,25 @@ class Generator:
         r = self.http.post(f"{self.host}/api/chat", json=body, timeout=1800)
         r.raise_for_status()
         return r.json()["message"]["content"]
+
+    def yes_prob(self, user: str, system: str | None = None, k: int = 20) -> dict:
+        """판정용(E9): 답의 첫 토큰에서 yes/no 확률. 생성하지 않고 첫 위치의 상위 k개 토큰만 본다(온도 0과 같은 조건)."""
+        msgs = ([dict(role="system", content=system)] if system else []) + [dict(role="user", content=user)]
+        if self.backend == "hf":
+            torch = self.torch
+            enc = self.tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt", return_dict=True)
+            ids = enc["input_ids"].to(self.device)
+            with torch.inference_mode():
+                logits = self.model(ids, attention_mask=torch.ones_like(ids)).logits[0, -1].float()
+            lp = torch.log_softmax(logits, -1)
+            v, i = lp.topk(k)
+            return yes_prob_from_top([(self.tok.decode([t]), float(x)) for t, x in zip(i.tolist(), v.tolist())])
+        body = dict(model=self.model_name, messages=msgs, stream=False, logprobs=True, top_logprobs=k,
+                    options=dict(temperature=0, seed=0, num_predict=1))
+        if self.think is not None:
+            body["think"] = self.think
+        r = self.http.post(f"{self.host}/api/chat", json=body, timeout=1800)
+        r.raise_for_status()
+        lps = r.json().get("logprobs") or []
+        top = [(t["token"], t["logprob"]) for t in (lps[0].get("top_logprobs") or [])] if lps else []
+        return yes_prob_from_top(top)
