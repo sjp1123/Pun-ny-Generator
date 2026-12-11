@@ -8,7 +8,7 @@
 - **F. E7 Δ_p 검증**: 끝(통과 못 함, E7_DESIGN 8.2).
 - **G. E7 파일럿 (v4 vs v2)**: 끝(파일럿 B 40:40, 통과 못 함, E7_DESIGN 9.3c).
 - **H. E8 생성기 비교 (OLMo vs Qwen2.5-32B)**: 끝남. 파일럿에서 기준에 못 미쳐 본 실행은 없다(E8_DESIGN 9절).
-- **I. E9 판정기 검증 (70B급 오픈 판정기)**: **지금 돌릴 것.** 아래 맨 끝 절.
+- **I. E9 판정기 검증 (Gemma-3-27B, Qwen3-32B)**: **지금 돌릴 것.** 아래 맨 끝 절.
 
 ## 0. 준비물
 
@@ -341,37 +341,38 @@ python -X utf8 experiments/e8_pilot.py judge
 
 ## I — E9 판정기 검증 (docs/E9_DESIGN.md)
 
-연구자의 기존 평가 문장 944개에 판정기마다 P(yes)를 매긴다. 70B 판정기는 Ollama로 돌린다. GPU(20GB)에 다 안 들어가서 나머지는 CPU 메모리에 올린다.
+연구자의 기존 평가 문장 944개에 판정기마다 P(yes)를 매긴다. GPU PC 메모리(GPU 19.5GB, CPU 14GB)로는 70B를 못 올린다.
+그래서 GPU에 들어가는 Gemma-3-27B와 Qwen3-32B를 Ollama로 돌린다(E9_DESIGN 9절).
 
-**1. 먼저 확인한다.** 결과를 보내 주면 다음 단계를 정한다.
-
-```bash
-free -h
-ollama --version
-df -h ~
-```
-
-- CPU 메모리는 가용(available)이 48GB 이상이어야 한다.
-- Ollama가 없으면 설치부터 정한다. 설치와 모델 받기는 연구자가 직접 한다.
-
-**2. 모델을 받는다** (각 약 43~47GB).
+**1. 모델을 받는다** (gemma3:27b 약 17GB, qwen3:32b 약 20GB).
 
 ```bash
-ollama pull llama3.3:70b
-ollama pull qwen2.5:72b
+ollama pull gemma3:27b
+ollama pull qwen3:32b
 ```
 
-**3. 판정한다** (저장소 최상위에서). 70B는 문장마다 몇 초씩 걸린다. 끊겨도 다시 돌리면 끝난 문장은 기록에서 읽는다.
+**2. phi-4 기준선을 먼저 돌린다** (HF NF4). Ollama 모델이 GPU에 올라가 있지 않을 때 돌린다.
 
 ```bash
 git pull
 python -X utf8 experiments/e9_judge.py judge --backend hf --judge microsoft/phi-4 --q c0
-python -X utf8 experiments/e9_judge.py judge --backend ollama --judge llama3.3:70b --q c0
-python -X utf8 experiments/e9_judge.py judge --backend ollama --judge llama3.3:70b --q c1
-python -X utf8 experiments/e9_judge.py judge --backend ollama --judge qwen2.5:72b --q c0
-python -X utf8 experiments/e9_judge.py judge --backend ollama --judge qwen2.5:72b --q c1
 ```
 
-- 출력: `results/e9/judge_phi-4-4bit_c0/`, `results/e9/judge_llama3.3-70b_c0/` 등 5개 폴더(`scores.csv`, `calls.jsonl`, `config.json`).
-  다 돌면 `results/e9/`를 커밋해서 올린다. dev와 confirm은 원래 PC에서 돌린다.
-- 판정 결과는 열지 않아도 된다. 연구자가 새로 평가할 것은 없다.
+**3. Ollama 판정이 되는지 짧게 확인한다.** 끝 줄에 `P(yes) 없음 0`이 나오면 된다. 이 시험 폴더(`-limit2`)는 커밋되지 않는다.
+
+```bash
+python -X utf8 experiments/e9_judge.py judge --backend ollama --judge gemma3:27b --q c0 --limit 2
+```
+
+**4. 판정한다.** 끊겨도 다시 돌리면 끝난 문장은 기록에서 읽는다. Qwen3에는 `--think false`를 붙이고, Gemma에는 붙이지 않는다.
+
+```bash
+python -X utf8 experiments/e9_judge.py judge --backend ollama --judge gemma3:27b --q c0
+python -X utf8 experiments/e9_judge.py judge --backend ollama --judge gemma3:27b --q c1
+python -X utf8 experiments/e9_judge.py judge --backend ollama --judge qwen3:32b --think false --q c0
+python -X utf8 experiments/e9_judge.py judge --backend ollama --judge qwen3:32b --think false --q c1
+```
+
+- 출력: `results/e9/judge_phi-4-4bit_c0/`, `judge_gemma3-27b_c0/`, `judge_gemma3-27b_c1/`, `judge_qwen3-32b_c0/`, `judge_qwen3-32b_c1/`
+  (각각 `scores.csv`, `calls.jsonl`, `config.json`). 다 돌면 `results/e9/`를 커밋해서 올린다. dev와 confirm은 원래 PC에서 돌린다.
+- 연구자가 새로 평가할 것은 없다.

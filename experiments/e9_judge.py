@@ -1,4 +1,4 @@
-"""E9 판정기 검증 (docs/E9_DESIGN.md): 70B급 오픈 판정기의 P(yes)가 연구자 판단과 맞는지 연구자의 기존 평가로 잰다.
+"""E9 판정기 검증 (docs/E9_DESIGN.md): GPU(20GB)에 들어가는 가장 큰 오픈 판정기의 P(yes)가 연구자 판단과 맞는지 연구자의 기존 평가로 잰다.
 
   inputs   판정할 문장 표 → e9/judge_items.csv, A/B 문항 표 → e9/ab_pairs.csv
            E5: e6/judge_inputs.csv 중 연구자가 평가한 문장(칸 평가지와 B0). 개발/확인 나눔은 e6/judge_split.json 그대로
@@ -9,8 +9,8 @@
   confirm  고른 조합을 A/B 238문항(주 기준)과 E5 확인 절반(보조 기준)에서 한 번 잰다 → results/e9/confirm/
 
 사용 (GPU PC, Ollama):
-  python -X utf8 experiments/e9_judge.py judge --backend ollama --judge llama3.3:70b --q c0
-  python -X utf8 experiments/e9_judge.py judge --backend ollama --judge qwen2.5:72b --q c1
+  python -X utf8 experiments/e9_judge.py judge --backend ollama --judge gemma3:27b --q c0
+  python -X utf8 experiments/e9_judge.py judge --backend ollama --judge qwen3:32b --think false --q c1
   python -X utf8 experiments/e9_judge.py judge --backend hf --judge microsoft/phi-4 --q c0        (기준선, NF4)
   (CPU 시험) judge --backend ollama --judge qwen3.5:4b --think false --q c0 --limit 5
 원래 PC: python -X utf8 experiments/e9_judge.py inputs | dev | confirm
@@ -36,7 +36,7 @@ E9_DIR = ROOT / "e9"
 ITEMS, PAIRS = E9_DIR / "judge_items.csv", E9_DIR / "ab_pairs.csv"
 OUT = RESULTS / "e9"
 QUESTIONS = ("c0", "c1")
-JUDGES = ("llama3.3-70b", "qwen2.5-72b")  # 후보(실행 전 고정). tag_of("llama3.3:70b"), tag_of("qwen2.5:72b")
+JUDGES = ("gemma3-27b", "qwen3-32b")  # 후보(실행 전 고정). tag_of("gemma3:27b"), tag_of("qwen3:32b")
 BASE = ("phi-4-4bit", "c0")  # 기준선: phi-4 NF4 works_pair
 AB_MIN, AUC_MIN, HEAD_MIN = 0.65, 0.70, 0.5  # HEAD: 칸마다 1위 고르기가 무작위→최선 사이 여지의 몇 할을 얻는가
 B_BOOT, SEED = 5000, 20261112
@@ -303,7 +303,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["inputs", "judge", "dev", "confirm"])
     ap.add_argument("--backend", default="ollama", choices=["hf", "ollama"])
-    ap.add_argument("--judge", default=None, help="Ollama 모델 이름(llama3.3:70b) 또는 HF 이름(microsoft/phi-4)")
+    ap.add_argument("--judge", default=None, help="Ollama 모델 이름(gemma3:27b) 또는 HF 이름(microsoft/phi-4)")
     ap.add_argument("--q", default="c0", choices=list(QUESTIONS))
     ap.add_argument("--no-4bit", action="store_true", help="hf에서 NF4를 끈다")
     ap.add_argument("--double-quant", action="store_true")
