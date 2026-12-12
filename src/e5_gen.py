@@ -82,6 +82,8 @@ class Generator:
             import requests
             self.http = requests
             r = requests.post(f"{host}/api/show", json=dict(model=model), timeout=60).json()
+            if "error" in r:  # 받지 않은 모델이면 /api/chat이 404를 낸다. 처음에 알린다
+                raise RuntimeError(f"Ollama: {r['error']} (먼저 ollama pull {model})")
             self.info.update(digest=r.get("digest") or r.get("model_info", {}).get("general.file_type"),
                              details=r.get("details"),
                              ollama=requests.get(f"{host}/api/version", timeout=10).json().get("version"))
@@ -113,7 +115,8 @@ class Generator:
         if self.think is not None:
             body["think"] = self.think
         r = self.http.post(f"{self.host}/api/chat", json=body, timeout=1800)
-        r.raise_for_status()
+        if not r.ok:  # Ollama는 이유를 본문에 담는다(모델 없음, 생각 모드 미지원 등)
+            raise RuntimeError(f"Ollama {r.status_code}: {r.text[:300]}")
         return r.json()["message"]["content"]
 
     def yes_prob(self, user: str, system: str | None = None, k: int = 20) -> dict:
@@ -133,7 +136,8 @@ class Generator:
         if self.think is not None:
             body["think"] = self.think
         r = self.http.post(f"{self.host}/api/chat", json=body, timeout=1800)
-        r.raise_for_status()
+        if not r.ok:  # Ollama는 이유를 본문에 담는다(모델 없음, 생각 모드 미지원 등)
+            raise RuntimeError(f"Ollama {r.status_code}: {r.text[:300]}")
         lps = r.json().get("logprobs") or []
         top = [(t["token"], t["logprob"]) for t in (lps[0].get("top_logprobs") or [])] if lps else []
         return yes_prob_from_top(top)
