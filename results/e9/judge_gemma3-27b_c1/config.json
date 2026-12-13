@@ -1,0 +1,41 @@
+{
+  "judge": {
+    "backend": "ollama",
+    "model": "gemma3:27b",
+    "digest": "6be2e2ba6843b9255820e2de2cbbe75cfdef0294ac7a531572e654d6e0eefe7d",
+    "details": {
+      "parent_model": "dhiltgen/gemma3:27b-it-q4_K_M-llamacpp",
+      "format": "gguf",
+      "family": "gemma3",
+      "families": [
+        "gemma3",
+        "clip"
+      ],
+      "parameter_size": "27.0B",
+      "quantization_level": "Q4_K_M",
+      "runner": "llamacpp"
+    },
+    "ollama": "0.40.22"
+  },
+  "q": "c1",
+  "prompt_sha256": "216de8575d9f986abd952cb1f56a31ddb6db0615f4e62b60f5b51fad447d4ae4",
+  "scoring": "첫 토큰 상위 20개의 yes/no 확률 정규화",
+  "items": "e9/judge_items.csv",
+  "n_items": 944,
+  "limit": null,
+  "seed": 20261112,
+  "git": {
+    "commit": "d557082525a20183323be0ca232002e06c9aa896",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e9_judge.py",
+    "judge",
+    "--backend",
+    "ollama",
+    "--judge",
+    "gemma3:27b",
+    "--q",
+    "c1"
+  ]
+}

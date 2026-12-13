@@ -1,0 +1,41 @@
+{
+  "judge": {
+    "backend": "ollama",
+    "model": "qwen3:32b",
+    "digest": "030ee887880fc378860c2dd35101da424377520441ae4bfe7be6deff8ade7840",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "32.8B",
+      "quantization_level": "Q4_K_M"
+    },
+    "ollama": "0.40.22"
+  },
+  "q": "c0",
+  "prompt_sha256": "77f605141c9ab2776749666df8e1907a31227fe92bf799942ecde2a6b1383e4d",
+  "scoring": "첫 토큰 상위 20개의 yes/no 확률 정규화",
+  "items": "e9/judge_items.csv",
+  "n_items": 944,
+  "limit": null,
+  "seed": 20261112,
+  "git": {
+    "commit": "d557082525a20183323be0ca232002e06c9aa896",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e9_judge.py",
+    "judge",
+    "--backend",
+    "ollama",
+    "--judge",
+    "qwen3:32b",
+    "--think",
+    "false",
+    "--q",
+    "c0"
+  ]
+}
