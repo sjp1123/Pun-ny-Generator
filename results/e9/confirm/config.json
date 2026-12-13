@@ -1,0 +1,21 @@
+{
+  "chosen": {
+    "judge": "qwen3-32b",
+    "q": "c1",
+    "threshold": 0.7522942837282216
+  },
+  "base": {
+    "judge": "phi-4-4bit",
+    "q": "c0",
+    "threshold": 0.798187760674558
+  },
+  "seed": 20261112,
+  "git": {
+    "commit": "0e53e4a830c3c57a8726b9a0cb2a17b67d699a9f",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e9_judge.py",
+    "confirm"
+  ]
+}
