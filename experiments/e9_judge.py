@@ -250,6 +250,7 @@ def dev(a):
     out = dict(half="dev", metrics=res, chosen=dict(judge=j, q=q, threshold=res[best]["threshold"]),
                base=dict(judge=BASE[0], q=BASE[1], threshold=res[f"{BASE[0]}:{BASE[1]}"]["threshold"]),
                rule="E5 개발 절반 P 문장의 칸 안 AUC가 가장 높은 것, 같으면 P·B1 균형 정확도")
+    od.mkdir(parents=True, exist_ok=True)
     dump(od / "metrics.json", out)
     lines = [f"# E9 개발 절반 (P {res[best]['n_p']}문장, {res[best]['cells']}칸)", "",
              "| 조합 | 칸 안 AUC [95%] | 1위 모의 성립 | 문턱 | 균형 정확도 | κ | (a) 아니오에 yes | 점수 없음 |", "|---|---|---|---|---|---|---|---|"]
@@ -282,6 +283,7 @@ def confirm(a):
               if (j, q) != (c["judge"], c["q"]) and scores(j, q) is not None}
     res = dict(chosen=c, ab=ab, ab_base=ab_b, e5_confirm=e5, e5_confirm_base=e5_b, criteria=crit, passed=all(crit.values()),
                explore_other_combos_ab=others, thresholds=dict(ab_min=AB_MIN, cell_auc_min=AUC_MIN, headroom_min=HEAD_MIN))
+    oc.mkdir(parents=True, exist_ok=True)
     dump(oc / "metrics.json", res)
     lines = [f"# E9 확인: {c['judge']}:{c['q']} — {'통과' if res['passed'] else '실패'}", "",
              "| 기준 | 판정기 | phi-4 기준선 | 기준 | 넘음 |", "|---|---|---|---|---|",

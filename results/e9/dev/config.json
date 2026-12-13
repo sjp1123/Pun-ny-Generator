@@ -1,0 +1,24 @@
+{
+  "judges": [
+    "gemma3-27b",
+    "qwen3-32b"
+  ],
+  "questions": [
+    "c0",
+    "c1"
+  ],
+  "base": [
+    "phi-4-4bit",
+    "c0"
+  ],
+  "split": "e6/judge_split.json",
+  "seed": 20261112,
+  "git": {
+    "commit": "59dcaa8eae54d22c123fc3e33a20d45e8dbf2a77",
+    "dirty": true
+  },
+  "argv": [
+    "experiments/e9_judge.py",
+    "dev"
+  ]
+}
