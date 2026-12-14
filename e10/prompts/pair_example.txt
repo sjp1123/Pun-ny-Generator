@@ -1,0 +1,5 @@
+Example {n}: the word "{w_p}"{gp} is meant to also suggest "{w_a}"{ga}.
+Sentence A: {text_a}
+Sentence B: {text_b}
+Better: {answer}
+Rater's note: {note}

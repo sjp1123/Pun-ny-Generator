@@ -39,19 +39,28 @@ def hf_revision(name: str, model=None) -> str | None:
         return None
 
 
-def yes_prob_from_top(top) -> dict:
-    """첫 토큰 상위 후보 [(토큰, 로그 확률), ...]에서 P(yes)를 낸다(E9). 대소문자·앞뒤 공백·문장 부호가 다른 yes/no 변형을 합친다.
-    p_yes = P(yes 변형) / (P(yes 변형) + P(no 변형)). 둘 다 없으면 nan. mass는 yes·no 변형 확률의 합."""
+def option_prob_from_top(top, first: str, second: str) -> dict:
+    """첫 토큰 상위 후보 [(토큰, 로그 확률), ...]에서 두 선택지 중 첫째의 확률을 낸다. 대소문자·앞뒤 공백·문장 부호가 다른 변형을 합친다.
+    p = P(첫째 변형) / (P(첫째 변형) + P(둘째 변형)). 둘 다 없으면 nan. mass는 두 선택지 변형 확률의 합.
+    lp1, lp2: 각 선택지 변형 확률 합의 로그(없으면 None). floor: 상위 후보 중 가장 낮은 로그 확률(빠진 선택지의 상한)."""
     import math
-    y = n = 0.0
+    x = y = 0.0
     for tok, lp in top:
         w = re.sub(r"[^a-z]", "", str(tok).lower())
-        if w == "yes":
+        if w == first:
+            x += math.exp(lp)
+        elif w == second:
             y += math.exp(lp)
-        elif w == "no":
-            n += math.exp(lp)
     best = max(top, key=lambda t: t[1])[0] if top else None
-    return dict(p_yes=y / (y + n) if y + n > 0 else float("nan"), mass=y + n, top=best)
+    return dict(p=x / (x + y) if x + y > 0 else float("nan"), mass=x + y, top=best,
+                lp1=math.log(x) if x > 0 else None, lp2=math.log(y) if y > 0 else None,
+                floor=min(t[1] for t in top) if top else None)
+
+
+def yes_prob_from_top(top) -> dict:
+    """E9: P(yes) = P(yes 변형) / (P(yes 변형) + P(no 변형))."""
+    r = option_prob_from_top(top, "yes", "no")
+    return dict(p_yes=r["p"], mass=r["mass"], top=r["top"])
 
 
 class Generator:
@@ -60,6 +69,7 @@ class Generator:
                  double_quant: bool = False):
         self.backend, self.model_name, self.host, self.think = backend, model, host, think
         self.info = dict(backend=backend, model=model)
+        self.last_thinking = None
         if backend == "hf":
             import torch
             from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -117,10 +127,12 @@ class Generator:
         r = self.http.post(f"{self.host}/api/chat", json=body, timeout=1800)
         if not r.ok:  # Ollama는 이유를 본문에 담는다(모델 없음, 생각 모드 미지원 등)
             raise RuntimeError(f"Ollama {r.status_code}: {r.text[:300]}")
-        return r.json()["message"]["content"]
+        msg = r.json()["message"]
+        self.last_thinking = msg.get("thinking")  # 생각 모드일 때만 있다
+        return msg["content"]
 
-    def yes_prob(self, user: str, system: str | None = None, k: int = 20) -> dict:
-        """판정용(E9): 답의 첫 토큰에서 yes/no 확률. 생성하지 않고 첫 위치의 상위 k개 토큰만 본다(온도 0과 같은 조건)."""
+    def first_token_top(self, user: str, system: str | None = None, k: int = 20) -> list:
+        """답의 첫 토큰 상위 k개 [(토큰, 로그 확률), ...]. 생성하지 않고 첫 위치만 본다(온도 0과 같은 조건)."""
         msgs = ([dict(role="system", content=system)] if system else []) + [dict(role="user", content=user)]
         if self.backend == "hf":
             torch = self.torch
@@ -130,7 +142,7 @@ class Generator:
                 logits = self.model(ids, attention_mask=torch.ones_like(ids)).logits[0, -1].float()
             lp = torch.log_softmax(logits, -1)
             v, i = lp.topk(k)
-            return yes_prob_from_top([(self.tok.decode([t]), float(x)) for t, x in zip(i.tolist(), v.tolist())])
+            return [(self.tok.decode([t]), float(x)) for t, x in zip(i.tolist(), v.tolist())]
         body = dict(model=self.model_name, messages=msgs, stream=False, logprobs=True, top_logprobs=k,
                     options=dict(temperature=0, seed=0, num_predict=1))
         if self.think is not None:
@@ -139,5 +151,13 @@ class Generator:
         if not r.ok:  # Ollama는 이유를 본문에 담는다(모델 없음, 생각 모드 미지원 등)
             raise RuntimeError(f"Ollama {r.status_code}: {r.text[:300]}")
         lps = r.json().get("logprobs") or []
-        top = [(t["token"], t["logprob"]) for t in (lps[0].get("top_logprobs") or [])] if lps else []
-        return yes_prob_from_top(top)
+        return [(t["token"], t["logprob"]) for t in (lps[0].get("top_logprobs") or [])] if lps else []
+
+    def yes_prob(self, user: str, system: str | None = None, k: int = 20) -> dict:
+        """판정용(E9): 답의 첫 토큰에서 yes/no 확률."""
+        return yes_prob_from_top(self.first_token_top(user, system, k))
+
+    def choice_prob(self, user: str, options: tuple = ("a", "b"), system: str | None = None, k: int = 20) -> dict:
+        """판정용(E10 짝 비교): 답의 첫 토큰에서 options[0]을 고를 확률 p."""
+        top = self.first_token_top(user, system, k)
+        return dict(option_prob_from_top(top, *options), top_k=[[t, float(lp)] for t, lp in top])

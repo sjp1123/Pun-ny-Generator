@@ -24,3 +24,4 @@ results/e7/*/*/*-limit*/
 # E8: 시험 실행 결과는 올리지 않는다
 results/e8/*/*-limit*/
 results/e9/*-limit*/
+results/e10/*/judge_*-limit*/

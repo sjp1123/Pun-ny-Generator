@@ -33,7 +33,9 @@ from rules import SEED, dump, git_state
 ROOT = Path(__file__).resolve().parents[1]
 FORMATS = ("riddle", "oneliner")
 N_CAND, MAX_CALLS = 10, 60
-SOURCES = dict(pilot=(ROOT / "e8" / "samples.json", "pilot"), test=(ROOT / "e7" / "samples.json", "test"))
+SOURCES = dict(pilot=(ROOT / "e8" / "samples.json", "pilot"), test=(ROOT / "e7" / "samples.json", "test"),
+               e10=(ROOT / "e10" / "samples.json", "confirm"))  # e10: E10 판정기 확인 A/B용 OLMo v2 후보
+OUT_DIRS = dict(e10=RESULTS / "e10" / "confirm")  # 그 밖의 split은 results/e8/<split>/
 
 
 def pairs(a) -> list[dict]:
@@ -56,7 +58,7 @@ def main():
     a = ap.parse_args()
     tag = (tag_of(a.model) + ("-4bit" if a.load_4bit else "") + ("-dq" if a.double_quant else "")
            + (f"-limit{a.limit}" if a.limit else ""))
-    out = RESULTS / "e8" / a.split / tag
+    out = OUT_DIRS.get(a.split, RESULTS / "e8" / a.split) / tag
     out.mkdir(parents=True, exist_ok=True)
     log = Log(out / "attempts.jsonl", key="key")
     gen = None

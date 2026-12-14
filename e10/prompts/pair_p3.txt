@@ -1,0 +1,19 @@
+A pun uses a word so that it also suggests a different, similar-sounding word, and both meanings fit the sentence.
+
+Compare two sentences with these checks, in this order:
+1. Read the sentence with the first meaning, then with the second meaning. Is it grammatical and meaningful both ways?
+2. Does the context give a clear cue for each meaning, not only for one of them?
+3. Does the sentence avoid simply copying the definitions?
+4. Does the sentence read naturally?
+Prefer the funnier sentence only when the two are equal on these checks.
+
+Here is how a careful rater judged other pairs. The rater's notes are in Korean.
+
+{examples}
+
+Now judge this pair. The word "{w_p}"{gp} is meant to also suggest "{w_a}"{ga}.
+Sentence A: {text_a}
+Sentence B: {text_b}
+
+Which sentence is the better pun?
+Reply with only one letter: A or B.

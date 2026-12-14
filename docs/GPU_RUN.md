@@ -9,6 +9,7 @@
 - **G. E7 파일럿 (v4 vs v2)**: 끝(파일럿 B 40:40, 통과 못 함, E7_DESIGN 9.3c).
 - **H. E8 생성기 비교 (OLMo vs Qwen2.5-32B)**: 끝남. 파일럿에서 기준에 못 미쳐 본 실행은 없다(E8_DESIGN 9절).
 - **I. E9 판정기 검증 (Gemma-3-27B, Qwen3-32B)**: 끝. 확인에서 실패했다(E9_DESIGN 10절).
+- **J. E10 짝 비교 판정기 재검증**: **지금 돌릴 것.** 아래 맨 끝 절.
 
 ## 0. 준비물
 
@@ -376,3 +377,41 @@ python -X utf8 experiments/e9_judge.py judge --backend ollama --judge qwen3:32b 
 - 출력: `results/e9/judge_phi-4-4bit_c0/`, `judge_gemma3-27b_c0/`, `judge_gemma3-27b_c1/`, `judge_qwen3-32b_c0/`, `judge_qwen3-32b_c1/`
   (각각 `scores.csv`, `calls.jsonl`, `config.json`). 다 돌면 `results/e9/`를 커밋해서 올린다. dev와 confirm은 원래 PC에서 돌린다.
 - 연구자가 새로 평가할 것은 없다.
+
+## J — E10 짝 비교 판정기 재검증 (docs/E10_DESIGN.md)
+
+연구자의 기존 라벨 348비교(A/B 238 + E5 칸 안 110)에 짝 비교 판정을 매긴다. 모델은 E9에서 받은 gemma3:27b와 qwen3:32b를 그대로 쓴다.
+비교마다 두 순서로 물으므로 조합 하나가 696회 호출이다. 끊겨도 다시 돌리면 끝난 호출은 기록에서 읽는다.
+
+**1. 받는다.**
+
+```bash
+git pull
+```
+
+**2. 생각 모드 조합의 속도를 먼저 잰다.** 10회를 돌리고 끝 줄에 평균 초와 "전체 실행" 또는 "후보에서 뺀다"가 나온다.
+
+```bash
+python -X utf8 experiments/e10_judge.py judge --judge qwen3:32b --think true --method p2 --speed-check
+```
+
+**3. 생각 끈 6조합을 돌린다.** 끝 줄의 `A·B 확률 합 중앙값`이 0.9 안팎이면 정상이다.
+
+```bash
+python -X utf8 experiments/e10_judge.py judge --judge qwen3:32b --think false --method p1
+python -X utf8 experiments/e10_judge.py judge --judge qwen3:32b --think false --method p2
+python -X utf8 experiments/e10_judge.py judge --judge qwen3:32b --think false --method p3
+python -X utf8 experiments/e10_judge.py judge --judge gemma3:27b --method p1
+python -X utf8 experiments/e10_judge.py judge --judge gemma3:27b --method p2
+python -X utf8 experiments/e10_judge.py judge --judge gemma3:27b --method p3
+```
+
+**4. 2에서 "전체 실행"이 나왔으면** 생각 모드 조합도 돌린다. "후보에서 뺀다"가 나왔으면 건너뛴다.
+
+```bash
+python -X utf8 experiments/e10_judge.py judge --judge qwen3:32b --think true --method p2
+```
+
+- 출력: `results/e10/dev/judge_<판정기>_<방식>/` (`scores.csv`, `calls.jsonl`, `config.json`), 속도 시험 `results/e10/dev/speed_qwen3-32b-think_p2.json`.
+- 다 돌면 `results/e10/`를 커밋해서 올린다. dev는 원래 PC에서 돌린다.
+- 연구자가 새로 평가할 것은 아직 없다. 관문을 넘으면 확인용 생성과 평가지 순서를 이 절에 더한다.

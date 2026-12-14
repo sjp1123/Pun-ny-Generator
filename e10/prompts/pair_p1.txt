@@ -1,0 +1,8 @@
+A pun uses a word so that it also suggests a different, similar-sounding word, and both meanings fit the sentence.
+In both sentences below, the word "{w_p}"{gp} is meant to also suggest "{w_a}"{ga}.
+
+Sentence A: {text_a}
+Sentence B: {text_b}
+
+Which sentence is the better pun, where both meanings fit?
+Reply with only one letter: A or B.
