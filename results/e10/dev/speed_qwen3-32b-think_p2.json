@@ -1,0 +1,21 @@
+{
+  "judge": "qwen3-32b-think",
+  "method": "p2",
+  "calls": 10,
+  "mean_sec": 125.601,
+  "max_sec": 60.0,
+  "run_full": false,
+  "no_answer": 1,
+  "answers": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    null,
+    "A",
+    "A",
+    "A",
+    "A"
+  ]
+}

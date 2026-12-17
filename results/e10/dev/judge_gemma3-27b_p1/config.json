@@ -1,0 +1,43 @@
+{
+  "judge": {
+    "backend": "ollama",
+    "model": "gemma3:27b",
+    "digest": "6be2e2ba6843b9255820e2de2cbbe75cfdef0294ac7a531572e654d6e0eefe7d",
+    "details": {
+      "parent_model": "dhiltgen/gemma3:27b-it-q4_K_M-llamacpp",
+      "format": "gguf",
+      "family": "gemma3",
+      "families": [
+        "gemma3",
+        "clip"
+      ],
+      "parameter_size": "27.0B",
+      "quantization_level": "Q4_K_M",
+      "runner": "llamacpp"
+    },
+    "ollama": "0.40.22"
+  },
+  "think": null,
+  "method": "p1",
+  "prompt_sha256": {
+    "pair_p1": "ab9a7600b5f0e5a78142bc443d14196d828bb59ffc6894faa3dcf1dfc592e46b"
+  },
+  "split": "dev",
+  "pairs": "e10/dev_pairs.csv",
+  "n_pairs": 348,
+  "limit": null,
+  "scoring": "첫 토큰 상위 20개의 A·B 로그 확률 차를 두 순서로 평균(빠진 쪽은 가장 낮은 로그 확률). 생각 모드는 답 문자열 A=1, B=0의 두 순서 평균",
+  "seed": 20261112,
+  "git": {
+    "commit": "6e85fa38ce5efb1d6f53675d35da3a18c0be8f68",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e10_judge.py",
+    "judge",
+    "--judge",
+    "gemma3:27b",
+    "--method",
+    "p1"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "judge": {
+    "backend": "ollama",
+    "model": "qwen3:32b",
+    "digest": "030ee887880fc378860c2dd35101da424377520441ae4bfe7be6deff8ade7840",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "32.8B",
+      "quantization_level": "Q4_K_M"
+    },
+    "ollama": "0.40.22"
+  },
+  "think": "false",
+  "method": "p3",
+  "prompt_sha256": {
+    "pair_p3": "bcfa674161e33f98f0f64dee2bfbb4dd16459327badd8ebc3e0e618df3fce98e",
+    "pair_example": "371098ac33ce37eca4404bc94058c4ce16357d06b746b4484922742b1310e58e"
+  },
+  "split": "dev",
+  "pairs": "e10/dev_pairs.csv",
+  "n_pairs": 348,
+  "limit": null,
+  "scoring": "첫 토큰 상위 20개의 A·B 로그 확률 차를 두 순서로 평균(빠진 쪽은 가장 낮은 로그 확률). 생각 모드는 답 문자열 A=1, B=0의 두 순서 평균",
+  "seed": 20261112,
+  "git": {
+    "commit": "6e85fa38ce5efb1d6f53675d35da3a18c0be8f68",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e10_judge.py",
+    "judge",
+    "--judge",
+    "qwen3:32b",
+    "--think",
+    "false",
+    "--method",
+    "p3"
+  ]
+}
