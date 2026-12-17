@@ -1,0 +1,47 @@
+{
+  "combos": [
+    [
+      "qwen3-32b",
+      "p1"
+    ],
+    [
+      "qwen3-32b",
+      "p2"
+    ],
+    [
+      "qwen3-32b",
+      "p3"
+    ],
+    [
+      "gemma3-27b",
+      "p1"
+    ],
+    [
+      "gemma3-27b",
+      "p2"
+    ],
+    [
+      "gemma3-27b",
+      "p3"
+    ],
+    [
+      "qwen3-32b-think",
+      "p2"
+    ]
+  ],
+  "base": [
+    "phi-4-4bit",
+    "c0"
+  ],
+  "gate": 0.7,
+  "pairs": "e10/dev_pairs.csv",
+  "seed": 20261112,
+  "git": {
+    "commit": "b5af9e8d6f8828c060c3db527e4ca1c4836fd3a4",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e10_judge.py",
+    "dev"
+  ]
+}
