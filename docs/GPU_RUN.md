@@ -9,7 +9,8 @@
 - **G. E7 파일럿 (v4 vs v2)**: 끝(파일럿 B 40:40, 통과 못 함, E7_DESIGN 9.3c).
 - **H. E8 생성기 비교 (OLMo vs Qwen2.5-32B)**: 끝남. 파일럿에서 기준에 못 미쳐 본 실행은 없다(E8_DESIGN 9절).
 - **I. E9 판정기 검증 (Gemma-3-27B, Qwen3-32B)**: 끝. 확인에서 실패했다(E9_DESIGN 10절).
-- **J. E10 짝 비교 판정기 재검증**: 끝. 개발 관문을 넘지 못했다(0.664, 기준 0.70, E10_DESIGN 10절). 지금 돌릴 것은 없다.
+- **J. E10 짝 비교 판정기 재검증**: 끝. 개발 관문을 넘지 못했다(0.664, 기준 0.70, E10_DESIGN 10절).
+- **K. E12 사람 말장난 학습 (v5)**: **지금 돌릴 것.** 아래 맨 끝 절.
 
 ## 0. 준비물
 
@@ -415,3 +416,59 @@ python -X utf8 experiments/e10_judge.py judge --judge qwen3:32b --think true --m
 - 출력: `results/e10/dev/judge_<판정기>_<방식>/` (`scores.csv`, `calls.jsonl`, `config.json`), 속도 시험 `results/e10/dev/speed_qwen3-32b-think_p2.json`.
 - 다 돌면 `results/e10/`를 커밋해서 올린다. dev는 원래 PC에서 돌린다.
 - 연구자가 새로 평가할 것은 아직 없다. 관문을 넘으면 확인용 생성과 평가지 순서를 이 절에 더한다.
+
+## K — E12 사람 말장난 학습 (docs/E12_DESIGN.md)
+
+v2와 같은 OLMo-2 32B에 LoRA를 학습시킨다. 모델은 이미 받아 둔 것을 쓴다. 모든 명령은 끊겨도 같은 명령으로 이어 한다.
+다른 프로그램이 GPU 메모리를 쓰지 않게 하고 시작한다. Ollama가 모델을 올려 두었으면 먼저 내린다.
+
+**1. 받고 준비한다.** 새 패키지는 `peft` 하나다.
+
+```bash
+git pull
+pip install peft
+python -X utf8 -m pytest -q tests/test_e12.py
+export PYTORCH_ALLOC_CONF=expandable_segments:True
+```
+
+**2. 메모리와 시간을 잰다.** 끝 줄에 "이 모델로 학습한다" 또는 "메모리가 모자라다"가 나오고, `hours_estimate`에 단계별 예상 시간이 나온다.
+
+```bash
+python -X utf8 experiments/e12_train.py fit
+```
+
+- `val_nll_text`와 `val_nll_eos`는 학습 전 토큰당 손실이다. 10을 넘거나 대화 서식이 맞지 않으면 "학습 전 값이 이상하다"를 내고 스스로 멈춘다. 이때도 알려 준다.
+- "메모리가 모자라다"가 나오면 여기서 멈추고 알려 준다. 13B로 바꾸려면 약 27GB를 새로 받아야 한다.
+
+**3. 학습한다.** 차례대로 돌린다.
+
+```bash
+python -X utf8 experiments/e12_train.py sft
+python -X utf8 experiments/e12_train.py sample
+python -X utf8 experiments/e12_train.py dpo
+python -X utf8 experiments/e12_train.py check
+```
+
+- `sft`는 검증 NLL이 학습 전보다 내려가야 정상이다.
+- `check` 끝 줄에 "점검 통과" 또는 "점검 실패"가 나온다.
+
+**4. `results/e12/train/`을 커밋해서 올린다.** 점검 문장(`check_samples.csv`)은 열지 않는다.
+
+```bash
+git add results/e12/train
+git commit -m "E12 training"
+git push
+```
+
+**5. 점검을 통과했으면** 시험 문장을 만든다. 통과하지 못했으면 멈추고 알려 준다.
+
+```bash
+python -X utf8 experiments/e12_generate.py --method v2
+python -X utf8 experiments/e12_generate.py --method v5
+git add results/e12/ab
+git commit -m "E12 test sentences"
+git push
+```
+
+- 화면에는 개수만 나온다. `results/e12/ab/`의 파일은 평가가 끝나기 전에 열지 않는다.
+- LoRA 가중치는 GPU PC의 `cache/e12/`에만 있다. 지우지 않는다.

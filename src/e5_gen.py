@@ -63,10 +63,18 @@ def yes_prob_from_top(top) -> dict:
     return dict(p_yes=r["p"], mass=r["mass"], top=r["top"])
 
 
+def ensure_chat_template(tok):
+    """대화 서식이 없는 기본 모델(CPU 시험용 Pythia)에만 가장 단순한 서식을 넣는다. 서식이 있으면 건드리지 않는다."""
+    if getattr(tok, "chat_template", None) is None:
+        tok.chat_template = "{% for m in messages %}{{ m['content'] }}\n{% endfor %}"
+    return tok
+
+
 class Generator:
     def __init__(self, backend: str, model: str, device: str | None = None, dtype: str = "bfloat16",
                  host: str = "http://localhost:11434", think: bool | None = None, load_4bit: bool = False,
-                 double_quant: bool = False):
+                 double_quant: bool = False, adapter: str | None = None):
+        """adapter: 학습한 LoRA 가중치 폴더(E12, hf만). 주지 않으면 기본 모델 그대로다."""
         self.backend, self.model_name, self.host, self.think = backend, model, host, think
         self.info = dict(backend=backend, model=model)
         self.last_thinking = None
@@ -75,7 +83,7 @@ class Generator:
             from transformers import AutoModelForCausalLM, AutoTokenizer
             self.torch = torch
             self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
-            self.tok = AutoTokenizer.from_pretrained(model)
+            self.tok = ensure_chat_template(AutoTokenizer.from_pretrained(model))
             if load_4bit:  # bitsandbytes NF4, 계산은 dtype(bf16). 32B를 24~48GB GPU에 올릴 때
                 from transformers import BitsAndBytesConfig
                 # double_quant: 양자화 상수도 8비트로 줄인다(약 1.4GB 절약). 어휘가 큰 Qwen2.5-32B를 20GB GPU에 올릴 때(E8)
@@ -88,7 +96,17 @@ class Generator:
             self.info.update(dtype=dtype, device=self.device, revision=hf_revision(model, self.model),
                              quantization=("bitsandbytes nf4 (4bit)" + (" + double quant" if double_quant else "")) if load_4bit else None,
                              transformers=__import__("transformers").__version__, torch=torch.__version__)
+            if adapter:
+                import hashlib
+                from pathlib import Path
+
+                import peft
+                self.model = peft.PeftModel.from_pretrained(self.model, adapter).eval()
+                f = Path(adapter) / "adapter_model.safetensors"
+                self.info.update(adapter=Path(adapter).name, adapter_sha256=hashlib.sha256(f.read_bytes()).hexdigest(), peft=peft.__version__)
         elif backend == "ollama":
+            if adapter:
+                raise ValueError("adapter는 hf에서만 쓴다")
             import requests
             self.http = requests
             r = requests.post(f"{host}/api/show", json=dict(model=model), timeout=60).json()

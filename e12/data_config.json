@@ -1,0 +1,26 @@
+{
+  "source": "SemEval-2017 Task 7 heterographic (UKP 원문)",
+  "total": 1098,
+  "dropped": {
+    "tom_swifty": 199,
+    "shape": 118,
+    "heldout": 88,
+    "multiword": 24,
+    "long": 28,
+    "no_gloss": 4,
+    "rule": 8
+  },
+  "kept": 629,
+  "split": {
+    "train": 566,
+    "val": 63
+  },
+  "unique_pairs": 544,
+  "components": 430,
+  "largest_component": 13,
+  "heldout_words": 160,
+  "max_words": 25,
+  "val_share": 0.1,
+  "seed": "stable_seed(\"e12\", \"split\")",
+  "table_sha256": "d475628595b515e0159c637d859c1442bf811239196020cec366ce3899fd167b"
+}

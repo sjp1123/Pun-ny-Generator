@@ -25,3 +25,5 @@ results/e7/*/*/*-limit*/
 results/e8/*/*-limit*/
 results/e9/*-limit*/
 results/e10/*/judge_*-limit*/
+# E12: 시험 실행 결과는 올리지 않는다(LoRA 가중치와 진 문장은 cache/e12/에 있어 이미 빠진다)
+results/e12/*/*-limit*/

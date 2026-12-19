@@ -1,0 +1,5 @@
+Write one short, funny pun as a single sentence.
+
+Use the word "{w_p}" (meaning: {g_p}) so that the reader also thinks of the similar-sounding word "{w_a}" (meaning: {g_a}).
+Write "{w_p}" exactly once. Do not write "{w_a}".
+Output only the sentence.
