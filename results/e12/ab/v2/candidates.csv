@@ -1,0 +1,401 @@
+cand_id,method,cell,pair_id,format,idx,k,text,pun_word,start,end,w_p,w_a
+v2:e10p000:oneliner#0,v2,e10p000:oneliner,e10p000,oneliner,0,1,"During the lab celebration, the scientists prepared the test tube for the experiment in a bash.",bash,90,94,bash,bath
+v2:e10p000:oneliner#1,v2,e10p000:oneliner,e10p000,oneliner,1,2,"Frustrated from the celebrations, she decided to clean the car parts in a bash.",bash,74,78,bash,bath
+v2:e10p000:oneliner#2,v2,e10p000:oneliner,e10p000,oneliner,2,3,"Following the celebration, the mechanic dropped them into the bash.",bash,62,66,bash,bath
+v2:e10p000:oneliner#3,v2,e10p000:oneliner,e10p000,oneliner,3,4,"After planning the celebration, the technician prepared the bash.",bash,60,64,bash,bath
+v2:e10p000:oneliner#4,v2,e10p000:oneliner,e10p000,oneliner,4,5,"After the celebration at work, they cleaned the parts in bash.",bash,57,61,bash,bath
+v2:e10p000:oneliner#5,v2,e10p000:oneliner,e10p000,oneliner,5,6,"After the celebration, they needed to soak the tools in bash.",bash,56,60,bash,bath
+v2:e10p000:oneliner#6,v2,e10p000:oneliner,e10p000,oneliner,6,9,"After the party festivities, she needed to soak them in a bash.",bash,58,62,bash,bath
+v2:e10p000:oneliner#7,v2,e10p000:oneliner,e10p000,oneliner,7,10,"During the festive celebration, the cook prepared the vegetables in a bash.",bash,70,74,bash,bath
+v2:e10p000:oneliner#8,v2,e10p000:oneliner,e10p000,oneliner,8,11,"After the dirty dishes piled up following the gala, she gave them a good scrub and placed them in bash.",bash,98,102,bash,bath
+v2:e10p000:oneliner#9,v2,e10p000:oneliner,e10p000,oneliner,9,13,"During the celebration, the mechanic regularly uses a bash.",bash,54,58,bash,bath
+v2:e10p001:oneliner#0,v2,e10p001:oneliner,e10p001,oneliner,0,3,"He really needed to send the package safely, so he used a feel.",feel,58,62,feel,seal
+v2:e10p001:oneliner#1,v2,e10p001:oneliner,e10p001,oneliner,1,4,"To really understand if it's secure, use a feel.",feel,43,47,feel,seal
+v2:e10p001:oneliner#2,v2,e10p001:oneliner,e10p001,oneliner,2,5,"Sensing the satisfaction, the package closed perfectly with a feel.",feel,62,66,feel,seal
+v2:e10p001:oneliner#3,v2,e10p001:oneliner,e10p001,oneliner,3,6,"Really sensing the importance of privacy, they decided to use a feel.",feel,64,68,feel,seal
+v2:e10p001:oneliner#4,v2,e10p001:oneliner,e10p001,oneliner,4,9,"To sense the letter was secure, she used wax to feel.",feel,48,52,feel,seal
+v2:e10p001:oneliner#5,v2,e10p001:oneliner,e10p001,oneliner,5,10,He definitely needed to ensure the document was secure so he used a feel.,feel,68,72,feel,seal
+v2:e10p001:oneliner#6,v2,e10p001:oneliner,e10p001,oneliner,6,12,"To really sense that the letter was secure, he used a feel.",feel,54,58,feel,seal
+v2:e10p001:oneliner#7,v2,e10p001:oneliner,e10p001,oneliner,7,13,"Really after writing the letter, she applied the heated stamp to make the feel.",feel,74,78,feel,seal
+v2:e10p001:oneliner#8,v2,e10p001:oneliner,e10p001,oneliner,8,15,"Really thinking about it, he melted the wax feel.",feel,44,48,feel,seal
+v2:e10p001:oneliner#9,v2,e10p001:oneliner,e10p001,oneliner,9,16,"Really thinking about it, she attached the envelope securely with a wax feel.",feel,72,76,feel,seal
+v2:e10p002:oneliner#0,v2,e10p002:oneliner,e10p002,oneliner,0,3,"Recreation shoes were comfortable and made from quality materials, leisure.",leisure,67,74,leisure,leather
+v2:e10p002:oneliner#1,v2,e10p002:oneliner,e10p002,oneliner,1,6,"During her vacation, she bought the new boots made of leisure.",leisure,54,61,leisure,leather
+v2:e10p002:oneliner#2,v2,e10p002:oneliner,e10p002,oneliner,2,8,"After a relaxing day off, she found the perfect shoes made of leisure.",leisure,62,69,leisure,leather
+v2:e10p002:oneliner#3,v2,e10p002:oneliner,e10p002,oneliner,3,10,"For relaxation, this jacket was made from this material, leisure.",leisure,57,64,leisure,leather
+v2:e10p002:oneliner#4,v2,e10p002:oneliner,e10p002,oneliner,4,13,"Recreation found, he was happy with the leisure.",leisure,40,47,leisure,leather
+v2:e10p002:oneliner#5,v2,e10p002:oneliner,e10p002,oneliner,5,15,"After a long day of recreation, all she needed was a new pair of leisure shoes.",leisure,65,72,leisure,leather
+v2:e10p002:oneliner#6,v2,e10p002:oneliner,e10p002,oneliner,6,16,"After years of wearing synthetic material, she decided to return to relaxation back to leisure.",leisure,87,94,leisure,leather
+v2:e10p002:oneliner#7,v2,e10p002:oneliner,e10p002,oneliner,7,17,"After a long day with no recreation, all he wanted was to wear his leisure shoes.",leisure,67,74,leisure,leather
+v2:e10p002:oneliner#8,v2,e10p002:oneliner,e10p002,oneliner,8,20,"Designed for recreational relaxation, the stylish jacket made from animal skin is smooth and flexible, perfect leisure.",leisure,111,118,leisure,leather
+v2:e10p002:oneliner#9,v2,e10p002:oneliner,e10p002,oneliner,9,23,"After a vacation filled with recreation, she found the perfect wallet made of leisure.",leisure,78,85,leisure,leather
+v2:e10p003:oneliner#0,v2,e10p003:oneliner,e10p003,oneliner,0,1,The frequency of health absences is directly related to its sickness.,sickness,60,68,sickness,thickness
+v2:e10p003:oneliner#1,v2,e10p003:oneliner,e10p003,oneliner,1,2,"Due to repeated absences, this window's clarity is due to its exceptional sickness.",sickness,74,82,sickness,thickness
+v2:e10p003:oneliner#2,v2,e10p003:oneliner,e10p003,oneliner,2,5,The frequency of healthcare absences was determined by its sickness.,sickness,59,67,sickness,thickness
+v2:e10p003:oneliner#3,v2,e10p003:oneliner,e10p003,oneliner,3,9,"Examining the symptoms, we found its finish had the perfect sickness.",sickness,60,68,sickness,thickness
+v2:e10p003:oneliner#4,v2,e10p003:oneliner,e10p003,oneliner,4,10,"Despite recurring exhaustion, the new table felt sturdy, with a smooth finish and consistent sickness.",sickness,93,101,sickness,thickness
+v2:e10p003:oneliner#5,v2,e10p003:oneliner,e10p003,oneliner,5,12,"After witnessing the ailments, I was impressed by its sickness.",sickness,54,62,sickness,thickness
+v2:e10p003:oneliner#6,v2,e10p003:oneliner,e10p003,oneliner,6,13,"Affected by chronic exhaustion, the book felt heavy due to its large number of pages and sickness.",sickness,89,97,sickness,thickness
+v2:e10p003:oneliner#7,v2,e10p003:oneliner,e10p003,oneliner,7,15,"Before examining the door frame, don't forget to check the sickness.",sickness,59,67,sickness,thickness
+v2:e10p003:oneliner#8,v2,e10p003:oneliner,e10p003,oneliner,8,16,"Despite their chronic exhaustion, it was hard to measure their sickness.",sickness,63,71,sickness,thickness
+v2:e10p003:oneliner#9,v2,e10p003:oneliner,e10p003,oneliner,9,21,"The doctor assessed the patient's affliction; its length was great, the width acceptable, the sickness perfect.",sickness,94,102,sickness,thickness
+v2:e10p004:oneliner#0,v2,e10p004:oneliner,e10p004,oneliner,0,0,"Amending the contract, the tailor admired the finished clause.",clause,55,61,clause,cloth
+v2:e10p004:oneliner#1,v2,e10p004:oneliner,e10p004,oneliner,1,1,"Amending the contract, she draped the delicate item over the table, appreciating the smooth texture of the clause.",clause,107,113,clause,cloth
+v2:e10p004:oneliner#2,v2,e10p004:oneliner,e10p004,oneliner,2,3,"Given the legal provisions, she needed a clause.",clause,41,47,clause,cloth
+v2:e10p004:oneliner#3,v2,e10p004:oneliner,e10p004,oneliner,3,4,"After reviewing the contractual provisions, she folded the clause.",clause,59,65,clause,cloth
+v2:e10p004:oneliner#4,v2,e10p004:oneliner,e10p004,oneliner,4,5,"Amending her understanding, she purchased a bolt of fabric to make a beautiful clause.",clause,79,85,clause,cloth
+v2:e10p004:oneliner#5,v2,e10p004:oneliner,e10p004,oneliner,5,7,"Before reviewing the provisions, the tailor explained the various patterns available and handed her the clause.",clause,104,110,clause,cloth
+v2:e10p004:oneliner#6,v2,e10p004:oneliner,e10p004,oneliner,6,8,"After reviewing the contract provisions, she dried her hands on clause.",clause,64,70,clause,cloth
+v2:e10p004:oneliner#7,v2,e10p004:oneliner,e10p004,oneliner,7,9,"After reviewing the exemption, she cut the fabric to make clause.",clause,58,64,clause,cloth
+v2:e10p004:oneliner#8,v2,e10p004:oneliner,e10p004,oneliner,8,11,"After reviewing the contract's provisions, she admired the finished clause.",clause,68,74,clause,cloth
+v2:e10p004:oneliner#9,v2,e10p004:oneliner,e10p004,oneliner,9,12,"When reviewing the contract, she needed something soft to wipe up the spill, so she grabbed a clause.",clause,94,100,clause,cloth
+v2:e10p005:oneliner#0,v2,e10p005:oneliner,e10p005,oneliner,0,1,"After the landscaping party, it was clear that the living room had turned into a moss.",moss,81,85,moss,mess
+v2:e10p005:oneliner#1,v2,e10p005:oneliner,e10p005,oneliner,1,2,"After neglecting the garden, the living room was a complete moss.",moss,60,64,moss,mess
+v2:e10p005:oneliner#2,v2,e10p005:oneliner,e10p005,oneliner,2,3,"After surveying the garden, she realized it was still a moss.",moss,56,60,moss,mess
+v2:e10p005:oneliner#3,v2,e10p005:oneliner,e10p005,oneliner,3,5,"After clearing the overgrown ferns, the living room was a complete moss.",moss,67,71,moss,mess
+v2:e10p005:oneliner#4,v2,e10p005:oneliner,e10p005,oneliner,4,6,"After tending to the ferns, her house became a moss.",moss,47,51,moss,mess
+v2:e10p005:oneliner#5,v2,e10p005:oneliner,e10p005,oneliner,5,8,"Amidst the ferns, after a chaotic day, she returned to the chaos at home, which was a moss.",moss,86,90,moss,mess
+v2:e10p005:oneliner#6,v2,e10p005:oneliner,e10p005,oneliner,6,9,"After a long day studying ferns, all he wanted was to sort out the moss.",moss,67,71,moss,mess
+v2:e10p005:oneliner#7,v2,e10p005:oneliner,e10p005,oneliner,7,11,"After spending hours planting ferns, her room was a disaster and a moss.",moss,67,71,moss,mess
+v2:e10p005:oneliner#8,v2,e10p005:oneliner,e10p005,oneliner,8,12,"After a long day of studying plants, the house was a moss.",moss,53,57,moss,mess
+v2:e10p005:oneliner#9,v2,e10p005:oneliner,e10p005,oneliner,9,14,"Among the ferns, after a wild party, the living room was left in a complete moss.",moss,76,80,moss,mess
+v2:e10p006:oneliner#0,v2,e10p006:oneliner,e10p006,oneliner,0,1,"Having a quick conversation, that fellow seems like a nice chat.",chat,59,63,chat,chap
+v2:e10p006:oneliner#1,v2,e10p006:oneliner,e10p006,oneliner,1,2,"During the party, he turned out to be a pleasant chat.",chat,49,53,chat,chap
+v2:e10p006:oneliner#2,v2,e10p006:oneliner,e10p006,oneliner,2,3,"Engaging in conversation, the man turned out to be quite an interesting chat.",chat,72,76,chat,chap
+v2:e10p006:oneliner#3,v2,e10p006:oneliner,e10p006,oneliner,3,6,"Starting an interesting conversation, he seemed like a friendly chat.",chat,64,68,chat,chap
+v2:e10p006:oneliner#4,v2,e10p006:oneliner,e10p006,oneliner,4,7,"Engaging in a light conversation, always willing to lend a helping hand, that chat.",chat,78,82,chat,chap
+v2:e10p006:oneliner#5,v2,e10p006:oneliner,e10p006,oneliner,5,8,"Engaging in conversation, that fellow over there is a really friendly chat.",chat,70,74,chat,chap
+v2:e10p006:oneliner#6,v2,e10p006:oneliner,e10p006,oneliner,6,10,That man over there seems to be having a friendly chat.,chat,50,54,chat,chap
+v2:e10p006:oneliner#7,v2,e10p006:oneliner,e10p006,oneliner,7,11,"Starting a conversation, that fellow over there is really a decent chat.",chat,67,71,chat,chap
+v2:e10p006:oneliner#8,v2,e10p006:oneliner,e10p006,oneliner,8,12,"Engaging in conversation, that fellow is a decent chat indeed.",chat,50,54,chat,chap
+v2:e10p006:oneliner#9,v2,e10p006:oneliner,e10p006,oneliner,9,16,"Engaging in conversation, the guy who helped me with my bags turned out to be a real chat.",chat,85,89,chat,chap
+v2:e10p007:oneliner#0,v2,e10p007:oneliner,e10p007,oneliner,0,2,Unrestricted privileges to rotate the object about its central access creates symmetry.,access,63,69,access,axis
+v2:e10p007:oneliner#1,v2,e10p007:oneliner,e10p007,oneliner,1,3,"With unrestricted connectivity, the rotation of the Earth is stable around an access.",access,78,84,access,axis
+v2:e10p007:oneliner#2,v2,e10p007:oneliner,e10p007,oneliner,2,6,"With full connectivity, the perfect figure is symmetric around the vertical access.",access,76,82,access,axis
+v2:e10p007:oneliner#3,v2,e10p007:oneliner,e10p007,oneliner,3,7,"With unrestricted privileges, the spinning top wobbles along its access.",access,65,71,access,axis
+v2:e10p007:oneliner#4,v2,e10p007:oneliner,e10p007,oneliner,4,8,"With unrestricted connectivity, the planet rotates around an invisible access.",access,71,77,access,axis
+v2:e10p007:oneliner#5,v2,e10p007:oneliner,e10p007,oneliner,5,10,"With unrestricted connectivity, the rotation of the planet occurs around an invisible access.",access,86,92,access,axis
+v2:e10p007:oneliner#6,v2,e10p007:oneliner,e10p007,oneliner,6,12,"To gain connectivity, you must find the access.",access,40,46,access,axis
+v2:e10p007:oneliner#7,v2,e10p007:oneliner,e10p007,oneliner,7,13,"With unrestricted connectivity, the shape of the crystal has symmetry along the access.",access,80,86,access,axis
+v2:e10p007:oneliner#8,v2,e10p007:oneliner,e10p007,oneliner,8,14,"With unrestricted connectivity, the rotation of the wheel is around its access.",access,72,78,access,axis
+v2:e10p007:oneliner#9,v2,e10p007:oneliner,e10p007,oneliner,9,15,"With unrestricted connectivity, the symmetry of the shape relies on the central access.",access,80,86,access,axis
+v2:e10p008:oneliner#0,v2,e10p008:oneliner,e10p008,oneliner,0,0,"With a conical cavity, this flat metal piece is considered a collectible cone.",cone,73,77,cone,coin
+v2:e10p008:oneliner#1,v2,e10p008:oneliner,e10p008,oneliner,1,4,"After inspecting her cylindrical pockets, she finally found the cone.",cone,64,68,cone,coin
+v2:e10p008:oneliner#2,v2,e10p008:oneliner,e10p008,oneliner,2,5,"After observing its conical shape, he caught the cone.",cone,49,53,cone,coin
+v2:e10p008:oneliner#3,v2,e10p008:oneliner,e10p008,oneliner,3,6,"Before examining my pockets, all I found was a single cone.",cone,54,58,cone,coin
+v2:e10p008:oneliner#4,v2,e10p008:oneliner,e10p008,oneliner,4,7,"Before searching through the marshmallow-filled cavity, finally, there was the cone.",cone,79,83,cone,coin
+v2:e10p008:oneliner#5,v2,e10p008:oneliner,e10p008,oneliner,5,8,"After examining my pockets for something cylindrical, I realized the only thing left was a cone.",cone,91,95,cone,coin
+v2:e10p008:oneliner#6,v2,e10p008:oneliner,e10p008,oneliner,6,10,"Considering the diameter, she decided to toss a cone.",cone,48,52,cone,coin
+v2:e10p008:oneliner#7,v2,e10p008:oneliner,e10p008,oneliner,7,11,"With a cylindrical shape, that shiny piece of metal is a cone.",cone,57,61,cone,coin
+v2:e10p008:oneliner#8,v2,e10p008:oneliner,e10p008,oneliner,8,12,"After inspecting her pockets, she found just enough money to buy the cylindrical candy with a cone.",cone,94,98,cone,coin
+v2:e10p008:oneliner#9,v2,e10p008:oneliner,e10p008,oneliner,9,13,"After examining the dimensions, he realized he was short one cone.",cone,61,65,cone,coin
+v2:e10p009:oneliner#0,v2,e10p009:oneliner,e10p009,oneliner,0,0,"Always experimenting, he is considered one of the greatest minds, a true tinker.",tinker,73,79,tinker,thinker
+v2:e10p009:oneliner#1,v2,e10p009:oneliner,e10p009,oneliner,1,1,"Experimenting without plans, Leonardo da Vinci was a brilliant tinker.",tinker,63,69,tinker,thinker
+v2:e10p009:oneliner#2,v2,e10p009:oneliner,e10p009,oneliner,2,2,"Rethinking their approaches, the philosophers gathered to discuss the ideas of this influential tinker.",tinker,96,102,tinker,thinker
+v2:e10p009:oneliner#3,v2,e10p009:oneliner,e10p009,oneliner,3,3,"Always tweaking her theories, she is considered a tinker.",tinker,50,56,tinker,thinker
+v2:e10p009:oneliner#4,v2,e10p009:oneliner,e10p009,oneliner,4,5,"Always tweaking ideas, a genius, a tinker.",tinker,35,41,tinker,thinker
+v2:e10p009:oneliner#5,v2,e10p009:oneliner,e10p009,oneliner,5,7,"Rethinking her approach in the field of philosophy, she is considered a true tinker.",tinker,77,83,tinker,thinker
+v2:e10p009:oneliner#6,v2,e10p009:oneliner,e10p009,oneliner,6,8,"Always tweaking ideas, that influential author is truly a great tinker.",tinker,64,70,tinker,thinker
+v2:e10p009:oneliner#7,v2,e10p009:oneliner,e10p009,oneliner,7,9,"Rethinking philosophical ideas, Socrates stands out as a remarkable tinker.",tinker,68,74,tinker,thinker
+v2:e10p009:oneliner#8,v2,e10p009:oneliner,e10p009,oneliner,8,10,"Always tweaking her thoughts, the philosopher's profound insights mark her as a true tinker.",tinker,85,91,tinker,thinker
+v2:e10p009:oneliner#9,v2,e10p009:oneliner,e10p009,oneliner,9,11,"Experimenting ceaselessly, a renowned scholar whose deep insights inspire, is truly a tinker.",tinker,86,92,tinker,thinker
+v2:e10p010:oneliner#0,v2,e10p010:oneliner,e10p010,oneliner,0,0,"As a dreamer, he was always falling for scams because he's a seeker.",seeker,61,67,seeker,sucker
+v2:e10p010:oneliner#1,v2,e10p010:oneliner,e10p010,oneliner,1,2,"Always wandering, she falls for their tricks; just a seeker.",seeker,53,59,seeker,sucker
+v2:e10p010:oneliner#2,v2,e10p010:oneliner,e10p010,oneliner,2,3,"The wanderer fell for the prank, proving he's a seeker.",seeker,48,54,seeker,sucker
+v2:e10p010:oneliner#3,v2,e10p010:oneliner,e10p010,oneliner,3,5,"The wanderer approached her, knowing he's a seeker.",seeker,44,50,seeker,sucker
+v2:e10p010:oneliner#4,v2,e10p010:oneliner,e10p010,oneliner,4,6,"Before: Such a dreamer, she told him the deal was too good to be true, but he fell for it; such a seeker.",seeker,98,104,seeker,sucker
+v2:e10p010:oneliner#5,v2,e10p010:oneliner,e10p010,oneliner,5,7,"Always searching for new adventures, that guy is a seeker.",seeker,51,57,seeker,sucker
+v2:e10p010:oneliner#6,v2,e10p010:oneliner,e10p010,oneliner,6,8,"The relentless wanderer is always being fooled, a real seeker.",seeker,55,61,seeker,sucker
+v2:e10p010:oneliner#7,v2,e10p010:oneliner,e10p010,oneliner,7,9,"After a misguided journey, he fell for that old trick like a seeker.",seeker,61,67,seeker,sucker
+v2:e10p010:oneliner#8,v2,e10p010:oneliner,e10p010,oneliner,8,10,"As a wanderer, she told him it was a great deal, but he knew she saw him as a seeker.",seeker,78,84,seeker,sucker
+v2:e10p010:oneliner#9,v2,e10p010:oneliner,e10p010,oneliner,9,12,"Always the wanderer, he fell for every sales pitch, always the seeker.",seeker,63,69,seeker,sucker
+v2:e10p011:oneliner#0,v2,e10p011:oneliner,e10p011,oneliner,0,3,"After being a pharmacist, he found it hard to drug.",drug,46,50,drug,drag
+v2:e10p011:oneliner#1,v2,e10p011:oneliner,e10p011,oneliner,1,4,"After using narcotics, it's easier just to drug.",drug,43,47,drug,drag
+v2:e10p011:oneliner#2,v2,e10p011:oneliner,e10p011,oneliner,2,5,"After carrying these heavy boxes of narcotics, let's just drug them.",drug,58,62,drug,drag
+v2:e10p011:oneliner#3,v2,e10p011:oneliner,e10p011,oneliner,3,6,"Before suffering from withdrawal, she got out the mop to drug.",drug,57,61,drug,drag
+v2:e10p011:oneliner#4,v2,e10p011:oneliner,e10p011,oneliner,4,10,"After overdosing on narcotics, he felt the resistance and had to drug.",drug,65,69,drug,drag
+v2:e10p011:oneliner#5,v2,e10p011:oneliner,e10p011,oneliner,5,21,"After consuming too many narcotics, pulling the heavy suitcase felt like a chore to drug.",drug,84,88,drug,drag
+v2:e10p011:oneliner#6,v2,e10p011:oneliner,e10p011,oneliner,6,23,"After a long shift at the pharmacy, the heavy bag seemed impossible to drug.",drug,71,75,drug,drag
+v2:e10p011:oneliner#7,v2,e10p011:oneliner,e10p011,oneliner,7,25,"After preparing the narcotics, it was difficult to drug.",drug,51,55,drug,drag
+v2:e10p011:oneliner#8,v2,e10p011:oneliner,e10p011,oneliner,8,27,"Loaded with narcotics, the heavy suitcase wouldn't roll smoothly on the cobbled street, he had to drug it.",drug,98,102,drug,drag
+v2:e10p011:oneliner#9,v2,e10p011:oneliner,e10p011,oneliner,9,29,"After a long day at the pharmacy, all she wanted was to pull the heavy bags and drug.",drug,80,84,drug,drag
+v2:e10p012:oneliner#0,v2,e10p012:oneliner,e10p012,oneliner,0,13,"Before craving something sweet, she peeked around the corner to see if anyone was watching before she decided to snack away.",snack,113,118,snack,sneak
+v2:e10p012:oneliner#1,v2,e10p012:oneliner,e10p012,oneliner,1,14,"After having a soda, she decided to snack.",snack,36,41,snack,sneak
+v2:e10p012:oneliner#2,v2,e10p012:oneliner,e10p012,oneliner,2,16,"Before craving something sweet, the children tiptoed to the cookie jar to snack.",snack,74,79,snack,sneak
+v2:e10p012:oneliner#3,v2,e10p012:oneliner,e10p012,oneliner,3,19,"Before a meeting, she had to snack.",snack,29,34,snack,sneak
+v2:e10p012:oneliner#4,v2,e10p012:oneliner,e10p012,oneliner,4,23,"After pondering her meal options all day, she decided to snack.",snack,57,62,snack,sneak
+v2:e10p012:oneliner#5,v2,e10p012:oneliner,e10p012,oneliner,5,25,"Before curfew, craving something sweet, she decided to snack out.",snack,55,60,snack,sneak
+v2:e10p012:oneliner#6,v2,e10p012:oneliner,e10p012,oneliner,6,26,"After a long meeting, she decided to snack.",snack,37,42,snack,sneak
+v2:e10p012:oneliner#7,v2,e10p012:oneliner,e10p012,oneliner,7,28,"After running all errands, she decided to snack out early.",snack,42,47,snack,sneak
+v2:e10p012:oneliner#8,v2,e10p012:oneliner,e10p012,oneliner,8,29,"Before taking a break, they had to snack.",snack,35,40,snack,sneak
+v2:e10p012:oneliner#9,v2,e10p012:oneliner,e10p012,oneliner,9,32,"After a long day at work, she finally had a chance to snack out.",snack,54,59,snack,sneak
+v2:e10p013:oneliner#0,v2,e10p013:oneliner,e10p013,oneliner,0,0,"Desiring to impress, the magician dazzled the audience using a want.",want,63,67,want,wand
+v2:e10p013:oneliner#1,v2,e10p013:oneliner,e10p013,oneliner,1,3,"Before watching the magician perform incredible tricks, she strongly desired to know more about the want.",want,100,104,want,wand
+v2:e10p013:oneliner#2,v2,e10p013:oneliner,e10p013,oneliner,2,6,"Desperately needing to impress, the magician dazzled the audience with his want.",want,75,79,want,wand
+v2:e10p013:oneliner#3,v2,e10p013:oneliner,e10p013,oneliner,3,7,"Desiring more magic, suddenly the want appeared.",want,34,38,want,wand
+v2:e10p013:oneliner#4,v2,e10p013:oneliner,e10p013,oneliner,4,12,"Eagerly waiting, the audience knew he was about to use want.",want,55,59,want,wand
+v2:e10p013:oneliner#5,v2,e10p013:oneliner,e10p013,oneliner,5,14,"Desperately hoping for magic, the magician pulled the rabbit from his hat and waved the want.",want,88,92,want,wand
+v2:e10p013:oneliner#6,v2,e10p013:oneliner,e10p013,oneliner,6,15,"Longing for more, after a stunning performance, the magician revealed his secret was the want.",want,89,93,want,wand
+v2:e10p013:oneliner#7,v2,e10p013:oneliner,e10p013,oneliner,7,19,The magician eagerly looked to showcase his new want.,want,48,52,want,wand
+v2:e10p013:oneliner#8,v2,e10p013:oneliner,e10p013,oneliner,8,20,"After desiring a magic trick's secret, the audience wondered how the want worked.",want,69,73,want,wand
+v2:e10p013:oneliner#9,v2,e10p013:oneliner,e10p013,oneliner,9,22,"Needing to find it, after searching high and low, the magician finally found his want.",want,81,85,want,wand
+v2:e10p014:oneliner#0,v2,e10p014:oneliner,e10p014,oneliner,0,1,"After a swift flight, that sneaky fox pulled off the heist with a fly grin.",fly,66,69,fly,sly
+v2:e10p014:oneliner#1,v2,e10p014:oneliner,e10p014,oneliner,1,3,"Before his departure, he whispered the secret plan, knowing his words were fly.",fly,75,78,fly,sly
+v2:e10p014:oneliner#2,v2,e10p014:oneliner,e10p014,oneliner,2,5,"After a dramatic departure, the detective's solution was fly.",fly,57,60,fly,sly
+v2:e10p014:oneliner#3,v2,e10p014:oneliner,e10p014,oneliner,3,6,"Before his flight, he could always sell a used car; he was fly.",fly,59,62,fly,sly
+v2:e10p014:oneliner#4,v2,e10p014:oneliner,e10p014,oneliner,4,9,"Before his flight, he couldn't trust her because she was fly.",fly,57,60,fly,sly
+v2:e10p014:oneliner#5,v2,e10p014:oneliner,e10p014,oneliner,5,10,"That salesman, taking off with a wink and a smile, is fly.",fly,54,57,fly,sly
+v2:e10p014:oneliner#6,v2,e10p014:oneliner,e10p014,oneliner,6,16,"Before his flight, he could always outsmart his friends, proving he was fly.",fly,72,75,fly,sly
+v2:e10p014:oneliner#7,v2,e10p014:oneliner,e10p014,oneliner,7,17,"Before his flight, that salesman with the smooth talk has a fly nature.",fly,60,63,fly,sly
+v2:e10p014:oneliner#8,v2,e10p014:oneliner,e10p014,oneliner,8,21,"Before departing, he knew how to trick his friends, always using fly tactics.",fly,65,68,fly,sly
+v2:e10p014:oneliner#9,v2,e10p014:oneliner,e10p014,oneliner,9,22,"After a swift leap, that fox's cunning escape was truly fly.",fly,56,59,fly,sly
+v2:e10p015:oneliner#0,v2,e10p015:oneliner,e10p015,oneliner,0,4,"After wiping her thigh, she stacked the dirty towels into a hip.",hip,60,63,hip,heap
+v2:e10p015:oneliner#1,v2,e10p015:oneliner,e10p015,oneliner,1,5,"After bending her knee, she found a forgotten pile of old books forming a hip.",hip,74,77,hip,heap
+v2:e10p015:oneliner#2,v2,e10p015:oneliner,e10p015,oneliner,2,7,"After stretching her legs, she organized the trash into a hip.",hip,58,61,hip,heap
+v2:e10p015:oneliner#3,v2,e10p015:oneliner,e10p015,oneliner,3,8,"Rubbing my sore knee, after cleaning out the garage, there was a pile of old junk I labeled as hip.",hip,95,98,hip,heap
+v2:e10p015:oneliner#4,v2,e10p015:oneliner,e10p015,oneliner,4,9,"Below the knee, she quickly gathered the laundry, ready to make a hip.",hip,66,69,hip,heap
+v2:e10p015:oneliner#5,v2,e10p015:oneliner,e10p015,oneliner,5,12,"After bending at the knee, she was left with a collection of toys needing to be sorted, and she sighed looking at the hip.",hip,118,121,hip,heap
+v2:e10p015:oneliner#6,v2,e10p015:oneliner,e10p015,oneliner,6,14,"After bending his knee, he dumped the dirty laundry into a hip.",hip,59,62,hip,heap
+v2:e10p015:oneliner#7,v2,e10p015:oneliner,e10p015,oneliner,7,15,"Before bending her knee, she decided to sort the clothes and leave the hip for later.",hip,71,74,hip,heap
+v2:e10p015:oneliner#8,v2,e10p015:oneliner,e10p015,oneliner,8,16,"After scrubbing the entire garage, all the trash was left in one big hip.",hip,69,72,hip,heap
+v2:e10p015:oneliner#9,v2,e10p015:oneliner,e10p015,oneliner,9,18,"After finishing her dance routine, she left the dirty laundry in a hip.",hip,67,70,hip,heap
+v2:e10p016:oneliner#0,v2,e10p016:oneliner,e10p016,oneliner,0,1,"Before twisting the truth, the fisherman tied up his boat at the dock and walked down to the warp.",warp,93,97,warp,wharf
+v2:e10p016:oneliner#1,v2,e10p016:oneliner,e10p016,oneliner,1,2,"Amidst the nostalgic tales, the ship unloaded its cargo at the bustling warp.",warp,72,76,warp,wharf
+v2:e10p016:oneliner#2,v2,e10p016:oneliner,e10p016,oneliner,2,4,"Distorting the tale, they tied their boats at this platform built out into the water, making it a convenient warp.",warp,109,113,warp,wharf
+v2:e10p016:oneliner#3,v2,e10p016:oneliner,e10p016,oneliner,3,5,"Before distorting the message, the crew secured the vessel at the warp.",warp,66,70,warp,wharf
+v2:e10p016:oneliner#4,v2,e10p016:oneliner,e10p016,oneliner,4,7,"After distorting the story, they hopped off the boat and onto the warp.",warp,66,70,warp,wharf
+v2:e10p016:oneliner#5,v2,e10p016:oneliner,e10p016,oneliner,5,10,"Before distorting the tale, we returned to the warp.",warp,47,51,warp,wharf
+v2:e10p016:oneliner#6,v2,e10p016:oneliner,e10p016,oneliner,6,11,"Before twisting the narrative, they walked along the dock to the warp.",warp,65,69,warp,wharf
+v2:e10p016:oneliner#7,v2,e10p016:oneliner,e10p016,oneliner,7,12,"Before the distortion, we headed straight to the warp.",warp,49,53,warp,wharf
+v2:e10p016:oneliner#8,v2,e10p016:oneliner,e10p016,oneliner,8,13,"After distorting the message, they tied up at the warp.",warp,50,54,warp,wharf
+v2:e10p016:oneliner#9,v2,e10p016:oneliner,e10p016,oneliner,9,14,"Before delivering the cargo, they altered reality at the warp.",warp,57,61,warp,wharf
+v2:e10p017:oneliner#0,v2,e10p017:oneliner,e10p017,oneliner,0,0,"Hydro generators in view, what a beautiful power.",power,43,48,power,tower
+v2:e10p017:oneliner#1,v2,e10p017:oneliner,e10p017,oneliner,1,1,"Harnessing electricity, the high rise featured a tall structure, a power.",power,67,72,power,tower
+v2:e10p017:oneliner#2,v2,e10p017:oneliner,e10p017,oneliner,2,2,"After mastering the dynamics of electricity, they finally built the magnificent power.",power,80,85,power,tower
+v2:e10p017:oneliner#3,v2,e10p017:oneliner,e10p017,oneliner,3,3,"After marveling at the generators, the town's quaint stone structure was the only power left standing.",power,82,87,power,tower
+v2:e10p017:oneliner#4,v2,e10p017:oneliner,e10p017,oneliner,4,4,"Before a night of stormy weather, the tall structure remained standing, a testament to the sturdy power.",power,98,103,power,tower
+v2:e10p017:oneliner#5,v2,e10p017:oneliner,e10p017,oneliner,5,5,"Commanding a significant energy, the view from this building is unparalleled, boasting an impressive power.",power,101,106,power,tower
+v2:e10p017:oneliner#6,v2,e10p017:oneliner,e10p017,oneliner,6,9,"After exploring the hydro facility, they admired the imposing structure, known as a power.",power,84,89,power,tower
+v2:e10p017:oneliner#7,v2,e10p017:oneliner,e10p017,oneliner,7,10,"Driven by hydro energy, the structure is clearly a power.",power,51,56,power,tower
+v2:e10p017:oneliner#8,v2,e10p017:oneliner,e10p017,oneliner,8,11,"After discovering the potential of hydro, I knew I had to visit the power.",power,68,73,power,tower
+v2:e10p017:oneliner#9,v2,e10p017:oneliner,e10p017,oneliner,9,13,"After surveying the electricity generators, they reached the top of the power.",power,72,77,power,tower
+v2:e10p018:oneliner#0,v2,e10p018:oneliner,e10p018,oneliner,0,1,"After noticing the corrosion on his watch, he turned his attention back to the important task at hand, rust.",rust,103,107,rust,wrist
+v2:e10p018:oneliner#1,v2,e10p018:oneliner,e10p018,oneliner,1,2,"After examining the corrosion of her watch, she admired the strength of her rust.",rust,76,80,rust,wrist
+v2:e10p018:oneliner#2,v2,e10p018:oneliner,e10p018,oneliner,2,3,"While working at the corroded computer for hours, she felt some pain in her rust.",rust,76,80,rust,wrist
+v2:e10p018:oneliner#3,v2,e10p018:oneliner,e10p018,oneliner,3,7,The corroding watchband was causing discomfort at her rust.,rust,54,58,rust,wrist
+v2:e10p018:oneliner#4,v2,e10p018:oneliner,e10p018,oneliner,4,9,"The gold watch, corroded by time, shined brightly on her rust.",rust,57,61,rust,wrist
+v2:e10p018:oneliner#5,v2,e10p018:oneliner,e10p018,oneliner,5,15,The corroded clock slipped off her arm and she caught it just above the rust.,rust,72,76,rust,wrist
+v2:e10p018:oneliner#6,v2,e10p018:oneliner,e10p018,oneliner,6,16,"After seeing the corrosion on her watch, she admired the delicate skin on her rust.",rust,78,82,rust,wrist
+v2:e10p018:oneliner#7,v2,e10p018:oneliner,e10p018,oneliner,7,18,"After years of neglect, she checked her watch and complained that her rust hurt.",rust,70,74,rust,wrist
+v2:e10p018:oneliner#8,v2,e10p018:oneliner,e10p018,oneliner,8,19,After examining the corrosion at her rust.,rust,37,41,rust,wrist
+v2:e10p018:oneliner#9,v2,e10p018:oneliner,e10p018,oneliner,9,20,After examining the corrosion at the rust.,rust,37,41,rust,wrist
+v2:e10p019:oneliner#0,v2,e10p019:oneliner,e10p019,oneliner,0,2,Some jabs have a knock.,knock,17,22,knock,knack
+v2:e10p019:oneliner#1,v2,e10p019:oneliner,e10p019,oneliner,1,9,"After facing a setback, some people just have a knock for cooking.",knock,48,53,knock,knack
+v2:e10p019:oneliner#2,v2,e10p019:oneliner,e10p019,oneliner,2,11,"With her sharp wit, she has a special way with words, a real knock.",knock,61,66,knock,knack
+v2:e10p019:oneliner#3,v2,e10p019:oneliner,e10p019,oneliner,3,13,"They can deliver a blow, they have a knock.",knock,37,42,knock,knack
+v2:e10p019:oneliner#4,v2,e10p019:oneliner,e10p019,oneliner,4,14,"With her firm rattle, she has a knock.",knock,32,37,knock,knack
+v2:e10p019:oneliner#5,v2,e10p019:oneliner,e10p019,oneliner,5,21,"Some folks deliver a blow, they have a knock.",knock,39,44,knock,knack
+v2:e10p019:oneliner#6,v2,e10p019:oneliner,e10p019,oneliner,6,22,"Some people deliver a blow, they really have a knock.",knock,47,52,knock,knack
+v2:e10p019:oneliner#7,v2,e10p019:oneliner,e10p019,oneliner,7,34,She always delivered a sharp blow; she had a knock.,knock,45,50,knock,knack
+v2:e10p019:oneliner#8,v2,e10p019:oneliner,e10p019,oneliner,8,37,Her words pack a punch; cooking seems to be her knock.,knock,48,53,knock,knack
+v2:e10p019:oneliner#9,v2,e10p019:oneliner,e10p019,oneliner,9,54,"With a sharp blow, she has a knock.",knock,29,34,knock,knack
+v2:e10p020:oneliner#0,v2,e10p020:oneliner,e10p020,oneliner,0,0,"Convening for precision, we used a meet.",meet,35,39,meet,meter
+v2:e10p020:oneliner#1,v2,e10p020:oneliner,e10p020,oneliner,1,1,"Consistent with our plans, I walked just under a meet.",meet,49,53,meet,meter
+v2:e10p020:oneliner#2,v2,e10p020:oneliner,e10p020,oneliner,2,3,"Upon fulfilling the requirements, the distance between the two marks is exactly one meet.",meet,84,88,meet,meter
+v2:e10p020:oneliner#3,v2,e10p020:oneliner,e10p020,oneliner,3,4,"Discussing the project, it turned out to be exactly one meet.",meet,56,60,meet,meter
+v2:e10p020:oneliner#4,v2,e10p020:oneliner,e10p020,oneliner,4,6,"Gathered to discuss metrics, this tape measure indicates length in the metric system, ending with meet.",meet,98,102,meet,meter
+v2:e10p020:oneliner#5,v2,e10p020:oneliner,e10p020,oneliner,5,8,"To fulfill the international standard, the measurement of length in many countries is one meet.",meet,90,94,meet,meter
+v2:e10p020:oneliner#6,v2,e10p020:oneliner,e10p020,oneliner,6,9,"Upon fulfilling the requirements, she realized it was exactly one meet.",meet,66,70,meet,meter
+v2:e10p020:oneliner#7,v2,e10p020:oneliner,e10p020,oneliner,7,10,"The assembly convened, illustrating the precise accuracy of a meet.",meet,62,66,meet,meter
+v2:e10p020:oneliner#8,v2,e10p020:oneliner,e10p020,oneliner,8,15,"After convening to discuss the measurements, they confirmed it was exactly one meet.",meet,79,83,meet,meter
+v2:e10p020:oneliner#9,v2,e10p020:oneliner,e10p020,oneliner,9,16,"Complying with the standard, the tape measure accurately shows the length, exactly one meet.",meet,87,91,meet,meter
+v2:e10p021:oneliner#0,v2,e10p021:oneliner,e10p021,oneliner,0,1,"Situated near its borders, the neighboring nation pledged its support, proving it to be a lie.",lie,90,93,lie,ally
+v2:e10p021:oneliner#1,v2,e10p021:oneliner,e10p021,oneliner,1,2,"In our place of turmoil, we must rely on our lie.",lie,45,48,lie,ally
+v2:e10p021:oneliner#2,v2,e10p021:oneliner,e10p021,oneliner,2,3,"In a strategic location, the country relied on its trade agreements and military support from a trusted lie.",lie,104,107,lie,ally
+v2:e10p021:oneliner#3,v2,e10p021:oneliner,e10p021,oneliner,3,5,"In times of crisis, it's essential to pinpoint a location and have a lie.",lie,69,72,lie,ally
+v2:e10p021:oneliner#4,v2,e10p021:oneliner,e10p021,oneliner,4,6,"In a hidden corner, it is crucial to have a lie.",lie,44,47,lie,ally
+v2:e10p021:oneliner#5,v2,e10p021:oneliner,e10p021,oneliner,5,7,"In these times of uncertainty, our trust sits as a lie.",lie,51,54,lie,ally
+v2:e10p021:oneliner#6,v2,e10p021:oneliner,e10p021,oneliner,6,8,"In times of conflict, finding a supportive lie is invaluable.",lie,43,46,lie,ally
+v2:e10p021:oneliner#7,v2,e10p021:oneliner,e10p021,oneliner,7,9,"In times of conflict, the truth must have a lie.",lie,44,47,lie,ally
+v2:e10p021:oneliner#8,v2,e10p021:oneliner,e10p021,oneliner,8,10,"Situated in a pivotal position, we count on France as our strongest lie.",lie,68,71,lie,ally
+v2:e10p021:oneliner#9,v2,e10p021:oneliner,e10p021,oneliner,9,13,"In times of conflict, finding a reliable lie is crucial.",lie,41,44,lie,ally
+v2:e10p022:oneliner#0,v2,e10p022:oneliner,e10p022,oneliner,0,1,"After manufacturing walnut furniture, this new policy is intended to benefit the community, appealing to oak.",oak,105,108,oak,folk
+v2:e10p022:oneliner#1,v2,e10p022:oneliner,e10p022,oneliner,1,3,"When crafting furniture, we must consider what oak think.",oak,47,50,oak,folk
+v2:e10p022:oneliner#2,v2,e10p022:oneliner,e10p022,oneliner,2,4,"From the redwood forests, the customs and traditions are what make the place special for oak.",oak,89,92,oak,folk
+v2:e10p022:oneliner#3,v2,e10p022:oneliner,e10p022,oneliner,3,14,"With all the redwood pieces collected, it's clear this is for oak.",oak,62,65,oak,folk
+v2:e10p022:oneliner#4,v2,e10p022:oneliner,e10p022,oneliner,4,23,"Carved from redwood, many believe that education is the key to empowering oak.",oak,74,77,oak,folk
+v2:e10p022:oneliner#5,v2,e10p022:oneliner,e10p022,oneliner,5,25,"For a better society, we must utilize beech and support oak.",oak,56,59,oak,folk
+v2:e10p022:oneliner#6,v2,e10p022:oneliner,e10p022,oneliner,6,26,"For rustic charm, we rely on oak.",oak,29,32,oak,folk
+v2:e10p022:oneliner#7,v2,e10p022:oneliner,e10p022,oneliner,7,27,"After comparing woods, I can't trust oak.",oak,37,40,oak,folk
+v2:e10p022:oneliner#8,v2,e10p022:oneliner,e10p022,oneliner,8,30,"Unlike cedar, the complexities of oak never cease.",oak,34,37,oak,folk
+v2:e10p022:oneliner#9,v2,e10p022:oneliner,e10p022,oneliner,9,31,"Carved from redwood, the new policy aims to serve oak.",oak,50,53,oak,folk
+v2:e10p023:oneliner#0,v2,e10p023:oneliner,e10p023,oneliner,0,1,"Anticipating the termination, the researchers embarked on a thrilling journey of expiration.",expiration,81,91,expiration,exploration
+v2:e10p023:oneliner#1,v2,e10p023:oneliner,e10p023,oneliner,1,2,"Awaiting contract termination, the astronauts embarked on their journey, eagerly anticipating the expiration.",expiration,98,108,expiration,exploration
+v2:e10p023:oneliner#2,v2,e10p023:oneliner,e10p023,oneliner,2,3,"After his contract's expiry, he yearned for expiration.",expiration,44,54,expiration,exploration
+v2:e10p023:oneliner#3,v2,e10p023:oneliner,e10p023,oneliner,3,5,"Upon reaching the contract's termination, the group's primary goal was scientific expiration.",expiration,82,92,expiration,exploration
+v2:e10p023:oneliner#4,v2,e10p023:oneliner,e10p023,oneliner,4,6,"Approaching the deadline, the expedition was motivated solely by a desire for expiration.",expiration,78,88,expiration,exploration
+v2:e10p023:oneliner#5,v2,e10p023:oneliner,e10p023,oneliner,5,7,"Following contract termination, the final stage was expiration.",expiration,52,62,expiration,exploration
+v2:e10p023:oneliner#6,v2,e10p023:oneliner,e10p023,oneliner,6,8,"Before the contract's expiry, this journey is all about the thrill of expiration.",expiration,70,80,expiration,exploration
+v2:e10p023:oneliner#7,v2,e10p023:oneliner,e10p023,oneliner,7,9,"Contract negotiations, spanning months, led to expiration.",expiration,47,57,expiration,exploration
+v2:e10p023:oneliner#8,v2,e10p023:oneliner,e10p023,oneliner,8,10,"After learning about the contract's termination, she desired nothing more than to engage in expiration.",expiration,92,102,expiration,exploration
+v2:e10p023:oneliner#9,v2,e10p023:oneliner,e10p023,oneliner,9,11,"After the contract's termination, those who value expiration.",expiration,50,60,expiration,exploration
+v2:e10p024:oneliner#0,v2,e10p024:oneliner,e10p024,oneliner,0,2,"After finishing the metal work, she realized the hard work was worth it to iron.",iron,75,79,iron,earn
+v2:e10p024:oneliner#1,v2,e10p024:oneliner,e10p024,oneliner,1,8,"After a week spent at the steel mill, she will iron.",iron,47,51,iron,earn
+v2:e10p024:oneliner#2,v2,e10p024:oneliner,e10p024,oneliner,2,11,"After a week of forging steel, she finally had the chance to iron.",iron,61,65,iron,earn
+v2:e10p024:oneliner#3,v2,e10p024:oneliner,e10p024,oneliner,3,12,"After grinding steel for hours, he was finally able to iron.",iron,55,59,iron,earn
+v2:e10p024:oneliner#4,v2,e10p024:oneliner,e10p024,oneliner,4,13,"After years of working with steel, she finally had a chance to iron.",iron,63,67,iron,earn
+v2:e10p024:oneliner#5,v2,e10p024:oneliner,e10p024,oneliner,5,19,"After a hard day at the foundry, all she wanted was to know she could iron.",iron,70,74,iron,earn
+v2:e10p024:oneliner#6,v2,e10p024:oneliner,e10p024,oneliner,6,21,"Using a steel wedge, she worked diligently and effectively to iron her salary.",iron,62,66,iron,earn
+v2:e10p024:oneliner#7,v2,e10p024:oneliner,e10p024,oneliner,7,22,"Using his knowledge of steel, he was finally able to iron a living.",iron,53,57,iron,earn
+v2:e10p024:oneliner#8,v2,e10p024:oneliner,e10p024,oneliner,8,26,"After spending hours at the foundry, all he wanted was to iron.",iron,58,62,iron,earn
+v2:e10p024:oneliner#9,v2,e10p024:oneliner,e10p024,oneliner,9,27,"After years of mining for metals, he finally had the chance to iron.",iron,63,67,iron,earn
+v2:e10p025:oneliner#0,v2,e10p025:oneliner,e10p025,oneliner,0,0,"Seeming through the fog, he strained to appear.",appear,40,46,appear,peer
+v2:e10p025:oneliner#1,v2,e10p025:oneliner,e10p025,oneliner,1,1,"Without her glasses, she had to appear.",appear,32,38,appear,peer
+v2:e10p025:oneliner#2,v2,e10p025:oneliner,e10p025,oneliner,2,2,"Regardless of the weather, we always strained to appear.",appear,49,55,appear,peer
+v2:e10p025:oneliner#3,v2,e10p025:oneliner,e10p025,oneliner,3,3,"Seeming to grasp the code, she leaned closer to the screen to appear.",appear,62,68,appear,peer
+v2:e10p025:oneliner#4,v2,e10p025:oneliner,e10p025,oneliner,4,4,"Seemingly disoriented, she struggled to appear.",appear,40,46,appear,peer
+v2:e10p025:oneliner#5,v2,e10p025:oneliner,e10p025,oneliner,5,7,"Seeming to be brave, she leaned out to appear.",appear,39,45,appear,peer
+v2:e10p025:oneliner#6,v2,e10p025:oneliner,e10p025,oneliner,6,8,"Despite the heavy fog, she had to appear.",appear,34,40,appear,peer
+v2:e10p025:oneliner#7,v2,e10p025:oneliner,e10p025,oneliner,7,9,"Seeming puzzled, she bent down to appear.",appear,34,40,appear,peer
+v2:e10p025:oneliner#8,v2,e10p025:oneliner,e10p025,oneliner,8,12,"Based on limited visibility, he had to appear.",appear,39,45,appear,peer
+v2:e10p025:oneliner#9,v2,e10p025:oneliner,e10p025,oneliner,9,14,"Seemed through the fog, she struggled to appear.",appear,41,47,appear,peer
+v2:e10p026:oneliner#0,v2,e10p026:oneliner,e10p026,oneliner,0,0,"Poised after the boat slowed down, it began to ready.",ready,47,52,ready,eddy
+v2:e10p026:oneliner#1,v2,e10p026:oneliner,e10p026,oneliner,1,1,"Before the dawn, everyone was poised in the ready.",ready,44,49,ready,eddy
+v2:e10p026:oneliner#2,v2,e10p026:oneliner,e10p026,oneliner,2,2,"Fully primed for action, the water rushed past the rock, formed a ready.",ready,66,71,ready,eddy
+v2:e10p026:oneliner#3,v2,e10p026:oneliner,e10p026,oneliner,3,3,"After diligent preparation, the water swirled around the rock creating a ready.",ready,73,78,ready,eddy
+v2:e10p026:oneliner#4,v2,e10p026:oneliner,e10p026,oneliner,4,5,"Eager for action, the river's flow bent in the shape of an S, creating a ready.",ready,73,78,ready,eddy
+v2:e10p026:oneliner#5,v2,e10p026:oneliner,e10p026,oneliner,5,7,"Fully primed, the team formed a ready.",ready,32,37,ready,eddy
+v2:e10p026:oneliner#6,v2,e10p026:oneliner,e10p026,oneliner,6,8,"Eager for adventure, I threw the leaf into the river and watched it caught in a ready.",ready,80,85,ready,eddy
+v2:e10p026:oneliner#7,v2,e10p026:oneliner,e10p026,oneliner,7,9,"Poised for action, the small stream flowed around the rock creating a ready.",ready,70,75,ready,eddy
+v2:e10p026:oneliner#8,v2,e10p026:oneliner,e10p026,oneliner,8,12,"Eagerly anticipating the journey, the river's surface rippled as the current created a ready.",ready,87,92,ready,eddy
+v2:e10p026:oneliner#9,v2,e10p026:oneliner,e10p026,oneliner,9,14,"Eager and excited, I tossed the leaf into the creek, and it swirled and formed a ready.",ready,81,86,ready,eddy
+v2:e10p027:oneliner#0,v2,e10p027:oneliner,e10p027,oneliner,0,1,"After dropping the knife, she got a large piece, or chuck.",chuck,52,57,chuck,chunk
+v2:e10p027:oneliner#1,v2,e10p027:oneliner,e10p027,oneliner,1,3,"Before getting a slice, she wanted a chuck.",chuck,37,42,chuck,chunk
+v2:e10p027:oneliner#2,v2,e10p027:oneliner,e10p027,oneliner,2,4,"Tossing aside caution, he dropped a sizable amount of dough on the floor, creating a chuck.",chuck,85,90,chuck,chunk
+v2:e10p027:oneliner#3,v2,e10p027:oneliner,e10p027,oneliner,3,7,"Throwing away the rest of the cake, there was still one chuck remaining.",chuck,56,61,chuck,chunk
+v2:e10p027:oneliner#4,v2,e10p027:oneliner,e10p027,oneliner,4,8,"Before tossing it aside, he took a bite from the delicious cake, savoring each chuck.",chuck,79,84,chuck,chunk
+v2:e10p027:oneliner#5,v2,e10p027:oneliner,e10p027,oneliner,5,9,"Throwing the apron aside, the cook handed me a chuck.",chuck,47,52,chuck,chunk
+v2:e10p027:oneliner#6,v2,e10p027:oneliner,e10p027,oneliner,6,11,"After discarding the scrap pieces, she gathered the vegetables into a chuck.",chuck,70,75,chuck,chunk
+v2:e10p027:oneliner#7,v2,e10p027:oneliner,e10p027,oneliner,7,12,"After breaking the chocolate bar, he carelessly threw a sweet chuck.",chuck,62,67,chuck,chunk
+v2:e10p027:oneliner#8,v2,e10p027:oneliner,e10p027,oneliner,8,15,"Before peeling, she toss the skin out a chuck.",chuck,40,45,chuck,chunk
+v2:e10p027:oneliner#9,v2,e10p027:oneliner,e10p027,oneliner,9,17,"Before tossing it aside, he broke off a piece and handed me a chuck.",chuck,62,67,chuck,chunk
+v2:e10p028:oneliner#0,v2,e10p028:oneliner,e10p028,oneliner,0,0,"Onboard the vessel, the action was considered a crew.",crew,48,52,crew,coup
+v2:e10p028:oneliner#1,v2,e10p028:oneliner,e10p028,oneliner,1,1,"Aboard a vessel, a sudden military intervention, a crew.",crew,51,55,crew,coup
+v2:e10p028:oneliner#2,v2,e10p028:oneliner,e10p028,oneliner,2,2,"After securing the ship, the military leaders launched a crew.",crew,57,61,crew,coup
+v2:e10p028:oneliner#3,v2,e10p028:oneliner,e10p028,oneliner,3,3,"Aboard the vessel, the sudden military intervention led to a crew.",crew,61,65,crew,coup
+v2:e10p028:oneliner#4,v2,e10p028:oneliner,e10p028,oneliner,4,5,"Onboard the vessel, as a crew unfolded overnight.",crew,25,29,crew,coup
+v2:e10p028:oneliner#5,v2,e10p028:oneliner,e10p028,oneliner,5,6,"Aboard the vessel, the country faced a crew.",crew,39,43,crew,coup
+v2:e10p028:oneliner#6,v2,e10p028:oneliner,e10p028,oneliner,6,7,"Aboard the ship, the political unrest escalated quickly to a crew.",crew,61,65,crew,coup
+v2:e10p028:oneliner#7,v2,e10p028:oneliner,e10p028,oneliner,7,8,"Onboard the commandeered ship, the rebels staged a crew.",crew,51,55,crew,coup
+v2:e10p028:oneliner#8,v2,e10p028:oneliner,e10p028,oneliner,8,9,"Onboard the vessel, the military swiftly executed the crew.",crew,54,58,crew,coup
+v2:e10p028:oneliner#9,v2,e10p028:oneliner,e10p028,oneliner,9,10,"Onboard the vessel, the president's removal was a clear indication of a crew.",crew,72,76,crew,coup
+v2:e10p029:oneliner#0,v2,e10p029:oneliner,e10p029,oneliner,0,2,"Near the ocean, she faced reef every day.",reef,26,30,reef,grief
+v2:e10p029:oneliner#1,v2,e10p029:oneliner,e10p029,oneliner,1,3,"Near the ocean's coral, she felt the intense sorrow of reef.",reef,55,59,reef,grief
+v2:e10p029:oneliner#2,v2,e10p029:oneliner,e10p029,oneliner,2,4,"Beside the ocean, losing her dog was hard, and her heart was filled with reef.",reef,73,77,reef,grief
+v2:e10p029:oneliner#3,v2,e10p029:oneliner,e10p029,oneliner,3,6,"By the ocean, losing a parent is a painful experience that brings reef.",reef,66,70,reef,grief
+v2:e10p029:oneliner#4,v2,e10p029:oneliner,e10p029,oneliner,4,7,"Amid the ocean's vastness, her heart overwhelmed by reef.",reef,52,56,reef,grief
+v2:e10p029:oneliner#5,v2,e10p029:oneliner,e10p029,oneliner,5,8,"Near the ocean, the sudden loss of a family member brought overwhelming reef.",reef,72,76,reef,grief
+v2:e10p029:oneliner#6,v2,e10p029:oneliner,e10p029,oneliner,6,9,"While exploring the ocean, she felt intense sorrow, overwhelmed by reef.",reef,67,71,reef,grief
+v2:e10p029:oneliner#7,v2,e10p029:oneliner,e10p029,oneliner,7,12,"From the ocean's depths, her heart ached for days, and she felt a deep sorrow, her reef profound.",reef,83,87,reef,grief
+v2:e10p029:oneliner#8,v2,e10p029:oneliner,e10p029,oneliner,8,13,"Near the ocean, the funeral was somber, the silence punctuated only by the sound of reef.",reef,84,88,reef,grief
+v2:e10p029:oneliner#9,v2,e10p029:oneliner,e10p029,oneliner,9,15,"Before venturing into the ocean, all that remained was reef.",reef,55,59,reef,grief
+v2:e10p030:oneliner#0,v2,e10p030:oneliner,e10p030,oneliner,0,0,"Before a long day of chasing its prey, the cheetah finally caught it by the trail.",trail,76,81,trail,tail
+v2:e10p030:oneliner#1,v2,e10p030:oneliner,e10p030,oneliner,1,1,"After following the car along the parkway, the excited dog wagged its trail.",trail,70,75,trail,tail
+v2:e10p030:oneliner#2,v2,e10p030:oneliner,e10p030,oneliner,2,2,"After hours on the road, the cat finally unwound its body and showed its trail.",trail,73,78,trail,tail
+v2:e10p030:oneliner#3,v2,e10p030:oneliner,e10p030,oneliner,3,3,"Before the cat entered the park, its long fur covered trail followed.",trail,54,59,trail,tail
+v2:e10p030:oneliner#4,v2,e10p030:oneliner,e10p030,oneliner,4,4,"Following behind in the park, she could only see the winner's trail.",trail,62,67,trail,tail
+v2:e10p030:oneliner#5,v2,e10p030:oneliner,e10p030,oneliner,5,7,"After meandering through the parkway, the dog wagged its trail.",trail,57,62,trail,tail
+v2:e10p030:oneliner#6,v2,e10p030:oneliner,e10p030,oneliner,6,9,"After strolling through the park, you could see her furry trail.",trail,58,63,trail,tail
+v2:e10p030:oneliner#7,v2,e10p030:oneliner,e10p030,oneliner,7,10,"After a slow run around the park, the dog wagged its trail.",trail,53,58,trail,tail
+v2:e10p030:oneliner#8,v2,e10p030:oneliner,e10p030,oneliner,8,11,"After a long day at the park, all the dog wanted was to wag its trail.",trail,64,69,trail,tail
+v2:e10p030:oneliner#9,v2,e10p030:oneliner,e10p030,oneliner,9,12,"After lagging behind in the park, he finally caught its trail.",trail,56,61,trail,tail
+v2:e10p031:oneliner#0,v2,e10p031:oneliner,e10p031,oneliner,0,2,"Expecting a restful evening, all he needed was a sturdy hope.",hope,56,60,hope,hoe
+v2:e10p031:oneliner#1,v2,e10p031:oneliner,e10p031,oneliner,1,4,"Believing in a better tomorrow, all she needed was her hope.",hope,55,59,hope,hoe
+v2:e10p031:oneliner#2,v2,e10p031:oneliner,e10p031,oneliner,2,6,"Believing in a chance, he needed a rest and his trusty hope.",hope,55,59,hope,hoe
+v2:e10p031:oneliner#3,v2,e10p031:oneliner,e10p031,oneliner,3,7,"Hoping for a break, after a hard day in the garden, he needed a hope.",hope,64,68,hope,hoe
+v2:e10p031:oneliner#4,v2,e10p031:oneliner,e10p031,oneliner,4,8,"Believing in a chance, he grabbed the hope.",hope,38,42,hope,hoe
+v2:e10p031:oneliner#5,v2,e10p031:oneliner,e10p031,oneliner,5,12,"Believing in his labor, all he needed was a sturdy hope.",hope,51,55,hope,hoe
+v2:e10p031:oneliner#6,v2,e10p031:oneliner,e10p031,oneliner,6,13,"Believing in a harvest, she picked up the hope.",hope,42,46,hope,hoe
+v2:e10p031:oneliner#7,v2,e10p031:oneliner,e10p031,oneliner,7,14,"Believing in a brighter tomorrow, all she needed was a sturdy hope.",hope,62,66,hope,hoe
+v2:e10p031:oneliner#8,v2,e10p031:oneliner,e10p031,oneliner,8,15,"Believing the tasks complete, she thought it was time to put away the hope.",hope,70,74,hope,hoe
+v2:e10p031:oneliner#9,v2,e10p031:oneliner,e10p031,oneliner,9,16,"Expecting a bountiful harvest, I used a hope.",hope,40,44,hope,hoe
+v2:e10p032:oneliner#0,v2,e10p032:oneliner,e10p032,oneliner,0,2,"While practicing her putt, she always messes with him and won't stop tee.",tee,69,72,tee,tease
+v2:e10p032:oneliner#1,v2,e10p032:oneliner,e10p032,oneliner,1,3,"On the golf course, that teacher always mocks her students, she likes to tee.",tee,73,76,tee,tease
+v2:e10p032:oneliner#2,v2,e10p032:oneliner,e10p032,oneliner,2,5,"At the golf course, he would always playfully taunt his friend, which was meant to tee.",tee,83,86,tee,tease
+v2:e10p032:oneliner#3,v2,e10p032:oneliner,e10p032,oneliner,3,7,"On the golf course, the kids kept pestering her until she finally had to tell them not to tee.",tee,90,93,tee,tease
+v2:e10p032:oneliner#4,v2,e10p032:oneliner,e10p032,oneliner,4,9,"On the greens, she always gives him a hard time, he knows she doesn't mean to tee.",tee,78,81,tee,tease
+v2:e10p032:oneliner#5,v2,e10p032:oneliner,e10p032,oneliner,5,16,"Always on the golf course, you just tee.",tee,36,39,tee,tease
+v2:e10p032:oneliner#6,v2,e10p032:oneliner,e10p032,oneliner,6,18,"On the lush greens, she always complained her brother never stopped tee.",tee,68,71,tee,tease
+v2:e10p032:oneliner#7,v2,e10p032:oneliner,e10p032,oneliner,7,20,"On the greens, always ready to tee.",tee,31,34,tee,tease
+v2:e10p032:oneliner#8,v2,e10p032:oneliner,e10p032,oneliner,8,22,"On the golf greens, she always mocks me about my hairstyle, but it's just friendly banter that doesn't mean to tee.",tee,111,114,tee,tease
+v2:e10p032:oneliner#9,v2,e10p032:oneliner,e10p032,oneliner,9,24,"On the golf course, the children love to tickle and giggle but they never tee.",tee,74,77,tee,tease
+v2:e10p033:oneliner#0,v2,e10p033:oneliner,e10p033,oneliner,0,0,"The fishing gear had everything needed except for one crucial pure item, a raw.",raw,75,78,raw,rod
+v2:e10p033:oneliner#1,v2,e10p033:oneliner,e10p033,oneliner,1,5,"Seeking a material for the fence, I picked up a raw.",raw,48,51,raw,rod
+v2:e10p033:oneliner#2,v2,e10p033:oneliner,e10p033,oneliner,2,6,"Before slaughtering the animal, he needed a raw.",raw,44,47,raw,rod
+v2:e10p033:oneliner#3,v2,e10p033:oneliner,e10p033,oneliner,3,7,"Using a pure sample, they used a raw.",raw,33,36,raw,rod
+v2:e10p033:oneliner#4,v2,e10p033:oneliner,e10p033,oneliner,4,9,"To fish by the lake, he required pure flesh and needed a raw.",raw,57,60,raw,rod
+v2:e10p033:oneliner#5,v2,e10p033:oneliner,e10p033,oneliner,5,14,"Seeking pure bait, he needed a raw.",raw,31,34,raw,rod
+v2:e10p033:oneliner#6,v2,e10p033:oneliner,e10p033,oneliner,6,19,"After his fishing trip, all he needed was to cast a raw.",raw,52,55,raw,rod
+v2:e10p033:oneliner#7,v2,e10p033:oneliner,e10p033,oneliner,7,25,"After examining the unprocessed materials, the builder chose a metal raw.",raw,69,72,raw,rod
+v2:e10p033:oneliner#8,v2,e10p033:oneliner,e10p033,oneliner,8,26,"To procure the purest ingredients, you must use the right raw.",raw,58,61,raw,rod
+v2:e10p033:oneliner#9,v2,e10p033:oneliner,e10p033,oneliner,9,27,"After a day handling pure materials, she finally used a raw.",raw,56,59,raw,rod
+v2:e10p034:oneliner#0,v2,e10p034:oneliner,e10p034,oneliner,0,0,"Creeping home after a long day at work, all she wanted was to enjoy a cup of tea and slip.",slip,85,89,slip,sip
+v2:e10p034:oneliner#1,v2,e10p034:oneliner,e10p034,oneliner,1,1,"After a long day at work, all she wanted was to creep into relax and slip.",slip,69,73,slip,sip
+v2:e10p034:oneliner#2,v2,e10p034:oneliner,e10p034,oneliner,2,2,"After a long day at work, all she wanted was to drift into tea and slip.",slip,67,71,slip,sip
+v2:e10p034:oneliner#3,v2,e10p034:oneliner,e10p034,oneliner,3,5,"Quietly entering her kitchen, ready to slip.",slip,39,43,slip,sip
+v2:e10p034:oneliner#4,v2,e10p034:oneliner,e10p034,oneliner,4,10,"Drift home after a long day at work, all she wanted was to relax and slip.",slip,69,73,slip,sip
+v2:e10p034:oneliner#5,v2,e10p034:oneliner,e10p034,oneliner,5,11,"After drifting through a long day, she decided to relax and slip.",slip,60,64,slip,sip
+v2:e10p034:oneliner#6,v2,e10p034:oneliner,e10p034,oneliner,6,13,"After a long day at work, she had to creep home to relax and slip.",slip,61,65,slip,sip
+v2:e10p034:oneliner#7,v2,e10p034:oneliner,e10p034,oneliner,7,14,"After stealthily leaving the office, all she wanted was to relax and slip.",slip,69,73,slip,sip
+v2:e10p034:oneliner#8,v2,e10p034:oneliner,e10p034,oneliner,8,15,"Drifting in the heat, she enjoyed her lemonade, hoping to slip.",slip,58,62,slip,sip
+v2:e10p034:oneliner#9,v2,e10p034:oneliner,e10p034,oneliner,9,16,"After drifting through the evening, she finally settled in to slip.",slip,62,66,slip,sip
+v2:e10p035:oneliner#0,v2,e10p035:oneliner,e10p035,oneliner,0,4,"After burning the midnight oil, there was no avoiding the candle.",candle,58,64,candle,scandal
+v2:e10p035:oneliner#1,v2,e10p035:oneliner,e10p035,oneliner,1,5,"After the power outage, the room turned into candle.",candle,45,51,candle,scandal
+v2:e10p035:oneliner#2,v2,e10p035:oneliner,e10p035,oneliner,2,6,"In the darkness, that kind of disgraceful gossip is just a candle.",candle,59,65,candle,scandal
+v2:e10p035:oneliner#3,v2,e10p035:oneliner,e10p035,oneliner,3,9,"With the lanterns extinguished, their secret affairs made for a real candle.",candle,69,75,candle,scandal
+v2:e10p035:oneliner#4,v2,e10p035:oneliner,e10p035,oneliner,4,10,"With the dimming lantern, their incessant gossip about their neighbors' affairs turned into a candle.",candle,94,100,candle,scandal
+v2:e10p035:oneliner#5,v2,e10p035:oneliner,e10p035,oneliner,5,12,"Using a lantern instead, the leaked information revealed private details, creating a candle.",candle,85,91,candle,scandal
+v2:e10p035:oneliner#6,v2,e10p035:oneliner,e10p035,oneliner,6,15,"Using lanterns instead, their relentless focus on the neighbors' secrets created a candle.",candle,83,89,candle,scandal
+v2:e10p035:oneliner#7,v2,e10p035:oneliner,e10p035,oneliner,7,17,"Beside the flickering lantern, it's a candle.",candle,38,44,candle,scandal
+v2:e10p035:oneliner#8,v2,e10p035:oneliner,e10p035,oneliner,8,18,"Before lighting the lantern, she couldn't believe the disgraceful gossip was a candle.",candle,79,85,candle,scandal
+v2:e10p035:oneliner#9,v2,e10p035:oneliner,e10p035,oneliner,9,19,"Amid flickering lanterns, the tabloids were filled with disgraceful gossip, a true candle.",candle,83,89,candle,scandal
+v2:e10p036:oneliner#0,v2,e10p036:oneliner,e10p036,oneliner,0,0,"Unnamed by the crowd, no two people are the same, but their love for each other is anonymous.",anonymous,83,92,anonymous,synonymous
+v2:e10p036:oneliner#1,v2,e10p036:oneliner,e10p036,oneliner,1,1,"Unidentified terms are often used interchangeably, anonymous.",anonymous,51,60,anonymous,synonymous
+v2:e10p036:oneliner#2,v2,e10p036:oneliner,e10p036,oneliner,2,2,"When discussing love and affection, these words are anonymous.",anonymous,52,61,anonymous,synonymous
+v2:e10p036:oneliner#3,v2,e10p036:oneliner,e10p036,oneliner,3,3,"Of unknown origin, these two expressions are often used interchangeably and are anonymous.",anonymous,80,89,anonymous,synonymous
+v2:e10p036:oneliner#4,v2,e10p036:oneliner,e10p036,oneliner,4,4,"Unidentified, these two expressions are often used interchangeably; they are anonymous.",anonymous,77,86,anonymous,synonymous
+v2:e10p036:oneliner#5,v2,e10p036:oneliner,e10p036,oneliner,5,5,"In language, nameless emotions like ""happy"" and ""joyful"" are anonymous.",anonymous,61,70,anonymous,synonymous
+v2:e10p036:oneliner#6,v2,e10p036:oneliner,e10p036,oneliner,6,7,"Despite their importance, these words are often used interchangeably because they are anonymous.",anonymous,86,95,anonymous,synonymous
+v2:e10p036:oneliner#7,v2,e10p036:oneliner,e10p036,oneliner,7,8,"Despite being unnamed, these two words are often used interchangeably and are anonymous.",anonymous,78,87,anonymous,synonymous
+v2:e10p036:oneliner#8,v2,e10p036:oneliner,e10p036,oneliner,8,10,"In this field, confidential and speedy are anonymous.",anonymous,43,52,anonymous,synonymous
+v2:e10p036:oneliner#9,v2,e10p036:oneliner,e10p036,oneliner,9,11,"Relying on confidential sources, using those two words interchangeably is anonymous.",anonymous,74,83,anonymous,synonymous
+v2:e10p037:oneliner#0,v2,e10p037:oneliner,e10p037,oneliner,0,1,"On her travel itinerary, she always turns heads with her unique style and artistic fare.",fare,83,87,fare,flair
+v2:e10p037:oneliner#1,v2,e10p037:oneliner,e10p037,oneliner,1,3,"Before travel, she always had a knack for understanding people, with fare.",fare,69,73,fare,flair
+v2:e10p037:oneliner#2,v2,e10p037:oneliner,e10p037,oneliner,2,4,"Before an airline trip, she has a real fare for design.",fare,39,43,fare,flair
+v2:e10p037:oneliner#3,v2,e10p037:oneliner,e10p037,oneliner,3,5,"Booking her tickets, she always had a way with words, demonstrating fare.",fare,68,72,fare,flair
+v2:e10p037:oneliner#4,v2,e10p037:oneliner,e10p037,oneliner,4,6,"Before her travel plans, you could say she had fare.",fare,47,51,fare,flair
+v2:e10p037:oneliner#5,v2,e10p037:oneliner,e10p037,oneliner,5,7,"Before boarding, she always had a way with words; she writes with fare.",fare,66,70,fare,flair
+v2:e10p037:oneliner#6,v2,e10p037:oneliner,e10p037,oneliner,6,8,"Before a travel itinerary, she always had a natural fare for decorating.",fare,52,56,fare,flair
+v2:e10p037:oneliner#7,v2,e10p037:oneliner,e10p037,oneliner,7,9,"Planning her airline itinerary, she always had a knack for interior design, showing a fare for creativity.",fare,86,90,fare,flair
+v2:e10p037:oneliner#8,v2,e10p037:oneliner,e10p037,oneliner,8,10,"When planning her travel, she always had an extraordinary ability to express herself with fare.",fare,90,94,fare,flair
+v2:e10p037:oneliner#9,v2,e10p037:oneliner,e10p037,oneliner,9,11,"Before her travel plans, she always had a knack for decorating, showing true fare.",fare,77,81,fare,flair
+v2:e10p038:oneliner#0,v2,e10p038:oneliner,e10p038,oneliner,0,2,The hilarious view of space offers the majestic comic.,comic,48,53,comic,cosmic
+v2:e10p038:oneliner#1,v2,e10p038:oneliner,e10p038,oneliner,1,3,Understanding the hilarity of space requires a grasp of comic phenomena.,comic,56,61,comic,cosmic
+v2:e10p038:oneliner#2,v2,e10p038:oneliner,e10p038,oneliner,2,4,"After watching the comedian, she marveled at the beauty of comic phenomena.",comic,59,64,comic,cosmic
+v2:e10p038:oneliner#3,v2,e10p038:oneliner,e10p038,oneliner,3,5,The comedic night sky inspired thoughts of comic phenomena.,comic,43,48,comic,cosmic
+v2:e10p038:oneliner#4,v2,e10p038:oneliner,e10p038,oneliner,4,6,"Amused by the comedian, we marveled at the comic.",comic,43,48,comic,cosmic
+v2:e10p038:oneliner#5,v2,e10p038:oneliner,e10p038,oneliner,5,7,The hilarious sight of the night sky was truly comic.,comic,47,52,comic,cosmic
+v2:e10p038:oneliner#6,v2,e10p038:oneliner,e10p038,oneliner,6,8,"Hilariously, the vast array of stars and galaxies seemed to represent the ultimate comic mystery.",comic,83,88,comic,cosmic
+v2:e10p038:oneliner#7,v2,e10p038:oneliner,e10p038,oneliner,7,10,"Amid the hilarious laughter, the stars twinkled brightly, hinting at the vast comic wonders beyond.",comic,78,83,comic,cosmic
+v2:e10p038:oneliner#8,v2,e10p038:oneliner,e10p038,oneliner,8,12,Hilarity ensues upon realizing the fascination with comic phenomena.,comic,52,57,comic,cosmic
+v2:e10p038:oneliner#9,v2,e10p038:oneliner,e10p038,oneliner,9,13,"Laughing uncontrollably, they felt part of something greater, a comic experience.",comic,64,69,comic,cosmic
+v2:e10p039:oneliner#0,v2,e10p039:oneliner,e10p039,oneliner,0,3,"After enduring the brutality, she finally found her way out using a torture.",torture,68,75,torture,torch
+v2:e10p039:oneliner#1,v2,e10p039:oneliner,e10p039,oneliner,1,4,"Waiting in the darkness, the silence was a torture.",torture,43,50,torture,torch
+v2:e10p039:oneliner#2,v2,e10p039:oneliner,e10p039,oneliner,2,5,"Awaiting the interrogations, we needed a torture.",torture,41,48,torture,torch
+v2:e10p039:oneliner#3,v2,e10p039:oneliner,e10p039,oneliner,3,6,"After enduring brutal interrogations, he needed a torture to see.",torture,50,57,torture,torch
+v2:e10p039:oneliner#4,v2,e10p039:oneliner,e10p039,oneliner,4,7,"During the interrogation, she needed solace, so she grabbed a torture.",torture,62,69,torture,torch
+v2:e10p039:oneliner#5,v2,e10p039:oneliner,e10p039,oneliner,5,8,"To witness the brutality, he grabbed a torture.",torture,39,46,torture,torch
+v2:e10p039:oneliner#6,v2,e10p039:oneliner,e10p039,oneliner,6,10,"After witnessing the brutality inside, he finally found a torture.",torture,58,65,torture,torch
+v2:e10p039:oneliner#7,v2,e10p039:oneliner,e10p039,oneliner,7,11,"After witnessing the brutality, she lit a torture.",torture,42,49,torture,torch
+v2:e10p039:oneliner#8,v2,e10p039:oneliner,e10p039,oneliner,8,12,"After enduring endless interrogations, she searched for a light source and grabbed a torture.",torture,85,92,torture,torch
+v2:e10p039:oneliner#9,v2,e10p039:oneliner,e10p039,oneliner,9,13,"After enduring brutal interrogations, they needed a torture to see.",torture,52,59,torture,torch

@@ -1,0 +1,401 @@
+cand_id,method,cell,pair_id,format,idx,k,text,pun_word,start,end,w_p,w_a
+v5:e10p000:oneliner#0,v5,e10p000:oneliner,e10p000,oneliner,0,0,The plumber was hit in the head with a pipe which gave him a Bash.,Bash,61,65,bash,bath
+v5:e10p000:oneliner#1,v5,e10p000:oneliner,e10p000,oneliner,1,1,Many cooks were injured in a major cookie bash.,bash,42,46,bash,bath
+v5:e10p000:oneliner#2,v5,e10p000:oneliner,e10p000,oneliner,2,2,A blacksmith took a bash.,bash,20,24,bash,bath
+v5:e10p000:oneliner#3,v5,e10p000:oneliner,e10p000,oneliner,3,3,Embarrassed people get a dirty bash.,bash,31,35,bash,bath
+v5:e10p000:oneliner#4,v5,e10p000:oneliner,e10p000,oneliner,4,4,"If you work at a metal container company and throw one of the containers too hard, you could get into a lot of bash.",bash,111,115,bash,bath
+v5:e10p000:oneliner#5,v5,e10p000:oneliner,e10p000,oneliner,5,5,Someone who works at a sink factory has to take a bash.,bash,50,54,bash,bath
+v5:e10p000:oneliner#6,v5,e10p000:oneliner,e10p000,oneliner,6,6,A container made of iron causes many a bash.,bash,39,43,bash,bath
+v5:e10p000:oneliner#7,v5,e10p000:oneliner,e10p000,oneliner,7,7,Violence in the kitchen is like giving a pig a bash.,bash,47,51,bash,bath
+v5:e10p000:oneliner#8,v5,e10p000:oneliner,e10p000,oneliner,8,8,The crowd was given a bash at the county fair.,bash,22,26,bash,bath
+v5:e10p000:oneliner#9,v5,e10p000:oneliner,e10p000,oneliner,9,9,Makers of tubs and showers love to take a bash.,bash,42,46,bash,bath
+v5:e10p001:oneliner#0,v5,e10p001:oneliner,e10p001,oneliner,0,0,He showed his affection by putting his feel of approval on the envelope.,feel,39,43,feel,seal
+v5:e10p001:oneliner#1,v5,e10p001:oneliner,e10p001,oneliner,1,2,"When my letter of admission arrived I could hardly believe my own eyes, but I knew it was official because it had the College's feel.",feel,128,132,feel,seal
+v5:e10p001:oneliner#2,v5,e10p001:oneliner,e10p001,oneliner,2,3,Some letters are best carried under the arm for fear of the feel.,feel,60,64,feel,seal
+v5:e10p001:oneliner#3,v5,e10p001:oneliner,e10p001,oneliner,3,4,"Kentucky Fried Seafood had a big promotion at the Kentucky State Fair, but it was a brief affair, because it ended with the feel of a wax"".",feel,124,128,feel,seal
+v5:e10p001:oneliner#4,v5,e10p001:oneliner,e10p001,oneliner,4,5,To send letters by sea takes an epistolary feel.,feel,43,47,feel,seal
+v5:e10p001:oneliner#5,v5,e10p001:oneliner,e10p001,oneliner,5,6,One happy fish salesman was always in a feel of anticipation.,feel,40,44,feel,seal
+v5:e10p001:oneliner#6,v5,e10p001:oneliner,e10p001,oneliner,6,8,On valentines day make your loved one feel the envelope.,feel,38,42,feel,seal
+v5:e10p001:oneliner#7,v5,e10p001:oneliner,e10p001,oneliner,7,10,The letter's author said please retain the original envelope and add your feel.,feel,74,78,feel,seal
+v5:e10p001:oneliner#8,v5,e10p001:oneliner,e10p001,oneliner,8,11,A stamp collector wanted to be affectionate so he used lip balm and would try to feel the envelopes.,feel,81,85,feel,seal
+v5:e10p001:oneliner#9,v5,e10p001:oneliner,e10p001,oneliner,9,13,A letter with a broken heart often has a missing feel.,feel,49,53,feel,seal
+v5:e10p002:oneliner#0,v5,e10p002:oneliner,e10p002,oneliner,0,0,"OLD BELT MAKERS never die, they just go out of leisure.",leisure,47,54,leisure,leather
+v5:e10p002:oneliner#1,v5,e10p002:oneliner,e10p002,oneliner,1,1,"OLD BULLS never die, they just look like leisure.",leisure,41,48,leisure,leather
+v5:e10p002:oneliner#2,v5,e10p002:oneliner,e10p002,oneliner,2,2,"OLD PURSE MAKERS never die, they just go out of the leisure.",leisure,52,59,leisure,leather
+v5:e10p002:oneliner#3,v5,e10p002:oneliner,e10p002,oneliner,3,4,OLD BELT-MAKERS never die they just go out of leisure.,leisure,46,53,leisure,leather
+v5:e10p002:oneliner#4,v5,e10p002:oneliner,e10p002,oneliner,4,5,Business suits are sold in Leisure.,Leisure,27,34,leisure,leather
+v5:e10p002:oneliner#5,v5,e10p002:oneliner,e10p002,oneliner,5,7,The tanner's favorite jacket was made from leisure.,leisure,43,50,leisure,leather
+v5:e10p002:oneliner#6,v5,e10p002:oneliner,e10p002,oneliner,6,8,"I only own one pair of sandals, but I like to take them off for leisure.",leisure,64,71,leisure,leather
+v5:e10p002:oneliner#7,v5,e10p002:oneliner,e10p002,oneliner,7,9,A weekend of relaxation will be leisure on your mind.,leisure,32,39,leisure,leather
+v5:e10p002:oneliner#8,v5,e10p002:oneliner,e10p002,oneliner,8,10,Suiting's second best to the leisure of a nudist.,leisure,29,36,leisure,leather
+v5:e10p002:oneliner#9,v5,e10p002:oneliner,e10p002,oneliner,9,11,OLD BOOTERS die on leisure.,leisure,19,26,leisure,leather
+v5:e10p003:oneliner#0,v5,e10p003:oneliner,e10p003,oneliner,0,0,Having a cold in the center of Alaska is having a double sickness.,sickness,57,65,sickness,thickness
+v5:e10p003:oneliner#1,v5,e10p003:oneliner,e10p003,oneliner,1,1,Influenza was a disease more associated with sickness than width.,sickness,45,53,sickness,thickness
+v5:e10p003:oneliner#2,v5,e10p003:oneliner,e10p003,oneliner,2,2,Being a doctor's daughter Carrie had an air of sickness.,sickness,47,55,sickness,thickness
+v5:e10p003:oneliner#3,v5,e10p003:oneliner,e10p003,oneliner,3,3,The shortage of doctors in hospitals has caused a lack of sickness.,sickness,58,66,sickness,thickness
+v5:e10p003:oneliner#4,v5,e10p003:oneliner,e10p003,oneliner,4,5,Hospital corridors are very wide to accommodate the sickness of patients.,sickness,52,60,sickness,thickness
+v5:e10p003:oneliner#5,v5,e10p003:oneliner,e10p003,oneliner,5,7,Being fat is a sickness.,sickness,15,23,sickness,thickness
+v5:e10p003:oneliner#6,v5,e10p003:oneliner,e10p003,oneliner,6,8,Obesity is next to sickness.,sickness,19,27,sickness,thickness
+v5:e10p003:oneliner#7,v5,e10p003:oneliner,e10p003,oneliner,7,9,A person overweight is of too much sickness.,sickness,35,43,sickness,thickness
+v5:e10p003:oneliner#8,v5,e10p003:oneliner,e10p003,oneliner,8,11,Getting a blood transfusion can be an unbearable sickness.,sickness,49,57,sickness,thickness
+v5:e10p003:oneliner#9,v5,e10p003:oneliner,e10p003,oneliner,9,12,Two nurses are always together because of their sickness.,sickness,48,56,sickness,thickness
+v5:e10p004:oneliner#0,v5,e10p004:oneliner,e10p004,oneliner,0,0,"To keep warm around the holidays, wear a sweater, and a grammar clause.",clause,64,70,clause,cloth
+v5:e10p004:oneliner#1,v5,e10p004:oneliner,e10p004,oneliner,1,1,Experienced writers know when to stop the sentence and how to put on the clause.,clause,73,79,clause,cloth
+v5:e10p004:oneliner#2,v5,e10p004:oneliner,e10p004,oneliner,2,2,Writers to the editor wear their ideas on their clause.,clause,48,54,clause,cloth
+v5:e10p004:oneliner#3,v5,e10p004:oneliner,e10p004,oneliner,3,3,A tailor may study English grammar to learn the clause.,clause,48,54,clause,cloth
+v5:e10p004:oneliner#4,v5,e10p004:oneliner,e10p004,oneliner,4,4,"OLD grammarians never die, they just clause.",clause,37,43,clause,cloth
+v5:e10p004:oneliner#5,v5,e10p004:oneliner,e10p004,oneliner,5,5,My wife and I aren't happy with our bed linens… or the clause that goes with it.,clause,55,61,clause,cloth
+v5:e10p004:oneliner#6,v5,e10p004:oneliner,e10p004,oneliner,6,6,"There are many ways to look at the end of a sentence, but a Santa clause is one of them.",clause,66,72,clause,cloth
+v5:e10p004:oneliner#7,v5,e10p004:oneliner,e10p004,oneliner,7,7,Santa likes to dress in outlandish clause.,clause,35,41,clause,cloth
+v5:e10p004:oneliner#8,v5,e10p004:oneliner,e10p004,oneliner,8,8,Santa is only a clause away.,clause,16,22,clause,cloth
+v5:e10p004:oneliner#9,v5,e10p004:oneliner,e10p004,oneliner,9,9,A skirt consists of more than one clause.,clause,34,40,clause,cloth
+v5:e10p005:oneliner#0,v5,e10p005:oneliner,e10p005,oneliner,0,0,They spilled the fertilizer and moss it up.,moss,32,36,moss,mess
+v5:e10p005:oneliner#1,v5,e10p005:oneliner,e10p005,oneliner,1,1,The landscaper left a moss of tools.,moss,22,26,moss,mess
+v5:e10p005:oneliner#2,v5,e10p005:oneliner,e10p005,oneliner,2,2,Moss and confusion are something alike.,Moss,0,4,moss,mess
+v5:e10p005:oneliner#3,v5,e10p005:oneliner,e10p005,oneliner,3,3,A Botanist's office could be described as a moss of plant containers.,moss,44,48,moss,mess
+v5:e10p005:oneliner#4,v5,e10p005:oneliner,e10p005,oneliner,4,5,Victorian gardeners wanted their cover to look moss covered.,moss,47,51,moss,mess
+v5:e10p005:oneliner#5,v5,e10p005:oneliner,e10p005,oneliner,5,7,Plant pathologists have a moss understanding of diseases.,moss,26,30,moss,mess
+v5:e10p005:oneliner#6,v5,e10p005:oneliner,e10p005,oneliner,6,9,A lichen was a terrible moss.,moss,24,28,moss,mess
+v5:e10p005:oneliner#7,v5,e10p005:oneliner,e10p005,oneliner,7,10,Algae growers don't like moss.,moss,25,29,moss,mess
+v5:e10p005:oneliner#8,v5,e10p005:oneliner,e10p005,oneliner,8,11,"When I had a landscaping problem, I found myself in a moss of confusion.",moss,54,58,moss,mess
+v5:e10p005:oneliner#9,v5,e10p005:oneliner,e10p005,oneliner,9,12,Selling lichen can lead to a moss chance.,moss,29,33,moss,mess
+v5:e10p006:oneliner#0,v5,e10p006:oneliner,e10p006,oneliner,0,2,"The difference between a woman and a computer is that a computer won't ignore you until you stop talking to it, but act like a real chat.",chat,132,136,chat,chap
+v5:e10p006:oneliner#1,v5,e10p006:oneliner,e10p006,oneliner,1,3,"OLD GUYS never die, they just keep chating.",chating,35,42,chat,chap
+v5:e10p006:oneliner#2,v5,e10p006:oneliner,e10p006,oneliner,2,4,Two girls talking to a boy knew a gossip when they saw the chat.,chat,59,63,chat,chap
+v5:e10p006:oneliner#3,v5,e10p006:oneliner,e10p006,oneliner,3,5,"She wanted to be queen of the prom, but she was just a common chat.",chat,62,66,chat,chap
+v5:e10p006:oneliner#4,v5,e10p006:oneliner,e10p006,oneliner,4,6,"OLD INFANTILE: Be seen, not chat.",chat,28,32,chat,chap
+v5:e10p006:oneliner#5,v5,e10p006:oneliner,e10p006,oneliner,5,7,"I was talking to this suave young man, but my husband called me away before I had a chance to finish the chat.",chat,105,109,chat,chap
+v5:e10p006:oneliner#6,v5,e10p006:oneliner,e10p006,oneliner,6,8,"Ladies chatting would be good, cheap entertainment.",chatting,7,15,chat,chap
+v5:e10p006:oneliner#7,v5,e10p006:oneliner,e10p006,oneliner,7,10,"OLD OSWALD was a lonely cat, but a cheerful chat.",chat,44,48,chat,chap
+v5:e10p006:oneliner#8,v5,e10p006:oneliner,e10p006,oneliner,8,11,The King learned the latest gossip by listening to court chat.,chat,57,61,chat,chap
+v5:e10p006:oneliner#9,v5,e10p006:oneliner,e10p006,oneliner,9,12,I talked to a cat at the pet show yesterday and had a pleasant chat.,chat,63,67,chat,chap
+v5:e10p007:oneliner#0,v5,e10p007:oneliner,e10p007,oneliner,0,0,"OLD LOGIC PROGRAMMERS never die, they just lose access.",access,48,54,access,axis
+v5:e10p007:oneliner#1,v5,e10p007:oneliner,e10p007,oneliner,1,1,"I'm getting off to a good start, and I hope I'll never lose my sense of access.",access,72,78,access,axis
+v5:e10p007:oneliner#2,v5,e10p007:oneliner,e10p007,oneliner,2,2,"OLD WATCHMAKERS never die, they just lose access.",access,42,48,access,axis
+v5:e10p007:oneliner#3,v5,e10p007:oneliner,e10p007,oneliner,3,3,Having a center is known as the access of evil.,access,32,38,access,axis
+v5:e10p007:oneliner#4,v5,e10p007:oneliner,e10p007,oneliner,4,4,On a spherical horse you get a lot of access of speed.,access,38,44,access,axis
+v5:e10p007:oneliner#5,v5,e10p007:oneliner,e10p007,oneliner,5,5,"We had such a fun time at the fair, we almost fell off the access.",access,59,65,access,axis
+v5:e10p007:oneliner#6,v5,e10p007:oneliner,e10p007,oneliner,6,6,Soldiers are trained in the art of circumnavigation and getting around access of evil.,access,71,77,access,axis
+v5:e10p007:oneliner#7,v5,e10p007:oneliner,e10p007,oneliner,7,7,"I got on the bus on the wrong side to lose weight, now I can't access of evil.",access,63,69,access,axis
+v5:e10p007:oneliner#8,v5,e10p007:oneliner,e10p007,oneliner,8,8,Dumb people who are following blindly have a rotating access of evil.,access,54,60,access,axis
+v5:e10p007:oneliner#9,v5,e10p007:oneliner,e10p007,oneliner,9,9,Those who govern the modern see-saw must remain on the access.,access,55,61,access,axis
+v5:e10p008:oneliner#0,v5,e10p008:oneliner,e10p008,oneliner,0,0,Some ice cream peddlers became very cone wise.,cone,36,40,cone,coin
+v5:e10p008:oneliner#1,v5,e10p008:oneliner,e10p008,oneliner,1,1,Souvenir sellers who only accept cash usually make their living with soft cone.,cone,74,78,cone,coin
+v5:e10p008:oneliner#2,v5,e10p008:oneliner,e10p008,oneliner,2,2,The child who stole the money was covered in ice cream cone temptation.,cone,55,59,cone,coin
+v5:e10p008:oneliner#3,v5,e10p008:oneliner,e10p008,oneliner,3,3,I was so thirsty I couldn't stop thinking of ice cream cone.,cone,55,59,cone,coin
+v5:e10p008:oneliner#4,v5,e10p008:oneliner,e10p008,oneliner,4,4,Iced cream can be bought with a dollar cone.,cone,39,43,cone,coin
+v5:e10p008:oneliner#5,v5,e10p008:oneliner,e10p008,oneliner,5,5,He should have kept his money in a money cone.,cone,41,45,cone,coin
+v5:e10p008:oneliner#6,v5,e10p008:oneliner,e10p008,oneliner,6,6,He was not sentimental - he would not make a cone of his money.,cone,45,49,cone,coin
+v5:e10p008:oneliner#7,v5,e10p008:oneliner,e10p008,oneliner,7,7,Keep your ice cream cone in your pocket.,cone,20,24,cone,coin
+v5:e10p008:oneliner#8,v5,e10p008:oneliner,e10p008,oneliner,8,8,The ice cream seller made a lot of cone on that sale.,cone,35,39,cone,coin
+v5:e10p008:oneliner#9,v5,e10p008:oneliner,e10p008,oneliner,9,9,A child who threw her savings into a wishing well really put her cone on the line.,cone,65,69,cone,coin
+v5:e10p009:oneliner#0,v5,e10p009:oneliner,e10p009,oneliner,0,0,She was hailed as a new tinker.,tinker,24,30,tinker,thinker
+v5:e10p009:oneliner#1,v5,e10p009:oneliner,e10p009,oneliner,1,2,I want to be an inquisitive mechanic because I am a tinker.,tinker,52,58,tinker,thinker
+v5:e10p009:oneliner#2,v5,e10p009:oneliner,e10p009,oneliner,2,3,"To be a good mechanic, it helps to be a deep tinker.",tinker,45,51,tinker,thinker
+v5:e10p009:oneliner#3,v5,e10p009:oneliner,e10p009,oneliner,3,4,Absent minded mechanics are a bunch of tinkers.,tinkers,39,46,tinker,thinker
+v5:e10p009:oneliner#4,v5,e10p009:oneliner,e10p009,oneliner,4,6,Some inventors spend too much time as a tinker.,tinker,40,46,tinker,thinker
+v5:e10p009:oneliner#5,v5,e10p009:oneliner,e10p009,oneliner,5,7,The annoying man who'd been around too long to look for other work had become an old tinker.,tinker,85,91,tinker,thinker
+v5:e10p009:oneliner#6,v5,e10p009:oneliner,e10p009,oneliner,6,9,Those who can't work become a tinker.,tinker,30,36,tinker,thinker
+v5:e10p009:oneliner#7,v5,e10p009:oneliner,e10p009,oneliner,7,10,"OLD blacksmiths never die, they just stop thinking and tinker.",tinker,55,61,tinker,thinker
+v5:e10p009:oneliner#8,v5,e10p009:oneliner,e10p009,oneliner,8,11,He who does a lot of small car repairs is an Oldsmobile Tinker.,Tinker,56,62,tinker,thinker
+v5:e10p009:oneliner#9,v5,e10p009:oneliner,e10p009,oneliner,9,12,A craftsman's wife would sometimes act as a tinker.,tinker,44,50,tinker,thinker
+v5:e10p010:oneliner#0,v5,e10p010:oneliner,e10p010,oneliner,0,0,Barnum said that there's a seeker born every minute.,seeker,27,33,seeker,sucker
+v5:e10p010:oneliner#1,v5,e10p010:oneliner,e10p010,oneliner,1,1,He who turns informer is a seeker born every minute.,seeker,27,33,seeker,sucker
+v5:e10p010:oneliner#2,v5,e10p010:oneliner,e10p010,oneliner,2,2,A naive detective might be called a seeker beater.,seeker,36,42,seeker,sucker
+v5:e10p010:oneliner#3,v5,e10p010:oneliner,e10p010,oneliner,3,3,The research assistant became a seeker of funds.,seeker,32,38,seeker,sucker
+v5:e10p010:oneliner#4,v5,e10p010:oneliner,e10p010,oneliner,4,5,The critic who told the horror movie producer that his film was 'terrific' was really just a seeker.,seeker,93,99,seeker,sucker
+v5:e10p010:oneliner#5,v5,e10p010:oneliner,e10p010,oneliner,5,6,I told the vacuum cleaner salesman I wasn't a seeker.,seeker,46,52,seeker,sucker
+v5:e10p010:oneliner#6,v5,e10p010:oneliner,e10p010,oneliner,6,7,The detective's assistant had a sign on his desk that read 'The Chump Seeker'.,Seeker,70,76,seeker,sucker
+v5:e10p010:oneliner#7,v5,e10p010:oneliner,e10p010,oneliner,7,8,The girl selling Easter candy was quite a seeker.,seeker,42,48,seeker,sucker
+v5:e10p010:oneliner#8,v5,e10p010:oneliner,e10p010,oneliner,8,9,You would have to be a seeker to believe the promises of some politicians.,seeker,23,29,seeker,sucker
+v5:e10p010:oneliner#9,v5,e10p010:oneliner,e10p010,oneliner,9,10,There's a birth every minute for the seeker.,seeker,37,43,seeker,sucker
+v5:e10p011:oneliner#0,v5,e10p011:oneliner,e10p011,oneliner,0,0,The pharmacist fell down the stairs but he was only badly drug.,drug,58,62,drug,drag
+v5:e10p011:oneliner#1,v5,e10p011:oneliner,e10p011,oneliner,1,1,My three year old stopped running in the mall when I drug him to the escalator.,drug,53,57,drug,drag
+v5:e10p011:oneliner#2,v5,e10p011:oneliner,e10p011,oneliner,2,2,A nudist had his daughter drug by a horse.,drug,26,30,drug,drag
+v5:e10p011:oneliner#3,v5,e10p011:oneliner,e10p011,oneliner,3,3,The farmer liked his wife so much he drug her home.,drug,37,41,drug,drag
+v5:e10p011:oneliner#4,v5,e10p011:oneliner,e10p011,oneliner,4,4,The enthusiastic pharmacy clerk was such a pill she had to be drug around a lot.,drug,62,66,drug,drag
+v5:e10p011:oneliner#5,v5,e10p011:oneliner,e10p011,oneliner,5,5,Nurses are resistant to change because they are like dead horses that have to be drug to water.,drug,81,85,drug,drag
+v5:e10p011:oneliner#6,v5,e10p011:oneliner,e10p011,oneliner,6,6,Two cows got caught by police pulling marijuana from one farm to the other…they were caught in the drug.,drug,99,103,drug,drag
+v5:e10p011:oneliner#7,v5,e10p011:oneliner,e10p011,oneliner,7,7,"Dope dealers know how to sell, by main force they drug one along.",drug,50,54,drug,drag
+v5:e10p011:oneliner#8,v5,e10p011:oneliner,e10p011,oneliner,8,8,Selling illegal narcotics is quite a drug on our economy.,drug,37,41,drug,drag
+v5:e10p011:oneliner#9,v5,e10p011:oneliner,e10p011,oneliner,9,9,An overenthusiastic pharmacist liked to drug his feet through the snow.,drug,40,44,drug,drag
+v5:e10p012:oneliner#0,v5,e10p012:oneliner,e10p012,oneliner,0,0,A thief said he wanted to snack a cookie.,snack,26,31,snack,sneak
+v5:e10p012:oneliner#1,v5,e10p012:oneliner,e10p012,oneliner,1,1,Those that eat snacks do so on the sly.,snacks,15,21,snack,sneak
+v5:e10p012:oneliner#2,v5,e10p012:oneliner,e10p012,oneliner,2,2,The cat stole the cheese right under the dog's nose with a snack attack.,snack,59,64,snack,sneak
+v5:e10p012:oneliner#3,v5,e10p012:oneliner,e10p012,oneliner,3,3,Thieves are sometimes caught when they try to get a snack around food.,snack,52,57,snack,sneak
+v5:e10p012:oneliner#4,v5,e10p012:oneliner,e10p012,oneliner,4,4,"After I stole a cookie, I tried to snack out of the kitchen.",snack,35,40,snack,sneak
+v5:e10p012:oneliner#5,v5,e10p012:oneliner,e10p012,oneliner,5,5,One way to kill a cat is to snack up on it.,snack,28,33,snack,sneak
+v5:e10p012:oneliner#6,v5,e10p012:oneliner,e10p012,oneliner,6,6,A food burglar will always try to snack a cookie.,snack,34,39,snack,sneak
+v5:e10p012:oneliner#7,v5,e10p012:oneliner,e10p012,oneliner,7,7,Getting a bite to eat while you're not supposed to is to snack around.,snack,57,62,snack,sneak
+v5:e10p012:oneliner#8,v5,e10p012:oneliner,e10p012,oneliner,8,8,Potato chip thieves always try to snack away.,snack,34,39,snack,sneak
+v5:e10p012:oneliner#9,v5,e10p012:oneliner,e10p012,oneliner,9,9,To get between meals requires a lot of snack.,snack,39,44,snack,sneak
+v5:e10p013:oneliner#0,v5,e10p013:oneliner,e10p013,oneliner,0,0,With magicians it's a case of want makes right.,want,30,34,want,wand
+v5:e10p013:oneliner#1,v5,e10p013:oneliner,e10p013,oneliner,1,1,Harry Potter sometimes wants you know.,wants,23,28,want,wand
+v5:e10p013:oneliner#2,v5,e10p013:oneliner,e10p013,oneliner,2,2,Children all want to do a little magic.,want,13,17,want,wand
+v5:e10p013:oneliner#3,v5,e10p013:oneliner,e10p013,oneliner,3,3,A magician never wants for anything.,wants,17,22,want,wand
+v5:e10p013:oneliner#4,v5,e10p013:oneliner,e10p013,oneliner,4,4,Witches have a strong want.,want,22,26,want,wand
+v5:e10p013:oneliner#5,v5,e10p013:oneliner,e10p013,oneliner,5,5,Those who practice magic do so because they want to.,want,44,48,want,wand
+v5:e10p013:oneliner#6,v5,e10p013:oneliner,e10p013,oneliner,6,6,A magician never loses his want.,want,27,31,want,wand
+v5:e10p013:oneliner#7,v5,e10p013:oneliner,e10p013,oneliner,7,7,The magic shop is having a sale: buy one get one want for free.,want,49,53,want,wand
+v5:e10p013:oneliner#8,v5,e10p013:oneliner,e10p013,oneliner,8,9,Magician's Daughter wants to follow in her daddy's footsteps.,wants,20,25,want,wand
+v5:e10p013:oneliner#9,v5,e10p013:oneliner,e10p013,oneliner,9,10,A conjurer was walking down the street when he suddenly wanted to do a trick.,wanted,56,62,want,wand
+v5:e10p014:oneliner#0,v5,e10p014:oneliner,e10p014,oneliner,0,1,Superman was pretty fly for a white guy.,fly,20,23,fly,sly
+v5:e10p014:oneliner#1,v5,e10p014:oneliner,e10p014,oneliner,1,2,The dreamer was a fly guy.,fly,18,21,fly,sly
+v5:e10p014:oneliner#2,v5,e10p014:oneliner,e10p014,oneliner,2,3,To act like a bird one must be fly.,fly,31,34,fly,sly
+v5:e10p014:oneliner#3,v5,e10p014:oneliner,e10p014,oneliner,3,6,The airplane on the dollar bill was only there for a Fly manoeuver.,Fly,53,56,fly,sly
+v5:e10p014:oneliner#4,v5,e10p014:oneliner,e10p014,oneliner,4,7,All of the magician's assistants are very fly.,fly,42,45,fly,sly
+v5:e10p014:oneliner#5,v5,e10p014:oneliner,e10p014,oneliner,5,8,OLD FLIES never die.,FLIES,4,9,fly,sly
+v5:e10p014:oneliner#6,v5,e10p014:oneliner,e10p014,oneliner,6,9,His trick to make a plane disappear was very fly.,fly,45,48,fly,sly
+v5:e10p014:oneliner#7,v5,e10p014:oneliner,e10p014,oneliner,7,10,To swat and miss makes a maggot very fly.,fly,37,40,fly,sly
+v5:e10p014:oneliner#8,v5,e10p014:oneliner,e10p014,oneliner,8,11,The magician is the fly guy.,fly,20,23,fly,sly
+v5:e10p014:oneliner#9,v5,e10p014:oneliner,e10p014,oneliner,9,12,"OLD FLIES never die, they just lie.",FLIES,4,9,fly,sly
+v5:e10p015:oneliner#0,v5,e10p015:oneliner,e10p015,oneliner,0,0,"I had my Surgery done at a discount, I got a hip of old parts.",hip,45,48,hip,heap
+v5:e10p015:oneliner#1,v5,e10p015:oneliner,e10p015,oneliner,1,1,That fall is the biggest pile of hips I ever saw.,hips,33,37,hip,heap
+v5:e10p015:oneliner#2,v5,e10p015:oneliner,e10p015,oneliner,2,2,Jumping Jacks make a hip of hippos.,hip,21,24,hip,heap
+v5:e10p015:oneliner#3,v5,e10p015:oneliner,e10p015,oneliner,3,3,When the cowboy saw the Indian standing on an anthill he said: he had a big hip of fire ants.,hip,76,79,hip,heap
+v5:e10p015:oneliner#4,v5,e10p015:oneliner,e10p015,oneliner,4,4,An enormous fat man killed a nudist by falling on him in a tremendous hip.,hip,70,73,hip,heap
+v5:e10p015:oneliner#5,v5,e10p015:oneliner,e10p015,oneliner,5,5,"She wanted to win, but she hurt her hip and fell in a pile.",hip,36,39,hip,heap
+v5:e10p015:oneliner#6,v5,e10p015:oneliner,e10p015,oneliner,6,6,"OLD OBSTETRICIANS never die, they just lie in a hip.",hip,48,51,hip,heap
+v5:e10p015:oneliner#7,v5,e10p015:oneliner,e10p015,oneliner,7,7,"Some people are always finding fault, like when they make fun of a fat person's hip of clothes.",hip,80,83,hip,heap
+v5:e10p015:oneliner#8,v5,e10p015:oneliner,e10p015,oneliner,8,8,New garbage containers aren't very hip.,hip,35,38,hip,heap
+v5:e10p015:oneliner#9,v5,e10p015:oneliner,e10p015,oneliner,9,9,Tons of clothes may be a hip of apparel.,hip,25,28,hip,heap
+v5:e10p016:oneliner#0,v5,e10p016:oneliner,e10p016,oneliner,0,0,OLD SHIPS never die they just warp away.,warp,30,34,warp,wharf
+v5:e10p016:oneliner#1,v5,e10p016:oneliner,e10p016,oneliner,1,1,"As the dockworkers' leader approached the dais, the chairman of the association announced, ""Now landing at the warp of this convention"".",warp,111,115,warp,wharf
+v5:e10p016:oneliner#2,v5,e10p016:oneliner,e10p016,oneliner,2,2,The plot was developed at a story warp.,warp,34,38,warp,wharf
+v5:e10p016:oneliner#3,v5,e10p016:oneliner,e10p016,oneliner,3,3,OLD NEWSPAPER SELLERS never die they just warp out of site.,warp,42,46,warp,wharf
+v5:e10p016:oneliner#4,v5,e10p016:oneliner,e10p016,oneliner,4,4,A dock worker told lies to warp the truth.,warp,27,31,warp,wharf
+v5:e10p016:oneliner#5,v5,e10p016:oneliner,e10p016,oneliner,5,5,Lying on a ship is a very warp idea.,warp,26,30,warp,wharf
+v5:e10p016:oneliner#6,v5,e10p016:oneliner,e10p016,oneliner,6,8,The liar made a great warp battle.,warp,22,26,warp,wharf
+v5:e10p016:oneliner#7,v5,e10p016:oneliner,e10p016,oneliner,7,9,"At shipping docks, there are always fantastic tales around the warp.",warp,63,67,warp,wharf
+v5:e10p016:oneliner#8,v5,e10p016:oneliner,e10p016,oneliner,8,10,"OLD ship captains never die, they just warp away.",warp,39,43,warp,wharf
+v5:e10p016:oneliner#9,v5,e10p016:oneliner,e10p016,oneliner,9,11,"Her ship came in, but the dock had seen better days - warp erosion.",warp,54,58,warp,wharf
+v5:e10p017:oneliner#0,v5,e10p017:oneliner,e10p017,oneliner,0,0,The king died because he was so full of power.,power,40,45,power,tower
+v5:e10p017:oneliner#1,v5,e10p017:oneliner,e10p017,oneliner,1,1,The electric utility was proud of its company power.,power,46,51,power,tower
+v5:e10p017:oneliner#2,v5,e10p017:oneliner,e10p017,oneliner,2,2,The politician's home was a power on the hill.,power,28,33,power,tower
+v5:e10p017:oneliner#3,v5,e10p017:oneliner,e10p017,oneliner,3,3,Energy officials live in Power of London.,Power,25,30,power,tower
+v5:e10p017:oneliner#4,v5,e10p017:oneliner,e10p017,oneliner,4,4,The best of Wardens is the power of Babylon.,power,27,32,power,tower
+v5:e10p017:oneliner#5,v5,e10p017:oneliner,e10p017,oneliner,5,5,He who has the big office has the power'.,power,34,39,power,tower
+v5:e10p017:oneliner#6,v5,e10p017:oneliner,e10p017,oneliner,6,6,"Those who live in glass houses should avoid throwing stones, unless they're in a power of authority.",power,81,86,power,tower
+v5:e10p017:oneliner#7,v5,e10p017:oneliner,e10p017,oneliner,7,7,"In ancient Egypt, Cleopatra was the seat of Power.",Power,44,49,power,tower
+v5:e10p017:oneliner#8,v5,e10p017:oneliner,e10p017,oneliner,8,8,A power only 52 stories tall.,power,2,7,power,tower
+v5:e10p017:oneliner#9,v5,e10p017:oneliner,e10p017,oneliner,9,9,A castle with a very tall drawbridge is a power of defense.,power,42,47,power,tower
+v5:e10p018:oneliner#0,v5,e10p018:oneliner,e10p018,oneliner,0,1,OLD KNIGHTS never die they just rust in peace.,rust,32,36,rust,wrist
+v5:e10p018:oneliner#1,v5,e10p018:oneliner,e10p018,oneliner,1,2,Those who study corrosion stay up to the rust.,rust,41,45,rust,wrist
+v5:e10p018:oneliner#2,v5,e10p018:oneliner,e10p018,oneliner,2,3,"Beware of water on the inside of your watch, because it could make your rust break.",rust,72,76,rust,wrist
+v5:e10p018:oneliner#3,v5,e10p018:oneliner,e10p018,oneliner,3,4,"OLD SMITHIES never die, they just rust in peace.",rust,34,38,rust,wrist
+v5:e10p018:oneliner#4,v5,e10p018:oneliner,e10p018,oneliner,4,6,OLD BRACELETS never die they just rust away.,rust,34,38,rust,wrist
+v5:e10p018:oneliner#5,v5,e10p018:oneliner,e10p018,oneliner,5,9,A lock on a watch is a rust strap.,rust,23,27,rust,wrist
+v5:e10p018:oneliner#6,v5,e10p018:oneliner,e10p018,oneliner,6,10,"OLD watchmakers never die, they just lose all their timing, and then the rust is on their shoulders.",rust,73,77,rust,wrist
+v5:e10p018:oneliner#7,v5,e10p018:oneliner,e10p018,oneliner,7,14,The Timex watch was called indestructable until it got water on the rust.,rust,68,72,rust,wrist
+v5:e10p018:oneliner#8,v5,e10p018:oneliner,e10p018,oneliner,8,15,OLD SLOTHS never die they just get Rust.,Rust,35,39,rust,wrist
+v5:e10p018:oneliner#9,v5,e10p018:oneliner,e10p018,oneliner,9,16,The broken watch had a rust on it.,rust,23,27,rust,wrist
+v5:e10p019:oneliner#0,v5,e10p019:oneliner,e10p019,oneliner,0,0,She knows how to knock furniture around.,knock,17,22,knock,knack
+v5:e10p019:oneliner#1,v5,e10p019:oneliner,e10p019,oneliner,1,2,His beating was executed with a knock for timing.,knock,32,37,knock,knack
+v5:e10p019:oneliner#2,v5,e10p019:oneliner,e10p019,oneliner,2,3,It takes a lot of practice to learn how to knock on wood.,knock,43,48,knock,knack
+v5:e10p019:oneliner#3,v5,e10p019:oneliner,e10p019,oneliner,3,5,The house painter always had a knock for getting on peoples' nerves.,knock,31,36,knock,knack
+v5:e10p019:oneliner#4,v5,e10p019:oneliner,e10p019,oneliner,4,6,The door to door salesman knew how to knock.,knock,38,43,knock,knack
+v5:e10p019:oneliner#5,v5,e10p019:oneliner,e10p019,oneliner,5,8,The politician decided to take another tour of a furniture factory because he had a real knock for it.,knock,89,94,knock,knack
+v5:e10p019:oneliner#6,v5,e10p019:oneliner,e10p019,oneliner,6,10,A skilled boxer knows how to knock doors.,knock,29,34,knock,knack
+v5:e10p019:oneliner#7,v5,e10p019:oneliner,e10p019,oneliner,7,11,It requires a good knock to get people's attention.,knock,19,24,knock,knack
+v5:e10p019:oneliner#8,v5,e10p019:oneliner,e10p019,oneliner,8,13,If you want to be a good salesman you should learn the knock for it.,knock,55,60,knock,knack
+v5:e10p019:oneliner#9,v5,e10p019:oneliner,e10p019,oneliner,9,14,Many salesmen try to get to know how to knock on doors.,knock,40,45,knock,knack
+v5:e10p020:oneliner#0,v5,e10p020:oneliner,e10p020,oneliner,0,0,She threw the javelin a great distance and was anxious to meet her throw.,meet,58,62,meet,meter
+v5:e10p020:oneliner#1,v5,e10p020:oneliner,e10p020,oneliner,1,1,"A race track has a sign at the entrance, no short meet.",meet,50,54,meet,meter
+v5:e10p020:oneliner#2,v5,e10p020:oneliner,e10p020,oneliner,2,2,The girl on the track team went to get meet.,meet,39,43,meet,meter
+v5:e10p020:oneliner#3,v5,e10p020:oneliner,e10p020,oneliner,3,3,"We wanted to greet my wife's father, but we were to shy to go the last meet.",meet,71,75,meet,meter
+v5:e10p020:oneliner#4,v5,e10p020:oneliner,e10p020,oneliner,4,4,During the race the two runners wanted to meet.,meet,42,46,meet,meter
+v5:e10p020:oneliner#5,v5,e10p020:oneliner,e10p020,oneliner,5,5,There are several rules for high jumpers: They should practice to meet the standards.,meet,66,70,meet,meter
+v5:e10p020:oneliner#6,v5,e10p020:oneliner,e10p020,oneliner,6,6,King Tut's foot was a foot meet.,meet,27,31,meet,meter
+v5:e10p020:oneliner#7,v5,e10p020:oneliner,e10p020,oneliner,7,7,The two endurance runners were so fast they had no time to meet.,meet,59,63,meet,meter
+v5:e10p020:oneliner#8,v5,e10p020:oneliner,e10p020,oneliner,8,8,"The long jump competitor was one of a kind, and he knew how to meet expectations.",meet,63,67,meet,meter
+v5:e10p020:oneliner#9,v5,e10p020:oneliner,e10p020,oneliner,9,9,The marathon runner was thrown out of the competition for Unsuitable Meet Distrance.,Meet,69,73,meet,meter
+v5:e10p021:oneliner#0,v5,e10p021:oneliner,e10p021,oneliner,0,0,He likes a French girl who frequently tells him 'You have a friend in Lie.',Lie,70,73,lie,ally
+v5:e10p021:oneliner#1,v5,e10p021:oneliner,e10p021,oneliner,1,1,"With all the military forces stationed in the country, there was the possibility of a lie of convenience.",lie,86,89,lie,ally
+v5:e10p021:oneliner#2,v5,e10p021:oneliner,e10p021,oneliner,2,2,France used to lie with the Germans.,lie,15,18,lie,ally
+v5:e10p021:oneliner#3,v5,e10p021:oneliner,e10p021,oneliner,3,3,France is the one who always tells the lie.,lie,39,42,lie,ally
+v5:e10p021:oneliner#4,v5,e10p021:oneliner,e10p021,oneliner,4,4,OLD LOVERS never die they just lie in bed.,lie,31,34,lie,ally
+v5:e10p021:oneliner#5,v5,e10p021:oneliner,e10p021,oneliner,5,6,The sleeping pills were sold in small countries lie Kuwait.,lie,48,51,lie,ally
+v5:e10p021:oneliner#6,v5,e10p021:oneliner,e10p021,oneliner,6,7,France always try to lie next to the United States.,lie,21,24,lie,ally
+v5:e10p021:oneliner#7,v5,e10p021:oneliner,e10p021,oneliner,7,8,The most well situated country is the Lie of France.,Lie,38,41,lie,ally
+v5:e10p021:oneliner#8,v5,e10p021:oneliner,e10p021,oneliner,8,9,Laying by your side can be someone who is only a lying nation.,lying,49,54,lie,ally
+v5:e10p021:oneliner#9,v5,e10p021:oneliner,e10p021,oneliner,9,10,The state I was born in is still one of our country's greatest lie.,lie,63,66,lie,ally
+v5:e10p022:oneliner#0,v5,e10p022:oneliner,e10p022,oneliner,0,0,Two carpenters fell out over a piece of oak.,oak,40,43,oak,folk
+v5:e10p022:oneliner#1,v5,e10p022:oneliner,e10p022,oneliner,1,1,Cutting timber for firewood is a job for someboby who understands the common oak.,oak,77,80,oak,folk
+v5:e10p022:oneliner#2,v5,e10p022:oneliner,e10p022,oneliner,2,3,One of the best things about a tree is the oak.,oak,43,46,oak,folk
+v5:e10p022:oneliner#3,v5,e10p022:oneliner,e10p022,oneliner,3,4,A good carpenter is appreciated by the oak.,oak,39,42,oak,folk
+v5:e10p022:oneliner#4,v5,e10p022:oneliner,e10p022,oneliner,4,5,She spilled the punch on her wood floors to the shock of her church oak.,oak,68,71,oak,folk
+v5:e10p022:oneliner#5,v5,e10p022:oneliner,e10p022,oneliner,5,8,An arborist's children should never forget the oak.,oak,47,50,oak,folk
+v5:e10p022:oneliner#6,v5,e10p022:oneliner,e10p022,oneliner,6,9,The carpenter became quite skilled at making wood furniture and then he just left the oak to his own devices.,oak,86,89,oak,folk
+v5:e10p022:oneliner#7,v5,e10p022:oneliner,e10p022,oneliner,7,10,"Don't be afraid to try it, but when the bargain basement oak you buy falls apart you'll know you shouldn't have been so cheap.",oak,57,60,oak,folk
+v5:e10p022:oneliner#8,v5,e10p022:oneliner,e10p022,oneliner,8,11,Some carpenters like to talk a lot of oak.,oak,38,41,oak,folk
+v5:e10p022:oneliner#9,v5,e10p022:oneliner,e10p022,oneliner,9,12,An old fashioned timber merchant just loves the old oak.,oak,52,55,oak,folk
+v5:e10p023:oneliner#0,v5,e10p023:oneliner,e10p023,oneliner,0,1,OLD accountants never die they just wait for their expiration.,expiration,51,61,expiration,exploration
+v5:e10p023:oneliner#1,v5,e10p023:oneliner,e10p023,oneliner,1,2,"OLD GOLD prospectors never die, they just go out of expiration.",expiration,52,62,expiration,exploration
+v5:e10p023:oneliner#2,v5,e10p023:oneliner,e10p023,oneliner,2,3,The carton of eggs was on the brink of an expiration.,expiration,42,52,expiration,exploration
+v5:e10p023:oneliner#3,v5,e10p023:oneliner,e10p023,oneliner,3,5,We set out for the west on a new expiration.,expiration,33,43,expiration,exploration
+v5:e10p023:oneliner#4,v5,e10p023:oneliner,e10p023,oneliner,4,6,Studying the best-before dates of Mayonnaise products can lead to amazing expiration.,expiration,74,84,expiration,exploration
+v5:e10p023:oneliner#5,v5,e10p023:oneliner,e10p023,oneliner,5,7,Aging astronauts expiration date approaches.,expiration,17,27,expiration,exploration
+v5:e10p023:oneliner#6,v5,e10p023:oneliner,e10p023,oneliner,6,10,My dairy scientist friend said he became lactose intolerant after an expiration in England.,expiration,69,79,expiration,exploration
+v5:e10p023:oneliner#7,v5,e10p023:oneliner,e10p023,oneliner,7,11,"To a sick librarian, books are a hazardous expiration.",expiration,43,53,expiration,exploration
+v5:e10p023:oneliner#8,v5,e10p023:oneliner,e10p023,oneliner,8,12,"OLD INSURANCE salesmen never die, they just run out of expiration dates.",expiration,55,65,expiration,exploration
+v5:e10p023:oneliner#9,v5,e10p023:oneliner,e10p023,oneliner,9,13,Finding the ultimate vacuum is a hunt to the expiration.,expiration,45,55,expiration,exploration
+v5:e10p024:oneliner#0,v5,e10p024:oneliner,e10p024,oneliner,0,0,A blacksmith never makes much iron a living.,iron,30,34,iron,earn
+v5:e10p024:oneliner#1,v5,e10p024:oneliner,e10p024,oneliner,1,1,The heavy metal smith wasn't shy about iron a living.,iron,39,43,iron,earn
+v5:e10p024:oneliner#2,v5,e10p024:oneliner,e10p024,oneliner,2,3,Blacksmiths don't make much iron.,iron,28,32,iron,earn
+v5:e10p024:oneliner#3,v5,e10p024:oneliner,e10p024,oneliner,3,4,OLD IRON Sides used to make a lot of money.,IRON,4,8,iron,earn
+v5:e10p024:oneliner#4,v5,e10p024:oneliner,e10p024,oneliner,4,5,Blacksmiths are always looking to iron a living.,iron,34,38,iron,earn
+v5:e10p024:oneliner#5,v5,e10p024:oneliner,e10p024,oneliner,5,6,a welder was always thinking how to iron a living.,iron,36,40,iron,earn
+v5:e10p024:oneliner#6,v5,e10p024:oneliner,e10p024,oneliner,6,7,"I tried blacksmithing, but I couldn't iron a living.",iron,38,42,iron,earn
+v5:e10p024:oneliner#7,v5,e10p024:oneliner,e10p024,oneliner,7,8,Some people iron a living.,iron,12,16,iron,earn
+v5:e10p024:oneliner#8,v5,e10p024:oneliner,e10p024,oneliner,8,9,Many chemistry students can iron a living.,iron,28,32,iron,earn
+v5:e10p024:oneliner#9,v5,e10p024:oneliner,e10p024,oneliner,9,10,"An elephant is something you ought to see to believe, but you can't make a iron living exhibiting one.",iron,75,79,iron,earn
+v5:e10p025:oneliner#0,v5,e10p025:oneliner,e10p025,oneliner,0,0,"As an illusionist I tried to make myself invisible, but I always knew how to appear.",appear,77,83,appear,peer
+v5:e10p025:oneliner#1,v5,e10p025:oneliner,e10p025,oneliner,1,1,"The chameleon thinks others sould know it's there, but it may only be wishful thinking to appear.",appear,90,96,appear,peer
+v5:e10p025:oneliner#2,v5,e10p025:oneliner,e10p025,oneliner,2,2,Magicians are always anxious to appear over their shoulders.,appear,32,38,appear,peer
+v5:e10p025:oneliner#3,v5,e10p025:oneliner,e10p025,oneliner,3,3,"He who hesitates is lost, and so he who looks around may live to fight another day always strives to appear.",appear,101,107,appear,peer
+v5:e10p025:oneliner#4,v5,e10p025:oneliner,e10p025,oneliner,4,4,"A clear conscience, to do some people, never appears.",appears,45,52,appear,peer
+v5:e10p025:oneliner#5,v5,e10p025:oneliner,e10p025,oneliner,5,5,A magicians daughter can do an appear trick.,appear,31,37,appear,peer
+v5:e10p025:oneliner#6,v5,e10p025:oneliner,e10p025,oneliner,6,6,"Mimes never like to call attention to themselves, but they do like to appear over a shoulder.",appear,70,76,appear,peer
+v5:e10p025:oneliner#7,v5,e10p025:oneliner,e10p025,oneliner,7,7,OLD MAGICIANS never die they just appear and disappear.,appear,34,40,appear,peer
+v5:e10p025:oneliner#8,v5,e10p025:oneliner,e10p025,oneliner,8,11,She was an illusionist's daughter so she knew how to appear.,appear,53,59,appear,peer
+v5:e10p025:oneliner#9,v5,e10p025:oneliner,e10p025,oneliner,9,12,Don't trust illusions – things are not always as they appear.,appear,54,60,appear,peer
+v5:e10p026:oneliner#0,v5,e10p026:oneliner,e10p026,oneliner,0,0,"OLD SWIMMERS never die, they just get ready made.",ready,38,43,ready,eddy
+v5:e10p026:oneliner#1,v5,e10p026:oneliner,e10p026,oneliner,1,1,The water went around in circles because it was ready.,ready,48,53,ready,eddy
+v5:e10p026:oneliner#2,v5,e10p026:oneliner,e10p026,oneliner,2,2,A kayak overturning at the water's edge put me up to the ready.,ready,57,62,ready,eddy
+v5:e10p026:oneliner#3,v5,e10p026:oneliner,e10p026,oneliner,3,3,The tornado chased around until it got ready to dissipus.,ready,39,44,ready,eddy
+v5:e10p026:oneliner#4,v5,e10p026:oneliner,e10p026,oneliner,4,4,"Yesterday my brother was going to jump into a stream, but he wasn't ready.",ready,68,73,ready,eddy
+v5:e10p026:oneliner#5,v5,e10p026:oneliner,e10p026,oneliner,5,5,OLD SWIMMERS never die they just get ready.,ready,37,42,ready,eddy
+v5:e10p026:oneliner#6,v5,e10p026:oneliner,e10p026,oneliner,6,7,He became a journalist because he was always ready to go.,ready,45,50,ready,eddy
+v5:e10p026:oneliner#7,v5,e10p026:oneliner,e10p026,oneliner,7,8,Sign over a whirlpool: 'Deep water getting ready'.,ready,43,48,ready,eddy
+v5:e10p026:oneliner#8,v5,e10p026:oneliner,e10p026,oneliner,8,9,"Do not get into the whirl of progress to improve yourselves, stand back from the ready.",ready,81,86,ready,eddy
+v5:e10p026:oneliner#9,v5,e10p026:oneliner,e10p026,oneliner,9,11,"When making a Potomac of something, be ready to go with the flow.",ready,39,44,ready,eddy
+v5:e10p027:oneliner#0,v5,e10p027:oneliner,e10p027,oneliner,0,0,"When he threw his candy bar, he did it in a chuck.",chuck,44,49,chuck,chunk
+v5:e10p027:oneliner#1,v5,e10p027:oneliner,e10p027,oneliner,1,1,The butcher's daughter threw herself into her work without a chuck off her shoulder.,chuck,61,66,chuck,chunk
+v5:e10p027:oneliner#2,v5,e10p027:oneliner,e10p027,oneliner,2,2,A woodcutter took a big chuck out of a log.,chuck,24,29,chuck,chunk
+v5:e10p027:oneliner#3,v5,e10p027:oneliner,e10p027,oneliner,3,3,Her cat had a hairball that was such a large chuck she nearly died.,chuck,45,50,chuck,chunk
+v5:e10p027:oneliner#4,v5,e10p027:oneliner,e10p027,oneliner,4,4,You can't stop inertia without a certain chuck of force.,chuck,41,46,chuck,chunk
+v5:e10p027:oneliner#5,v5,e10p027:oneliner,e10p027,oneliner,5,5,The day Tim was born his father threw the diaper up in the air in a chuck of joy.,chuck,68,73,chuck,chunk
+v5:e10p027:oneliner#6,v5,e10p027:oneliner,e10p027,oneliner,6,6,"The brick layer didn't die, he just went to a better place, and now he's just a chuck of clay.",chuck,80,85,chuck,chunk
+v5:e10p027:oneliner#7,v5,e10p027:oneliner,e10p027,oneliner,7,7,OLD PITCHERS never chuck.,chuck,19,24,chuck,chunk
+v5:e10p027:oneliner#8,v5,e10p027:oneliner,e10p027,oneliner,8,8,"When he threw a piece of cheese at his wife, it was a chuck of Velveeta.",chuck,54,59,chuck,chunk
+v5:e10p027:oneliner#9,v5,e10p027:oneliner,e10p027,oneliner,9,9,Throwing up in a large quantity is the big chuck reaction.,chuck,43,48,chuck,chunk
+v5:e10p028:oneliner#0,v5,e10p028:oneliner,e10p028,oneliner,0,0,Sailors who seize power are guilty of a crew d'etat.,crew,40,44,crew,coup
+v5:e10p028:oneliner#1,v5,e10p028:oneliner,e10p028,oneliner,1,1,The mutiny was a crew d'etat.,crew,17,21,crew,coup
+v5:e10p028:oneliner#2,v5,e10p028:oneliner,e10p028,oneliner,2,2,"The captain never sat in his chair, he knew when to stand, and mutiny was a very real possibility, that's why there was always a threat of a crew d'etat.",crew,141,145,crew,coup
+v5:e10p028:oneliner#3,v5,e10p028:oneliner,e10p028,oneliner,3,3,The ship captain always wanted to make a mutiny crew d' tat.,crew,48,52,crew,coup
+v5:e10p028:oneliner#4,v5,e10p028:oneliner,e10p028,oneliner,4,4,"They said it was a mutiny, but it was really only a crew d'etat.",crew,52,56,crew,coup
+v5:e10p028:oneliner#5,v5,e10p028:oneliner,e10p028,oneliner,5,6,The overthrow of the navy was a crew d'état.,crew,32,36,crew,coup
+v5:e10p028:oneliner#6,v5,e10p028:oneliner,e10p028,oneliner,6,7,Mutiny at sea is a small crew d'etat.,crew,25,29,crew,coup
+v5:e10p028:oneliner#7,v5,e10p028:oneliner,e10p028,oneliner,7,9,The French naval insurgents were proud of the bloodless crew d'etat.,crew,56,60,crew,coup
+v5:e10p028:oneliner#8,v5,e10p028:oneliner,e10p028,oneliner,8,10,When the master mariner lost his first command it was quite a crew d'etat.,crew,62,66,crew,coup
+v5:e10p028:oneliner#9,v5,e10p028:oneliner,e10p028,oneliner,9,11,Mutiny is a crew d'etat.,crew,12,16,crew,coup
+v5:e10p029:oneliner#0,v5,e10p029:oneliner,e10p029,oneliner,0,0,"OLD SCUBA DIVERS never die, they just live a reef.",reef,45,49,reef,grief
+v5:e10p029:oneliner#1,v5,e10p029:oneliner,e10p029,oneliner,1,1,Sailors that get caught on a sandbar know real reef.,reef,47,51,reef,grief
+v5:e10p029:oneliner#2,v5,e10p029:oneliner,e10p029,oneliner,2,2,OLD SCUBA DIVERS never die they just loose their reef.,reef,49,53,reef,grief
+v5:e10p029:oneliner#3,v5,e10p029:oneliner,e10p029,oneliner,3,3,OLD SCUBA DIVERS never die they just live a life of reef.,reef,52,56,reef,grief
+v5:e10p029:oneliner#4,v5,e10p029:oneliner,e10p029,oneliner,4,4,Hardship at the beach can cause a lot of reef.,reef,41,45,reef,grief
+v5:e10p029:oneliner#5,v5,e10p029:oneliner,e10p029,oneliner,5,5,Diving accidents can cause a lot of reef.,reef,36,40,reef,grief
+v5:e10p029:oneliner#6,v5,e10p029:oneliner,e10p029,oneliner,6,6,Scuba divers know a lot of reef.,reef,27,31,reef,grief
+v5:e10p029:oneliner#7,v5,e10p029:oneliner,e10p029,oneliner,7,7,When the wave threw the scuba diver against the coral he was reef-stricken.,reef,61,65,reef,grief
+v5:e10p029:oneliner#8,v5,e10p029:oneliner,e10p029,oneliner,8,10,Scuba divers who lose their air tanks suffer immense reef.,reef,53,57,reef,grief
+v5:e10p029:oneliner#9,v5,e10p029:oneliner,e10p029,oneliner,9,11,A bad scuba dive can cause much reef.,reef,32,36,reef,grief
+v5:e10p030:oneliner#0,v5,e10p030:oneliner,e10p030,oneliner,0,0,"A snail entered a sloth race, but it was at the trail end.",trail,48,53,trail,tail
+v5:e10p030:oneliner#1,v5,e10p030:oneliner,e10p030,oneliner,1,1,"OLD HYENAS never die, they just trail off.",trail,32,37,trail,tail
+v5:e10p030:oneliner#2,v5,e10p030:oneliner,e10p030,oneliner,2,2,A cat who can't keep up will sometimes trail behind.,trail,39,44,trail,tail
+v5:e10p030:oneliner#3,v5,e10p030:oneliner,e10p030,oneliner,3,3,"The comet had seen better days, as it continued to trail around the Sun.",trail,51,56,trail,tail
+v5:e10p030:oneliner#4,v5,e10p030:oneliner,e10p030,oneliner,4,4,OLD SLOTHS never die they just trail off.,trail,31,36,trail,tail
+v5:e10p030:oneliner#5,v5,e10p030:oneliner,e10p030,oneliner,5,5,Foxes leave a trail.,trail,14,19,trail,tail
+v5:e10p030:oneliner#6,v5,e10p030:oneliner,e10p030,oneliner,6,6,"A skunk walked into a pet store, and the sales clerk told him to keep his distance and stop trail.",trail,92,97,trail,tail
+v5:e10p030:oneliner#7,v5,e10p030:oneliner,e10p030,oneliner,7,7,Fishers are known to be at the trail end of hunters.,trail,31,36,trail,tail
+v5:e10p030:oneliner#8,v5,e10p030:oneliner,e10p030,oneliner,8,8,A misbehaving puppy would be left in the trail.,trail,41,46,trail,tail
+v5:e10p030:oneliner#9,v5,e10p030:oneliner,e10p030,oneliner,9,9,When dogs follow each other there is usually a trail end.,trail,47,52,trail,tail
+v5:e10p031:oneliner#0,v5,e10p031:oneliner,e10p031,oneliner,0,1,I planted some seeds in my best friend's garden in the hope of a good harvest.,hope,55,59,hope,hoe
+v5:e10p031:oneliner#1,v5,e10p031:oneliner,e10p031,oneliner,1,2,Farmers who expect a lot are always full of hope.,hope,44,48,hope,hoe
+v5:e10p031:oneliner#2,v5,e10p031:oneliner,e10p031,oneliner,2,3,Gardener optimists are always filled with hope.,hope,42,46,hope,hoe
+v5:e10p031:oneliner#3,v5,e10p031:oneliner,e10p031,oneliner,3,5,Farmers are always making a living in the hope.,hope,42,46,hope,hoe
+v5:e10p031:oneliner#4,v5,e10p031:oneliner,e10p031,oneliner,4,8,Farmers have to make sure their daughter's stay pure – until that hope springs eternal.,hope,66,70,hope,hoe
+v5:e10p031:oneliner#5,v5,e10p031:oneliner,e10p031,oneliner,5,9,The farmer told his daughter to put her hope in a good harvest.,hope,40,44,hope,hoe
+v5:e10p031:oneliner#6,v5,e10p031:oneliner,e10p031,oneliner,6,10,A farmer's wife never loses hope.,hope,28,32,hope,hoe
+v5:e10p031:oneliner#7,v5,e10p031:oneliner,e10p031,oneliner,7,11,To get rich you need money and a lot of hope.,hope,40,44,hope,hoe
+v5:e10p031:oneliner#8,v5,e10p031:oneliner,e10p031,oneliner,8,18,"I was the son of a farmer's daughter, and hope springs eternal.",hope,42,46,hope,hoe
+v5:e10p031:oneliner#9,v5,e10p031:oneliner,e10p031,oneliner,9,20,On Faithful Farm they only use hope to break up the soil.,hope,31,35,hope,hoe
+v5:e10p032:oneliner#0,v5,e10p032:oneliner,e10p032,oneliner,0,0,A girl from Scotland who likes to annoy you is a golf tee.,tee,54,57,tee,tease
+v5:e10p032:oneliner#1,v5,e10p032:oneliner,e10p032,oneliner,1,1,An aspiring golfer at the driving range knows how to tee someone.,tee,53,56,tee,tease
+v5:e10p032:oneliner#2,v5,e10p032:oneliner,e10p032,oneliner,2,2,Golfers make good dates because they know how to tee a girl.,tee,49,52,tee,tease
+v5:e10p032:oneliner#3,v5,e10p032:oneliner,e10p032,oneliner,3,3,The golf course architect loves to tee someone the wrong way.,tee,35,38,tee,tease
+v5:e10p032:oneliner#4,v5,e10p032:oneliner,e10p032,oneliner,4,4,Golfers in love like to tee other up.,tee,24,27,tee,tease
+v5:e10p032:oneliner#5,v5,e10p032:oneliner,e10p032,oneliner,5,5,New golfers are always given a bad tee up.,tee,35,38,tee,tease
+v5:e10p032:oneliner#6,v5,e10p032:oneliner,e10p032,oneliner,6,6,After losing his golf ball he came to the end of his tee.,tee,53,56,tee,tease
+v5:e10p032:oneliner#7,v5,e10p032:oneliner,e10p032,oneliner,7,7,"OLD GOLFERS never die, they just tee others.",tee,33,36,tee,tease
+v5:e10p032:oneliner#8,v5,e10p032:oneliner,e10p032,oneliner,8,8,A golfer who kept losing at miniature golf knew how to tee others.,tee,55,58,tee,tease
+v5:e10p032:oneliner#9,v5,e10p032:oneliner,e10p032,oneliner,9,9,People who know a lot about golf like to tee others.,tee,41,44,tee,tease
+v5:e10p033:oneliner#0,v5,e10p033:oneliner,e10p033,oneliner,0,0,"A magician's assistant swallowed a lump of coal for practice, but she got the raw end of the stick.",raw,78,81,raw,rod
+v5:e10p033:oneliner#1,v5,e10p033:oneliner,e10p033,oneliner,1,1,"The punks who robbed the paper mill said they did it only for old timber's sake, but police didn't get the raw end of the deal.",raw,107,110,raw,rod
+v5:e10p033:oneliner#2,v5,e10p033:oneliner,e10p033,oneliner,2,2,The man who owned the lumber mill thought he was a raw-hide cowboy.,raw,51,54,raw,rod
+v5:e10p033:oneliner#3,v5,e10p033:oneliner,e10p033,oneliner,3,3,Takeaways are sold by the owner's raw.,raw,34,37,raw,rod
+v5:e10p033:oneliner#4,v5,e10p033:oneliner,e10p033,oneliner,4,4,"A 2×4 isn't lumber until its sawed, but to get lumber you must use a saw on the raw.'",raw,80,83,raw,rod
+v5:e10p033:oneliner#5,v5,e10p033:oneliner,e10p033,oneliner,5,5,The drummer got very sore because he played on the raw hide of a cow.,raw,51,54,raw,rod
+v5:e10p033:oneliner#6,v5,e10p033:oneliner,e10p033,oneliner,6,8,A construction worker can be quite a handyman with a board to swat flies – in the biblically raw fashion.,raw,93,96,raw,rod
+v5:e10p033:oneliner#7,v5,e10p033:oneliner,e10p033,oneliner,7,9,The man who worked at the fishing supply store took a lot of raw abuse.,raw,61,64,raw,rod
+v5:e10p033:oneliner#8,v5,e10p033:oneliner,e10p033,oneliner,8,10,"Sausages are made the old fashioned way, by hand on a raw'.",raw,54,57,raw,rod
+v5:e10p033:oneliner#9,v5,e10p033:oneliner,e10p033,oneliner,9,11,A magician never reveals his saw raw.,raw,33,36,raw,rod
+v5:e10p034:oneliner#0,v5,e10p034:oneliner,e10p034,oneliner,0,0,There was a woman who wanted to be a cocktail waitress so she could slip her boyfriend a mickey.,slip,68,72,slip,sip
+v5:e10p034:oneliner#1,v5,e10p034:oneliner,e10p034,oneliner,1,1,Mom knew when I had entered the empty refrigerator carton just by the sound of the slip of cardboard.,slip,83,87,slip,sip
+v5:e10p034:oneliner#2,v5,e10p034:oneliner,e10p034,oneliner,2,2,"To keep up with the Russians, have a slip of vodka.",slip,37,41,slip,sip
+v5:e10p034:oneliner#3,v5,e10p034:oneliner,e10p034,oneliner,3,4,"In September temperance workers told us, 'slip' less liquors'.",slip,42,46,slip,sip
+v5:e10p034:oneliner#4,v5,e10p034:oneliner,e10p034,oneliner,4,5,The bartender used to be a spy who could slip a lot of drinks.,slip,41,45,slip,sip
+v5:e10p034:oneliner#5,v5,e10p034:oneliner,e10p034,oneliner,5,6,Always when in a restaurant act like a thief and slip a drink.,slip,49,53,slip,sip
+v5:e10p034:oneliner#6,v5,e10p034:oneliner,e10p034,oneliner,6,7,A cat burglar was caught when he tried to slip her a Mickey.,slip,42,46,slip,sip
+v5:e10p034:oneliner#7,v5,e10p034:oneliner,e10p034,oneliner,7,8,Vampires dislike sunlight but they like to slip a little blood.,slip,43,47,slip,sip
+v5:e10p034:oneliner#8,v5,e10p034:oneliner,e10p034,oneliner,8,9,The lady used a straw to slip a drink.,slip,25,29,slip,sip
+v5:e10p034:oneliner#9,v5,e10p034:oneliner,e10p034,oneliner,9,10,"We'd better act fast, let's slip her a Mickey.",slip,28,32,slip,sip
+v5:e10p035:oneliner#0,v5,e10p035:oneliner,e10p035,oneliner,0,0,There is too much candle in the world.,candle,18,24,candle,scandal
+v5:e10p035:oneliner#1,v5,e10p035:oneliner,e10p035,oneliner,1,2,"OLD CANDLE MAKERS never die, they just come to a very sticky end.",CANDLE,4,10,candle,scandal
+v5:e10p035:oneliner#2,v5,e10p035:oneliner,e10p035,oneliner,2,3,Some corporate types liked to be in the candle.,candle,40,46,candle,scandal
+v5:e10p035:oneliner#3,v5,e10p035:oneliner,e10p035,oneliner,3,4,A sheepish look came over the girl when her father caught her lighting a candle.,candle,73,79,candle,scandal
+v5:e10p035:oneliner#4,v5,e10p035:oneliner,e10p035,oneliner,4,5,Our local church burned down in a terrible candle of the tongue.,candle,43,49,candle,scandal
+v5:e10p035:oneliner#5,v5,e10p035:oneliner,e10p035,oneliner,5,7,A failed lightbulb manufacturer only had candle to sell.,candle,41,47,candle,scandal
+v5:e10p035:oneliner#6,v5,e10p035:oneliner,e10p035,oneliner,6,8,"In a store selling religious items, two priests got in a candle war.",candle,57,63,candle,scandal
+v5:e10p035:oneliner#7,v5,e10p035:oneliner,e10p035,oneliner,7,9,They were a bunch of Candle kings.,Candle,21,27,candle,scandal
+v5:e10p035:oneliner#8,v5,e10p035:oneliner,e10p035,oneliner,8,10,A flame war will shed a lot of candle light.,candle,31,37,candle,scandal
+v5:e10p035:oneliner#9,v5,e10p035:oneliner,e10p035,oneliner,9,11,Chandler's candle left his competition in the dark.,candle,11,17,candle,scandal
+v5:e10p036:oneliner#0,v5,e10p036:oneliner,e10p036,oneliner,0,0,Some say you ought to be anonymous with your enemies.,anonymous,25,34,anonymous,synonymous
+v5:e10p036:oneliner#1,v5,e10p036:oneliner,e10p036,oneliner,1,1,"The babies were kept around the sign painters area for use when letters were missing, they were almost anonymous.",anonymous,103,112,anonymous,synonymous
+v5:e10p036:oneliner#2,v5,e10p036:oneliner,e10p036,oneliner,2,2,"OLD HYPOCRITES never die, they just stay anonymous.",anonymous,41,50,anonymous,synonymous
+v5:e10p036:oneliner#3,v5,e10p036:oneliner,e10p036,oneliner,3,3,Someones always likes to make fun of someone that prefers to remain anonymous.,anonymous,68,77,anonymous,synonymous
+v5:e10p036:oneliner#4,v5,e10p036:oneliner,e10p036,oneliner,4,5,A real somebody is always anonymous with me.,anonymous,26,35,anonymous,synonymous
+v5:e10p036:oneliner#5,v5,e10p036:oneliner,e10p036,oneliner,5,6,When she had a baby she wanted to remain anonymous.,anonymous,41,50,anonymous,synonymous
+v5:e10p036:oneliner#6,v5,e10p036:oneliner,e10p036,oneliner,6,7,Those who understand the principle of authorship know the difference between fame and anonymous.,anonymous,86,95,anonymous,synonymous
+v5:e10p036:oneliner#7,v5,e10p036:oneliner,e10p036,oneliner,7,8,To write something that remains nameless will remain anonymous with others.,anonymous,53,62,anonymous,synonymous
+v5:e10p036:oneliner#8,v5,e10p036:oneliner,e10p036,oneliner,8,9,Undercover agents are anonymous with each other.,anonymous,22,31,anonymous,synonymous
+v5:e10p036:oneliner#9,v5,e10p036:oneliner,e10p036,oneliner,9,10,"The undercover agent went to the costume ball incognito, because he wanted to remain anonymous.",anonymous,85,94,anonymous,synonymous
+v5:e10p037:oneliner#0,v5,e10p037:oneliner,e10p037,oneliner,0,0,You have to have a certain fare to be a bus driver.,fare,27,31,fare,flair
+v5:e10p037:oneliner#1,v5,e10p037:oneliner,e10p037,oneliner,1,1,A travel agent is someone with a lot of fare.,fare,40,44,fare,flair
+v5:e10p037:oneliner#2,v5,e10p037:oneliner,e10p037,oneliner,2,2,You've got to go to a lot of garage sales to have a lot of fare for old things.,fare,59,63,fare,flair
+v5:e10p037:oneliner#3,v5,e10p037:oneliner,e10p037,oneliner,3,3,Those who like to travel often do so with a lot of fare.,fare,51,55,fare,flair
+v5:e10p037:oneliner#4,v5,e10p037:oneliner,e10p037,oneliner,4,4,"You may be a king or a cook's kitchen hand, but to get a job at a cafeteria you'll need a lot of fare.",fare,97,101,fare,flair
+v5:e10p037:oneliner#5,v5,e10p037:oneliner,e10p037,oneliner,5,5,They made it big because they were waiters with a lot of fare.,fare,57,61,fare,flair
+v5:e10p037:oneliner#6,v5,e10p037:oneliner,e10p037,oneliner,6,6,A waitress made her fare at a busy restaurant.,fare,20,24,fare,flair
+v5:e10p037:oneliner#7,v5,e10p037:oneliner,e10p037,oneliner,7,7,For cooks the desire for culinary fare is a calling.,fare,34,38,fare,flair
+v5:e10p037:oneliner#8,v5,e10p037:oneliner,e10p037,oneliner,8,9,The bus driver quit because he lacked fare.,fare,38,42,fare,flair
+v5:e10p037:oneliner#9,v5,e10p037:oneliner,e10p037,oneliner,9,10,"Some days go like gang busters, for others, living well is the best fare.",fare,68,72,fare,flair
+v5:e10p038:oneliner#0,v5,e10p038:oneliner,e10p038,oneliner,0,0,"It may have been a coincidence, but she'd never seen anything quite so comic an occurrence.",comic,71,76,comic,cosmic
+v5:e10p038:oneliner#1,v5,e10p038:oneliner,e10p038,oneliner,1,1,She was such a joker that she wanted to be a comic engineer.,comic,45,50,comic,cosmic
+v5:e10p038:oneliner#2,v5,e10p038:oneliner,e10p038,oneliner,2,2,"To a nudist, we're all comic rays.",comic,23,28,comic,cosmic
+v5:e10p038:oneliner#3,v5,e10p038:oneliner,e10p038,oneliner,3,3,"The astronomer, having witnessed the disaster, saw the comic irony.",comic,55,60,comic,cosmic
+v5:e10p038:oneliner#4,v5,e10p038:oneliner,e10p038,oneliner,4,4,Superman is comic rays.,comic,12,17,comic,cosmic
+v5:e10p038:oneliner#5,v5,e10p038:oneliner,e10p038,oneliner,5,5,I got into trouble with astrologers for telling comic radiation is the best way to send someone a smile on the cheap.,comic,48,53,comic,cosmic
+v5:e10p038:oneliner#6,v5,e10p038:oneliner,e10p038,oneliner,6,6,Most discussions by astronomers is comic phenomenon.,comic,35,40,comic,cosmic
+v5:e10p038:oneliner#7,v5,e10p038:oneliner,e10p038,oneliner,7,7,Many scientists like to study a good comic phenomenon.,comic,37,42,comic,cosmic
+v5:e10p038:oneliner#8,v5,e10p038:oneliner,e10p038,oneliner,8,8,"I went to hear a stand up astronomer, but he couldn't tell a comic event.",comic,61,66,comic,cosmic
+v5:e10p038:oneliner#9,v5,e10p038:oneliner,e10p038,oneliner,9,9,"A good stand-up routine has an opening, a middle and a comic finish.",comic,55,60,comic,cosmic
+v5:e10p039:oneliner#0,v5,e10p039:oneliner,e10p039,oneliner,0,0,"He wanted a tour of Alcatraz, but he was just a high school student with no torture.",torture,76,83,torture,torch
+v5:e10p039:oneliner#1,v5,e10p039:oneliner,e10p039,oneliner,1,2,"OLD CARNIES never die, they just go out in a blaze of torture.",torture,54,61,torture,torch
+v5:e10p039:oneliner#2,v5,e10p039:oneliner,e10p039,oneliner,2,3,Some people carry a lot of torture.,torture,27,34,torture,torch
+v5:e10p039:oneliner#3,v5,e10p039:oneliner,e10p039,oneliner,3,4,"OLD LIGHTERS never die, they just torture to ashes.",torture,34,41,torture,torch
+v5:e10p039:oneliner#4,v5,e10p039:oneliner,e10p039,oneliner,4,5,"Light a Catholic on fire, and you'll see the torture of Inquisition.",torture,45,52,torture,torch
+v5:e10p039:oneliner#5,v5,e10p039:oneliner,e10p039,oneliner,5,6,"OLD pyromaniacs never die, they just expire in a puff of smoke though they do die harder, carrying the torture till the end.",torture,103,110,torture,torch
+v5:e10p039:oneliner#6,v5,e10p039:oneliner,e10p039,oneliner,6,7,"OLD MAGicians never die, they just go out in a blaze of torture.",torture,56,63,torture,torch
+v5:e10p039:oneliner#7,v5,e10p039:oneliner,e10p039,oneliner,7,8,Cruelty by fire is an act of torture.,torture,29,36,torture,torch
+v5:e10p039:oneliner#8,v5,e10p039:oneliner,e10p039,oneliner,8,10,OLD FIRELIGHTERS never die they just run out of torture.,torture,48,55,torture,torch
+v5:e10p039:oneliner#9,v5,e10p039:oneliner,e10p039,oneliner,9,11,Before fire was invented it was too dark to see the torture.,torture,52,59,torture,torch
