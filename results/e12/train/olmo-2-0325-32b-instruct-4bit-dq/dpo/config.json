@@ -1,0 +1,43 @@
+{
+  "generator": {
+    "backend": "hf",
+    "model": "allenai/OLMo-2-0325-32B-Instruct",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "revision": "6be039a1d9a088cf7f1b835cf1f570d0eac956f8",
+    "quantization": "bitsandbytes nf4 (4bit) + double quant",
+    "transformers": "5.22.2",
+    "torch": "2.15.0+cu132"
+  },
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0
+  },
+  "dpo": {
+    "lr": 1e-05,
+    "batch": 4,
+    "epochs": 1,
+    "evals_per_epoch": 4,
+    "beta": 0.1,
+    "nll_weight": 1.0,
+    "val_nll_tolerance": 1.1
+  },
+  "pairs": {
+    "train": 2255,
+    "val": 248
+  },
+  "steps": 564,
+  "sft_val_nll": 1.79381713197251,
+  "run": 1,
+  "limit": null,
+  "seed": 20261112,
+  "git": {
+    "commit": "6fb55025a0faa86318cb45209bc52862c05465aa",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e12_train.py",
+    "dpo"
+  ]
+}

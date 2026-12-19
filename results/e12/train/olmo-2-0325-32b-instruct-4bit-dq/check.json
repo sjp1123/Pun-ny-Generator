@@ -1,0 +1,61 @@
+{
+  "n": 630,
+  "rule_ok": 0.9,
+  "train_copy": 0.031746031746031744,
+  "top_opening": 0.007936507936507936,
+  "top_openings": {
+    "she was a": 5,
+    "old programmers never": 5,
+    "to be a": 4,
+    "old scientists never": 4,
+    "old writers never": 3
+  },
+  "gates": {
+    "rule_ok_min": 0.3,
+    "train_copy_max": 0.1,
+    "top_opening_max": 0.2
+  },
+  "criteria": {
+    "rule_ok": true,
+    "train_copy": true,
+    "top_opening": true
+  },
+  "passed": true,
+  "human_copy": 0.03968253968253968,
+  "fail_reasons": [
+    [
+      "human_copy",
+      23
+    ],
+    [
+      "wp_count",
+      22
+    ],
+    [
+      "wp_count+wa_leak",
+      6
+    ],
+    [
+      "meta",
+      5
+    ],
+    [
+      "shape",
+      2
+    ],
+    [
+      "wp_count+truncated+too_long",
+      2
+    ],
+    [
+      "duplicate",
+      1
+    ],
+    [
+      "wa_leak",
+      1
+    ]
+  ],
+  "cells_with_2_ok": 63,
+  "cells": 63
+}

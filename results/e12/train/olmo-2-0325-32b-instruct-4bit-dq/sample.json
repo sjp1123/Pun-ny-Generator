@@ -1,0 +1,10 @@
+{
+  "prompts": 629,
+  "samples": 2516,
+  "pairs": {
+    "train": 2255,
+    "val": 248
+  },
+  "dropped": 13,
+  "ended": 0.9992050874403816
+}

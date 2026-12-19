@@ -1,0 +1,631 @@
+id,k,w_p,w_a,ok,reasons,train_copy,human_copy,opening,text
+het_25,0,thick,sick,True,,False,False,ones ability to,Ones ability to learn to make sausage is really a thick feeling.
+het_25,1,thick,sick,True,,False,False,old obstetricians never,"OLD OBSTETRICIANS never die, they just get very thick."
+het_25,2,thick,sick,True,,False,False,stupidity is very,Stupidity is very thick people.
+het_25,3,thick,sick,True,,False,False,the very heavy,The very heavy nurse at the clinic finally got thick of it.
+het_25,4,thick,sick,True,,False,False,i never get,"I never get up for a baby who was thrown up by a cow, unless she's thick."
+het_25,5,thick,sick,False,wp_count+wa_leak,False,False,some contend that,Some contend that a very heavy person on a camel could make it sick.
+het_25,6,thick,sick,True,,False,False,i heard the,I heard the stuntman is six feet thick.
+het_25,7,thick,sick,True,,False,False,an obese wrestler,An obese wrestler nearly got a thick note to take home.
+het_25,8,thick,sick,True,,False,False,i ate too,I ate too many pancakes yesterday and have been feeling very thick today.
+het_25,9,thick,sick,True,,False,False,a stout person,A stout person looks thick and fat.
+het_31,0,hostel,hostile,True,,False,False,i didn't like,I didn't like staying at the cheap hotel because of the hostel environment.
+het_31,1,hostel,hostile,True,,False,False,a backpacker came,A backpacker came home from a hostel encounter.
+het_31,2,hostel,hostile,True,,False,False,innkeepers shouldn't be,Innkeepers shouldn't be too hostel.
+het_31,3,hostel,hostile,True,,False,False,once bitten by,"Once bitten by bedbugs, forever hostel."
+het_31,4,hostel,hostile,True,,False,False,the hotel's competitors,The hotel's competitors maintained a hostel attitude.
+het_31,5,hostel,hostile,True,,False,False,she went to,She went to Europe and stayed at a hostel inn.
+het_31,6,hostel,hostile,True,,False,False,many guests have,Many guests have found the Bates Motel to be quite hostel.
+het_31,7,hostel,hostile,True,,False,False,she was a,"She was a great traveler, but she never stayed in a hostel environment."
+het_31,8,hostel,hostile,True,,False,False,motels is where,Motels is where people sleep who were not raised in a hostel environment.
+het_31,9,hostel,hostile,True,,False,False,the fight between,The fight between some inexpensive hotels went hostel.
+het_72,0,pasta,past,True,,False,False,those who make,Those who make macaroni salad dwell in the pasta.
+het_72,1,pasta,past,True,,False,False,old italian cooks,OLD ITALIAN COOKS never die they just cook pasta.
+het_72,2,pasta,past,True,,False,False,when cooking spaghetti,"When cooking spaghetti, I always look to the pasta."
+het_72,3,pasta,past,True,,False,False,when a spaghetti,When a spaghetti salesman retires he lives pasta life of Riley.
+het_72,4,pasta,past,True,,False,False,italian food lovers,Italian food lovers never forget the pasta.
+het_72,5,pasta,past,True,,False,False,looking back on,"Looking back on all the noodles I've tried, that was the pasta."
+het_72,6,pasta,past,True,,False,False,many an overweight,Many an overweight chef has pasta diet that just didn't work.
+het_72,7,pasta,past,True,,False,False,many like fusilli,Many like fusilli but it's pasta to me.
+het_72,8,pasta,past,True,,False,False,time flies when,Time flies when you're making pasta.
+het_72,9,pasta,past,True,,False,False,old spaghetti never,"Old spaghetti never die, they just lie in pasta."
+het_75,0,petal,pedal,False,human_copy,True,True,old rose gardeners,
+het_75,1,petal,pedal,True,,False,False,when the flower,"When the flower bike broke, the petal fell off."
+het_75,2,petal,pedal,True,,False,False,flowers have a,Flowers have a petal to the metal.
+het_75,3,petal,pedal,True,,False,False,a driving rosebud,A driving rosebud stopped to petal.
+het_75,4,petal,pedal,True,,False,False,she used to,She used to race flowers but she lost her petal.
+het_75,5,petal,pedal,True,,False,False,a flower sells,A flower sells bicycle by the petal.
+het_75,6,petal,pedal,True,,False,False,she could've been,"She could've been a bicycle champion, but she ended her career by petal failure."
+het_75,7,petal,pedal,True,,False,False,the rose died,The rose died because it was out of petal.
+het_75,8,petal,pedal,False,human_copy,True,True,old flowers never,
+het_75,9,petal,pedal,True,,False,False,a daisy was,A Daisy was sitting on the bike with only one petal.
+het_125,0,pest,best,True,,False,False,the pesticide competition,The pesticide competition wasn't the pest one yet.
+het_125,1,pest,best,True,,False,False,an irritating performer,An irritating performer is a pest on stage.
+het_125,2,pest,best,True,,False,False,to be a,"To be a winner, be a pest."
+het_125,3,pest,best,True,,False,False,exterminators know the,Exterminators know the pest ways to kill bugs.
+het_125,4,pest,best,True,,False,False,when exterminators compete,"When exterminators compete, the pest gets the prize."
+het_125,5,pest,best,True,,False,False,old flies never,OLD FLIES never die they just know a pest way out.
+het_125,6,pest,best,True,,False,False,sign in exterminator's,Sign in exterminator's office 'pest it can be'.
+het_125,7,pest,best,True,,False,False,the exterminator is,The exterminator is the pest in the business.
+het_125,8,pest,best,True,,False,False,you may stay,You may stay here as long as you're on your pest behaviour.
+het_125,9,pest,best,True,,False,False,she was almost,She was almost perfect but she had to be a pest about something.
+het_185,0,kitten,kid,True,,False,False,a moggy can,A moggy can be kitten on'.
+het_185,1,kitten,kid,True,,False,False,the cat gave,The cat gave his owner an amazing story to kitten with.
+het_185,2,kitten,kid,True,,False,False,i wouldn't be,"I wouldn't be lying for the world, but I like kitten on them."
+het_185,3,kitten,kid,True,,False,False,a small lie,A small lie isn't a kitten lie.
+het_185,4,kitten,kid,True,,False,False,i loved the,I loved the Purr Tale till I realized I was being kitten.
+het_185,5,kitten,kid,True,,False,False,a cat will,A cat will never tell a lie or kitten'.
+het_185,6,kitten,kid,True,,False,False,be honest with,"Be honest with cat lovers, there's no kitten around the bush."
+het_185,7,kitten,kid,True,,False,False,she had one,"She had one feline too many, but I wasn't kitten."
+het_185,8,kitten,kid,True,,False,False,cat owners don't,Cat owners don't like kitten around.
+het_185,9,kitten,kid,True,,False,False,she wasn't joking,"She wasn't joking, she was kitten'."
+het_227,0,geek,greek,True,,False,False,to understand my,"To understand my child's desire to study computer science, I had to study Geek."
+het_227,1,geek,greek,True,,False,False,it was geek,It was Geek to me.
+het_227,2,geek,greek,True,,False,False,life is a,Life is a Geek tragedy.
+het_227,3,geek,greek,True,,False,False,cute programmers never,"Cute programmers never sign up with personal companions computers, they like to go Geek."
+het_227,4,geek,greek,True,,False,False,he sat on,He sat on a toad and was kicked out of Geek philosophy.
+het_227,5,geek,greek,True,,False,False,the computer programmer,The computer programmer wanted to learn Geek.
+het_227,6,geek,greek,True,,False,False,people at computer,People at computer conventions tend to speak Geek.
+het_227,7,geek,greek,True,,False,False,the family that,The family that embraces technology together stays Geek together.
+het_227,8,geek,greek,True,,False,False,she was a,She was a weird exchange student who was in the geek chorus.
+het_227,9,geek,greek,True,,False,False,to fool nerds,"To fool nerds, speak Geek."
+het_244,0,engorgement,engagement,True,,False,False,so much had,"So much had been eaten in the war of the waist, we could only pray for a truce to the engorgement."
+het_244,1,engorgement,engagement,True,,False,False,during the buffet,During the buffet soldiers have a food engorgement.
+het_244,2,engorgement,engagement,True,,False,False,the giant's marriage,The giant's marriage feast was seen by many as the start of an engorgement.
+het_244,3,engorgement,engagement,True,,False,False,burger king entered,Burger King entered a cafeteria and started an engorgement.
+het_244,4,engorgement,engagement,True,,False,False,the recently married,The recently married couple became entangled in the engorgement.
+het_244,5,engorgement,engagement,True,,False,False,when soldiers were,"When soldiers were discharged from the military, they went home for an engorgement."
+het_244,6,engorgement,engagement,True,,False,False,soldiers at mess,Soldiers at mess can look forward to some engorgement.
+het_244,7,engorgement,engagement,True,,False,False,the warring cannibal,The warring cannibal chiefs had an engorgement.
+het_244,8,engorgement,engagement,True,,False,False,feeding frenzies are,Feeding frenzies are discouraged because of the danger of getting into an engorgement.
+het_244,9,engorgement,engagement,True,,False,False,eat drink and,"Eat, drink, and be merry; the battle of the bulge starts after the engorgement."
+het_249,0,apatite,appetite,True,,False,False,in phosphate eating,In phosphate eating contests you really should control your apatite.
+het_249,1,apatite,appetite,True,,False,False,he ate so,"He ate so many mineral specimens, he got an apatite."
+het_249,2,apatite,appetite,True,,False,False,his interest in,"His interest in minerals was so large, it was almost beyond apatite."
+het_249,3,apatite,appetite,True,,False,False,kidney stones that,Kidney stones that are phosphates are oftentimes a result of a large apatite.
+het_249,4,apatite,appetite,True,,False,False,his love for,His love for mineral substances was quite an apatite.
+het_249,5,apatite,appetite,True,,False,False,a mineralogist's favorite,A mineralogist's favorite meal is apatite.
+het_249,6,apatite,appetite,True,,False,False,eating food can,Eating food can give you an apatite.
+het_249,7,apatite,appetite,True,,False,False,a geologist is,A geologist is someone who never loses their apatite.
+het_249,8,apatite,appetite,True,,False,False,i wanted to,"I wanted to become a mineralogist, but I didn't have the apatite."
+het_249,9,apatite,appetite,True,,False,False,eating the calcium,Eating the calcium based mineral caused her to lose her apatite.
+het_283,0,bat,hat,True,,False,False,vampires will often,Vampires will often cover their heads with a bat.
+het_283,1,bat,hat,True,,False,False,someone called me,"Someone called me an airhead, but I just put on my bat."
+het_283,2,bat,hat,True,,False,False,he opened a,"He opened a store selling flying chapeaus, but the Bat shop was doomed from the start."
+het_283,3,bat,hat,True,,False,False,some baseball fans,Some baseball fans take their bat when it rains.
+het_283,4,bat,hat,True,,False,False,a baseball player,A baseball player who does not like to go out at night wears a bat.
+het_283,5,bat,hat,True,,False,False,he wanted her,"He wanted her to cover her hair, but she didn't want to wear a bat."
+het_283,6,bat,hat,True,,False,False,there are very,There are very few male bat makers.
+het_283,7,bat,hat,True,,False,False,two vendors fought,Two vendors fought over the way to sell protective head wear for sale near the baseball diamond and the battle over the bat was finally won by one.
+het_283,8,bat,hat,True,,False,False,he liked spelunking,"He liked spelunking, and he always wore a bat."
+het_283,9,bat,hat,True,,False,False,he had a,He had a foul attitude toward life so I took off my bat.
+het_303,0,stank,sink,True,,False,False,the fishermen kept,The fishermen kept out of the sewer for fear they might stank.
+het_303,1,stank,sink,True,,False,False,the septic tank,The septic tank exploded and caused the boat to stank.
+het_303,2,stank,sink,True,,False,False,it stank in,It stank in a swamp.
+het_303,3,stank,sink,True,,False,False,the odor was,"The odor was so bad, ships stank."
+het_303,4,stank,sink,True,,False,False,after smelling like,"After smelling like rotten eggs, the idea stank."
+het_303,5,stank,sink,True,,False,False,the skunk that,The skunk that fell in the lake stank.
+het_303,6,stank,sink,True,,False,False,old perfume never,"OLD perfume never die, they just stank."
+het_303,7,stank,sink,True,,False,False,the drain cover,"The drain cover had 'Made in China' stamped on it, and as a result it started to stank."
+het_303,8,stank,sink,True,,False,False,old ships never,Old ships never die they just stank.
+het_303,9,stank,sink,True,,False,False,the submersible carrying,The submersible carrying the municipal sewers stank.
+het_332,0,mow,more,True,,False,False,i couldn't see,"I couldn't see the grass growing for the trees, but that was only becuase I wanted the mow."
+het_332,1,mow,more,True,,False,False,a famous lawn,A famous lawn mower company told its employees to give it their best and to ask for mow.
+het_332,2,mow,more,True,,False,False,a person who,A person who cuts lawns is always looking for something to mow.
+het_332,3,mow,more,True,,False,False,the man who,The man who liked to cut grass always wanted to mow.
+het_332,4,mow,more,False,wp_count,False,False,we could have,We could have had a lawn mower place.
+het_332,5,mow,more,True,,False,False,old lawnmower salesmen,"OLD LAWNMOWER salesmen never die, they just sell the mow."
+het_332,6,mow,more,True,,False,False,he knew about,"He knew about lawns, but wanted to know mow."
+het_332,7,mow,more,True,,False,False,those who have,Those who have lawns always want to know mow.
+het_332,8,mow,more,False,wp_count,False,False,a lawn mower,A lawn mower never has enow.
+het_332,9,mow,more,True,,False,False,hire a complete,Hire a complete idiot to cut the grass and you'll soon have mow than you bargained for.
+het_337,0,peddled,pedal,True,,False,False,i started out,I started out making a living by peddling.
+het_337,1,peddled,pedal,True,,False,False,door to door,Door to door lemonade selling may be called peddled drink.
+het_337,2,peddled,pedal,True,,False,False,when the bicycle,When the bicycle salesman retired he peddled his last bike.
+het_337,3,peddled,pedal,True,,False,False,the british bike,The British bike salesman sold his wares right here on our shores and then peddled off into the sunset.
+het_337,4,peddled,pedal,True,,False,False,a druggist with,A druggist with a bike was very peddled.
+het_337,5,peddled,pedal,True,,False,False,business on ebay,Business on ebay may be peddled to far away places.
+het_337,6,peddled,pedal,True,,False,False,someone who sells,Someone who sells old bicycles to druggists is a peddled pharmacist.
+het_337,7,peddled,pedal,True,,False,False,an old man,An old man tried to peddle some second hand bicycles at a flea market.
+het_337,8,peddled,pedal,True,,False,False,she believed so,She believed so strongly in her products she went on forever peddled them.
+het_337,9,peddled,pedal,True,,False,False,a man's a,"A man's a twice shy after getting pushed around by a street vendor, but life's too short to be peddled."
+het_342,0,varnish,vanish,True,,False,False,getting her first,"Getting her first furniture refinishing contract was the best day of the painter's life, quite an experience that she would never varnish."
+het_342,1,varnish,vanish,True,,False,False,a woodworker's daughter,A woodworker's daughter would varnish.
+het_342,2,varnish,vanish,False,shape,False,False,a furniture restorer,"A furniture restorer had a sign in his shop window, 'Coming Soon'. Shortly after, business started to varnish."
+het_342,3,varnish,vanish,True,,False,False,the painting of,The painting of the elderly magician was quite old and was beginning to varnish.
+het_342,4,varnish,vanish,True,,False,False,in an attempt,"In an attempt to hide a minor scratch, the worried father told his son to varnish the incident."
+het_342,5,varnish,vanish,True,,False,False,the quick drying,The quick drying nail polish was an instant varnish.
+het_342,6,varnish,vanish,True,,False,False,he took such,He took such good care of his paint brush he made it varnish.
+het_342,7,varnish,vanish,True,,False,False,the painter was,The painter was quite embarrassed when his clothes varnish.
+het_342,8,varnish,vanish,True,,False,False,the painting was,The painting was so cheap it would varnish.
+het_342,9,varnish,vanish,True,,False,False,if the expensive,If the expensive furniture were stolen it might varnish.
+het_388,0,bellicose,varicose,True,,False,False,the mean marine,The Mean Marine got a pain from his bellicose veins.
+het_388,1,bellicose,varicose,True,,False,False,soldiers know what,Soldiers know what to do when they see bellicose veins.
+het_388,2,bellicose,varicose,True,,False,False,soldiers have a,Soldiers have a bellicose veins.
+het_388,3,bellicose,varicose,True,,False,False,soldiers usually have,Soldiers usually have the bellicose veins.
+het_388,4,bellicose,varicose,True,,False,False,soldiers are known,Soldiers are known for their bellicose veins.
+het_388,5,bellicose,varicose,True,,False,False,old soldiers never,"OLD SOLDIERS never die, they just have bellicose veins."
+het_388,6,bellicose,varicose,True,,False,False,soldiers who go,Soldiers who go to battle are often left with bellicose veins.
+het_388,7,bellicose,varicose,True,,False,False,when walking by,When walking by a military barracks you should be alert for bellicose veins.
+het_388,8,bellicose,varicose,False,duplicate,False,False,old soldiers never,"OLD SOLDIERS never die, they just have bellicose veins."
+het_388,9,bellicose,varicose,True,,False,False,she was a,"She was a fighting leg though, she had bellicose veins."
+het_393,0,mutton,nothing,True,,False,False,for some food,For some food it would be better to have mutton.
+het_393,1,mutton,nothing,True,,False,False,the lamb was,The lamb was the shepherd's mutton.
+het_393,2,mutton,nothing,True,,False,False,the shepherd had,The shepherd had looked everywhere for his missing sheep but to no mutton.
+het_393,3,mutton,nothing,True,,False,False,when vegetarians look,When vegetarians look at a menu they see mutton.
+het_393,4,mutton,nothing,True,,False,False,two sheep farmers,Two sheep farmers getting divorced have mutton to lose.
+het_393,5,mutton,nothing,True,,False,False,the shepherd was,The shepherd was powerless to stop the attack of the wolves and was left with mutton.
+het_393,6,mutton,nothing,True,,False,False,shepherds pie consisted,Shepherds pie consisted of mutton.
+het_393,7,mutton,nothing,True,,False,False,the shepherd had,"The shepherd had a lamb, but it was mutton."
+het_393,8,mutton,nothing,True,,False,False,the ranchers daughter,"The ranchers daughter had a series of other boyfriends, but finally married a sheep herdman, much to the mutton."
+het_393,9,mutton,nothing,True,,False,False,shepherds have a,Shepherds have a lot of mutton to do.
+het_399,0,peddling,pedal,True,,False,False,some drug dealers,Some drug dealers make a killing peddling their ware.
+het_399,1,peddling,pedal,True,,False,False,in peddling the,"In peddling, the trick is to keep momentum up."
+het_399,2,peddling,pedal,True,,False,False,selling bicycles for,'Selling Bicycles for Dummies' may be the ultimate peddling book.
+het_399,3,peddling,pedal,True,,False,False,two boys decided,Two boys decided to go into the bicycle business but their mothers told them to stop peddling.
+het_399,4,peddling,pedal,True,,False,False,all the people,All the people who ride a bicyle and sell things while doing it were just peddling by.
+het_399,5,peddling,pedal,True,,False,False,a pet store,A pet store owner rode to work peddling puppies.
+het_399,6,peddling,pedal,True,,False,False,some people that,Some people that sell bicycles make a good living peddling their goods.
+het_399,7,peddling,pedal,True,,False,False,no bike salesman,No bike salesman could resist peddling his wares.
+het_399,8,peddling,pedal,True,,False,False,stopping the drug,"Stopping the drug pusher didn't require any effort, I just put my foot on the peddling."
+het_399,9,peddling,pedal,True,,False,False,drugs are the,Drugs are the new thing to be peddling.
+het_400,0,gecko,echo,True,,False,False,i was chasing,I was chasing a lizard down a canyon and heard a gecko.
+het_400,1,gecko,echo,True,,False,False,the lizard's cries,The lizard's cries were answered with a gecko.
+het_400,2,gecko,echo,True,,False,False,herpetology is the,Herpetology is the science of study of reptiles and amphibians making ones calls bounce back a gecko.
+het_400,3,gecko,echo,True,,False,False,understated reptiles are,Understated reptiles are heard in the form of a gecko.
+het_400,4,gecko,echo,True,,False,False,a singing lizard,A singing lizard never gets very far because of all the gecko.
+het_400,5,gecko,echo,False,wp_count,False,False,the woman who,"The woman, who owned a pet lizard, liked to yell out in caves."
+het_400,6,gecko,echo,True,,False,False,there were many,"There were many lizards left, but all you could hear was a gecko."
+het_400,7,gecko,echo,True,,False,False,a lizard's noise,A lizard's noise is known as a gecko.
+het_400,8,gecko,echo,True,,False,False,when a lizard,When a lizard speaks there are sometimes gecko effects.
+het_400,9,gecko,echo,True,,False,False,a lizard in,A lizard in a cave causes a gecko.
+het_421,0,gravy,grave,True,,False,False,old cooks never,"OLD COOKS never die, they just get put in the gravy."
+het_421,1,gravy,grave,True,,False,False,the roasting pan,The roasting pan was lost but for the gravy marker.
+het_421,2,gravy,grave,True,,False,False,old soup makers,OLD SOUP MAKERS never die they just croak up in the gravy.
+het_421,3,gravy,grave,True,,False,False,old chefs never,Old chefs never die they just get buried in the gravy.
+het_421,4,gravy,grave,True,,False,False,when the funeral,"When the funeral director's wife died, he was covered with gravy."
+het_421,5,gravy,grave,False,wp_count,False,False,death by smothering,Death by smothering in a very large serving of biscuits and sausage.
+het_421,6,gravy,grave,True,,False,False,those involved in,Those involved in a smorgasbord accident usually end up in the gravy.
+het_421,7,gravy,grave,True,,False,False,some stories are,Some stories are the last drops of gravy.
+het_421,8,gravy,grave,True,,False,False,upon hearing how,"Upon hearing how fowl gravy could be, a chicken died."
+het_421,9,gravy,grave,True,,False,False,the turkey has,The turkey has had its last meal so you better bring something to the gravy.
+het_442,0,principal,principle,True,,False,False,the school was,The school was run according to the principal of democracy.
+het_442,1,principal,principle,True,,False,False,the dean retired,The dean retired and turned his school over to an underling on the principal of doing so.
+het_442,2,principal,principle,True,,False,False,the administrator who,The administrator who set up the new school had to stick to his principal.
+het_442,3,principal,principle,True,,False,False,every student knows,Every student knows what they can get by with is a matter of principal.
+het_442,4,principal,principle,True,,False,False,being a school,Being a school administrator is a matter of principal.
+het_442,5,principal,principle,True,,False,False,before losing the,"Before losing the election for school president, I stood on principal."
+het_442,6,principal,principle,True,,False,False,learn to keep,"Learn to keep your school in good working order, and you stand a good chance of becoming a principal."
+het_442,7,principal,principle,True,,False,False,the kids respected,The kids respected their new Headmaster because he was a man of good principal.
+het_442,8,principal,principle,True,,False,False,the fish so,The fish so liked her elementary school that she decided to go on to become a principal investigator in marine biology.
+het_442,9,principal,principle,True,,False,False,a good education,A good education is based on a number of sound principals.
+het_489,0,corps,core,True,,False,False,our whole efforts,Our whole efforts in military strategy revolve around the ideas of the Corps.
+het_489,1,corps,core,True,,False,False,the army advertises,The army advertises their training as getting to the corps of combat.
+het_489,2,corps,core,True,,False,False,the cheers at,"""The cheers at the army pep rally were heard 'way out to the corps'."""
+het_489,3,corps,core,True,,False,False,army is the,Army is the best diet to get to the corps of the problem.
+het_489,4,corps,core,True,,False,False,his body was,His body was his army's corps value.
+het_489,5,corps,core,True,,False,False,the army does,The army does its job by getting to the corps of the matter.
+het_489,6,corps,core,True,,False,False,the essence of,The essence of survival in battle is corps values.
+het_489,7,corps,core,True,,False,False,when army soldiers,"When army soldiers learn there is trouble on the horizon, they get to the heart of the corps."
+het_489,8,corps,core,True,,False,False,once was a,Once was a Drill Instructor with a swelled head who boasted of being the 'corps' of the military.
+het_489,9,corps,core,True,,False,False,the general was,The general was a key element to his army to the corps.
+het_522,0,knead,need,True,,False,False,she wanted to,She wanted to be a baker's wife because she had a real knead to make a dough.
+het_522,1,knead,need,True,,False,False,a baker's wife,A baker's wife knows that dough has a knead.
+het_522,2,knead,need,True,,False,False,old bakers never,"OLD Bakers never die, they just knead to go."
+het_522,3,knead,need,True,,False,False,what bakers don't,"What bakers don't have in hard times is dough, so they go to work to knead."
+het_522,4,knead,need,False,wp_count,False,False,some people don't,Some people don't know when the dough is too much.
+het_522,5,knead,need,True,,False,False,when bakers wish,"When bakers wish, they dream of dough and do as they are knead."
+het_522,6,knead,need,True,,False,False,a baker is,"A baker is someone who makes their own bread, and others who knead it."
+het_522,7,knead,need,True,,False,False,the best things,The best things in life come to those who knead.
+het_522,8,knead,need,True,,False,False,life is not,Life is not bread to knead.
+het_522,9,knead,need,True,,False,False,a baker is,A baker is someone who makes his own bread with out any outside knead.
+het_548,0,womb,room,True,,False,False,the obstetrician knew,The obstetrician knew a lot about the delivery womb.
+het_548,1,womb,room,True,,False,False,embryos that are,Embryos that are abandoned are womb for the worst.
+het_548,2,womb,room,True,,False,False,obstetricians are sometimes,Obstetricians are sometimes consulted about womb for improvement.
+het_548,3,womb,room,True,,False,False,when a pregnant,When a pregnant woman decides to move she needs to make more womb.
+het_548,4,womb,room,True,,False,False,sign on an,Sign on an OB/GYN's wall: 'The best things in life are womb made.'
+het_548,5,womb,room,True,,False,False,she didn't quite,"She didn't quite know how to design the baby's nursery, but she certainly knew the womb to do it."
+het_548,6,womb,room,True,,False,False,welcome to the,Welcome to the Maternity Ward: Check your coat and leave your womb at the door.
+het_548,7,womb,room,True,,False,False,the uterus which,"The uterus, which is located between the bladder and rectum, is commonly called the womb with a view."
+het_548,8,womb,room,True,,False,False,god saw that,"God saw that the Earth was empty, so he made a womb."
+het_548,9,womb,room,True,,False,False,alien animals say,"Alien animals say, 'Make some womb up here'."
+het_553,0,zinc,sink,False,human_copy,True,True,old chemists never,
+het_553,1,zinc,sink,True,,False,False,we could see,We could see we were going to go under from the moment the sub started to zinc.
+het_553,2,zinc,sink,True,,False,False,when a galvanizer's,"When a galvanizer's daughter goofs up, he makes her zinc."
+het_553,3,zinc,sink,True,,False,False,many ships were,Many ships were zinc on the ocean floor.
+het_553,4,zinc,sink,True,,False,False,those ships making,Those ships making long voyages coated with zinc to keep them afloat.
+het_553,5,zinc,sink,True,,False,False,the galvanizing facility,The galvanizing facility went zinc like a rock.
+het_553,6,zinc,sink,False,human_copy,True,True,old chemists never,
+het_553,7,zinc,sink,True,,False,False,a ship that's,A ship that's covered with galvanized iron may zinc.
+het_553,8,zinc,sink,True,,False,False,someone tried to,"Someone tried to make coins float on water, but they always zinc."
+het_553,9,zinc,sink,True,,False,False,nail polish is,Nail polish is often found in a zinc ship.
+het_566,0,beta,better,True,,False,False,when told gambling,When told gambling was illegal the programmer said 'I always knew beta way.'
+het_566,1,beta,better,True,,False,False,two software designers,Two software designers have a fist fight; they really beta each other up.
+het_566,2,beta,better,False,human_copy,True,True,old programmers never,
+het_566,3,beta,better,True,,False,False,old software hackers,OLD SOFTWARE HACKERS never die they just get beta.
+het_566,4,beta,better,True,,False,False,old software developers,"OLD SOFTWARE DEVELOPERS never die, they just get beta."
+het_566,5,beta,better,True,,False,False,when placing odds,"When placing odds on a software package, I like to go with beta."
+het_566,6,beta,better,True,,False,False,when programmers gamble,When programmers gamble they always go for the beta.
+het_566,7,beta,better,True,,False,False,when i play,When I play poker I like to go beta.
+het_566,8,beta,better,True,,False,False,in the casino,In the casino contest software developers like to be beta.
+het_566,9,beta,better,False,human_copy,True,True,old programmers never,
+het_639,0,author,offer,False,human_copy,True,True,old writers never,
+het_639,1,author,offer,True,,False,False,old writers never,"OLD WRITERS never die, they just stop author."
+het_639,2,author,offer,True,,False,False,having someone publish,Having someone publish your book is an author you can't refuse.
+het_639,3,author,offer,True,,False,False,publisher's want to,Publisher's want to make the best author they can.
+het_639,4,author,offer,True,,False,False,in a garage,In a garage sale of books a sign read 'Make me an author'.
+het_639,5,author,offer,True,,False,False,sign language is,Sign language is a spoken author.
+het_639,6,author,offer,True,,False,False,as the writer,"As the writer was dying he said, 'try to take good author'."
+het_639,7,author,offer,True,,False,False,if a king,"If a King wanted to sell a book, he could make a good author."
+het_639,8,author,offer,True,,False,False,to the man,"To the man who sells books and is willing to peddle his own, resistance would be author of last resort."
+het_639,9,author,offer,True,,False,False,old writers never,OLD WRITERS never die they just get another author.
+het_645,0,creek,creak,False,wp_count,False,False,old owls never,"OLD OWLS never die, they just creek and creek."
+het_645,1,creek,creak,False,human_copy,True,True,old loggers never,
+het_645,2,creek,creak,True,,False,False,old town was,"OLD TOWN was a decrepit area, its every step would creek."
+het_645,3,creek,creak,False,wp_count,False,False,swinging on the,Swinging on the old wooden bridge was a creekety creekety sound.
+het_645,4,creek,creak,True,,False,False,old singers never,OLD SINGERS never die they just get hoarse around the creek.
+het_645,5,creek,creak,True,,False,False,the over laden,The over-laden canoe made an awful creek.
+het_645,6,creek,creak,True,,False,False,old snowbirds never,"OLD SNOWBIRDS never die, they just creek."
+het_645,7,creek,creak,True,,False,False,the chair manufacturer,The chair manufacturer was glad to have overcome the first creek.
+het_645,8,creek,creak,False,wp_count,False,False,the haunted house,The haunted house was on a creaky old road.
+het_645,9,creek,creak,True,,False,False,old scholars never,"OLD SCHOLARS never die, they just go up the creek."
+het_674,0,geek,greek,True,,False,False,two cyber lifers,Two cyber-lifers exchanged vows as they jumped the firewalls of Geek.
+het_674,1,geek,greek,False,human_copy,True,True,old programmers never,
+het_674,2,geek,greek,True,,False,False,at computer camp,At computer camp you will study both latin and geek.
+het_674,3,geek,greek,True,,False,False,old computer programmers,OLD COMPUTER PROGRAMMERS never die they just learn classic geek.
+het_674,4,geek,greek,True,,False,False,old computer programmers,"OLD COMPUTER PROGRAMMERS never die, they just GEEK eternal life."
+het_674,5,geek,greek,True,,False,False,old computer programmers,"OLD COMPUTER PROGRAMMERS never die, they just GEEK out."
+het_674,6,geek,greek,False,human_copy,True,True,old programmers never,
+het_674,7,geek,greek,True,,False,False,there are many,"There are many words computer programmers can't understand, it's all Geek to them."
+het_674,8,geek,greek,False,human_copy,True,True,old programmers never,
+het_674,9,geek,greek,False,human_copy,True,True,her oldest son,
+het_694,0,misconceptions,conception,True,,False,False,two sperm cells,Two sperm cells got to an egg first and then had a misconceptions.
+het_694,1,misconceptions,conception,True,,False,False,those who use,Those who use birth control have a lot of misconceptions.
+het_694,2,misconceptions,conception,True,,False,False,you are nine,You are nine months pregnant with misconceptions.
+het_694,3,misconceptions,conception,True,,False,False,many people think,Many people think life begins at misconceptions.
+het_694,4,misconceptions,conception,True,,False,False,many people have,Many people have misconceptions.
+het_694,5,misconceptions,conception,True,,False,False,when studying the,"When studying the birds and the bees, some people have too many misconceptions."
+het_694,6,misconceptions,conception,True,,False,False,couples that experience,Couples that experience a lot of mis'unplanned' pregnancies often have a lot of misconceptions.
+het_694,7,misconceptions,conception,True,,False,False,after the embarrassing,After the embarrassing scene at the fertility clinic there were some wide spread misconceptions.
+het_694,8,misconceptions,conception,True,,False,False,the birth of,The birth of a child can lead to many misconceptions.
+het_694,9,misconceptions,conception,True,,False,False,old biologists never,OLD BIOLOGISTS never die they just lose all their misconceptions.
+het_710,0,simile,similar,False,meta,False,False,to me a,To me a pun is like a simile.
+het_710,1,simile,similar,True,,False,False,he bore an,He bore an uncanny simile to the deceased.
+het_710,2,simile,similar,True,,False,False,his favorite figure,His favorite figure of speech is the simile looking alike.
+het_710,3,simile,similar,True,,False,False,there was no,There was no figure of speech quite simile two metaphors.
+het_710,4,simile,similar,True,,False,False,only metaphorical fights,Only metaphorical fights result when punters argue about simile usage.
+het_710,5,simile,similar,True,,False,False,novice english teachers,Novice English teachers have a lot of simile experience.
+het_710,6,simile,similar,True,,False,False,a fractured fairy,A fractured fairy tale is written by a simile writer.
+het_710,7,simile,similar,False,meta,False,False,english majors like,English majors like to make puns that use simile words.
+het_710,8,simile,similar,False,meta,False,False,a pun hater,A pun hater once boasted that her children didn't go to a school of hard knocks because they were simile.
+het_710,9,simile,similar,True,,False,False,she was a,"She was a cat like others I've seen before, but she had no simile faces."
+het_773,0,quarterly,quarter,False,meta,False,False,good financial writers,"Good financial writers always save their puns until the end of the year, and then they make them quarterly."
+het_773,1,quarterly,quarter,True,,False,False,some magazine editors,Some magazine editors make only a little money quarterly.
+het_773,2,quarterly,quarter,True,,False,False,some ceo's only,"Some CEO's only make a dollar a year, but they get it in quarterly payments."
+het_773,3,quarterly,quarter,True,,False,False,an employee at,An employee at the mint was very proud to get a quarterly bonus.
+het_773,4,quarterly,quarter,True,,False,False,a stockbroker's report,A stockbroker's report is issued quarterly.
+het_773,5,quarterly,quarter,True,,False,False,for numismatists only,"For numismatists only, newsletters are published quarterly."
+het_773,6,quarterly,quarter,True,,False,False,she had a,She had a daughter last year and her father gives her a quarterly.
+het_773,7,quarterly,quarter,True,,False,False,employees of the,Employees of the mint get a salary quarterly.
+het_773,8,quarterly,quarter,True,,False,False,travel around the,Travel around the world can be quite a costly quarterly.
+het_773,9,quarterly,quarter,True,,False,False,some may only,Some may only remember their finances quarterly.
+het_786,0,mutton,nothing,True,,False,False,some meat is,"Some meat is less than others, but to a vegetarian it's just mutton."
+het_786,1,mutton,nothing,True,,False,False,lamb chops are,Lamb chops are just a bunch of mutton.
+het_786,2,mutton,nothing,True,,False,False,much shepherds pie,Much shepherds pie is made of mutton.
+het_786,3,mutton,nothing,True,,False,False,farmers have a,Farmers have a way of making a mountain out of a mutton.
+het_786,4,mutton,nothing,False,wp_count,False,False,he had lamb,He had lamb cutlets left.
+het_786,5,mutton,nothing,True,,False,False,sheppard's pie is,Sheppard's Pie is when there's mutton to be eaten.
+het_786,6,mutton,nothing,True,,False,False,the old shepherd,The old shepherd had mutton to lose.
+het_786,7,mutton,nothing,True,,False,False,vegetarians usually like,"Vegetarians usually like to eat Shepherd's Pie, but to a sheep it's just a bunch of mutton."
+het_786,8,mutton,nothing,True,,False,False,the first shepherd,"The first shepherd had wanted to be something, but he ended up being a mutton."
+het_786,9,mutton,nothing,True,,False,False,sheep farmers who,Sheep farmers who don't have much money have mutton.
+het_802,0,hosta,hostile,True,,False,False,the plant collector,The plant collector received a hosta welcome.
+het_802,1,hosta,hostile,True,,False,False,gardeners do not,Gardeners do not like to go to war because of the hosta environment.
+het_802,2,hosta,hostile,True,,False,False,some gardeners use,Some gardeners use protection against the hosta acts of others.
+het_802,3,hosta,hostile,True,,False,False,the gardener was,"The gardener was making plantain lilies, but he was stopped by a hosta sign."
+het_802,4,hosta,hostile,True,,False,False,dealing with gardeners,Dealing with gardeners can be very hosta.
+het_802,5,hosta,hostile,True,,False,False,nurserymen hate to,Nurserymen hate to lose plant diseases because they know their competitors will be hosta.
+het_802,6,hosta,hostile,True,,False,False,gardeners who plant,Gardeners who plant Hosta have a flower plan.
+het_802,7,hosta,hostile,True,,False,False,gardeners selling their,Gardeners selling their plants can be very hosta.
+het_802,8,hosta,hostile,True,,False,False,i would've told,"I would've told you about hosta flowers, but I thought you'd be resista."
+het_802,9,hosta,hostile,True,,False,False,some gardeners are,Some gardeners are extremely hosta.
+het_826,0,libel,liable,True,,False,False,journalists often say,Journalists often say they can write without being libel.
+het_826,1,libel,liable,True,,False,False,as a publisher,"As a publisher, she was libel to be sued."
+het_826,2,libel,liable,True,,False,False,journalists get sued,Journalists get sued for libel most of the time.
+het_826,3,libel,liable,False,wp_count,False,False,old journalists never,"Old journalists never die, they just lie around."
+het_826,4,libel,liable,True,,False,False,journalists who write,Journalists who write mean-spired stories are libel to get into trouble.
+het_826,5,libel,liable,True,,False,False,some tabloid writers,Some tabloid writers know they're libel to get sued.
+het_826,6,libel,liable,True,,False,False,his tongue was,His tongue was so sharp that he knew he was always libel to a lawsuit.
+het_826,7,libel,liable,True,,False,False,reporters have to,"Reporters have to resist the temptation to slander, for they might get sued and find themselves libel to pay hefty damages."
+het_826,8,libel,liable,True,,False,False,a publisher of,A publisher of a satirical magazine has a very libel reputation.
+het_826,9,libel,liable,True,,False,False,journalists have to,Journalists have to be careful because they are libel to be sued.
+het_832,0,pray,play,True,,False,False,those who live,Those who live at churches can know a lot about pray.
+het_832,1,pray,play,True,,False,False,let's go to,Let's go to church and pray.
+het_832,2,pray,play,False,wp_count,False,False,vests are worn,Vests are worn at church to protect against stray bullets and have many pockets to hold the prayer boll on the opening day.
+het_832,3,pray,play,True,,False,False,the chaplain's religious,The chaplain's religious demonstration wasn't fair to those who only came to pray.
+het_832,4,pray,play,True,,False,False,a preachers child,"A preachers child did not like to work, and always wanted to pray."
+het_832,5,pray,play,True,,False,False,when you go,When you go to church the first thing you do is pray.
+het_832,6,pray,play,True,,False,False,may the superior,"'May the superior archer God, and the rest to pray'."
+het_832,7,pray,play,True,,False,False,all of our,All of our pranks are just for pray.
+het_832,8,pray,play,True,,False,False,the oldest child,The oldest child didn't want to go to church until his father told him he didn't have to go to Sunday school and he could only come to pray.
+het_832,9,pray,play,True,,False,False,the preacher's children,The preacher's children love to pray.
+het_855,0,simile,similar,True,,False,False,some figures of,Some figures of speech are simile to others.
+het_855,1,simile,similar,True,,False,False,to compare two,To compare two sick people you need a simile body.
+het_855,2,simile,similar,True,,False,False,dumb people don't,Dumb people don't understand simile on a bumper sticker.
+het_855,3,simile,similar,True,,False,False,some sentences are,Some sentences are like others and some are a simile.
+het_855,4,simile,similar,True,,False,False,he's always making,He's always making comparisons to my older brother because he's so simile.
+het_855,5,simile,similar,True,,False,False,the author used,"The author used the word 'like' so often, the manuscript was simile to others."
+het_855,6,simile,similar,True,,False,False,we sometimes say,"We sometimes say alike, but sometimes we say simile."
+het_855,7,simile,similar,True,,False,False,abraham lincoln was,"Abraham Lincoln was a President 'like' no other, a simile."
+het_855,8,simile,similar,True,,False,False,a flattering remark,A flattering remark follows a previous compliment by simile.
+het_855,9,simile,similar,True,,False,False,the father of,The father of two twins is simile.
+het_920,0,sprees,tree,True,,False,False,those who live,Those who live by dying go out on a spree.
+het_920,1,sprees,tree,False,wp_count,False,False,money doesn't grow,Money doesn't grow on sprays.
+het_920,2,sprees,tree,True,,False,False,in eden there,In Eden there were apple Sprees.
+het_920,3,sprees,tree,True,,False,False,two drunkard oaks,Two drunkard oaks barely walking leaning on each other were making a spectacle of themselves…they were on a spending spree.
+het_920,4,sprees,tree,False,wp_count,False,False,a christmas impulse,A Christmas impulse involves Christmas sprrees.
+het_920,5,sprees,tree,False,wp_count,False,False,youthful impulsive lumberjacks,Youthful impulsive lumberjacks live in bark too many sprrees.
+het_920,6,sprees,tree,False,wp_count,False,False,sycamores have a,Sycamores have a lot of wild sprays.
+het_920,7,sprees,tree,True,,False,False,some people do,Some people do not like barkers because they go off on a spree.
+het_920,8,sprees,tree,True,,False,False,she asked me,"She asked me to save her during the Christmas bargain sale, but to do so would have been taking liberties with the other shoppers, so I told her, 'let sleeping spree lie.'"
+het_920,9,sprees,tree,False,human_copy,True,True,old botanists never,
+het_951,0,pray,pay,True,,False,False,the leading minister,The leading minister went bankrupt because he did not pray his bills.
+het_951,1,pray,pay,True,,False,False,come to our,"Come to our church, and you will never have to worry about your spiritual debts, because the Lord is the ultimate pray it forward."
+het_951,2,pray,pay,True,,False,False,honking trucks and,"Honking trucks and running sidewalks outside of a church may keep you to on the day of reckoning, but those who stay and pray the debt is discharged."
+het_951,3,pray,pay,True,,False,False,he gave to,He gave to Stewardship to pray his debts.
+het_951,4,pray,pay,True,,False,False,someone once said,"Someone once said, 'Let others have their say and you do what you pray.'"
+het_951,5,pray,pay,True,,False,False,the debtor who,The debtor who was tired of his bills decided to pray them off.
+het_951,6,pray,pay,True,,False,False,the surest way,The surest way to rob a bank is to pray.
+het_951,7,pray,pay,True,,False,False,sinning comes at,Sinning comes at too high a pray.
+het_951,8,pray,pay,True,,False,False,churches accept donations,"Churches accept donations, but you get pray at the end of the day."
+het_951,9,pray,pay,True,,False,False,a cashier who,"A cashier who left the job said 'Time is up, there is no money to pray debts'."
+het_985,0,corps,core,False,wp_count,False,False,draft dodgers should,Draft dodgers should stay to the periphery.
+het_985,1,corps,core,True,,False,False,the general got,The general got right to the corps of the matter.
+het_985,2,corps,core,True,,False,False,the soldiers daughters,The soldiers' daughters had an apple attack when they ate the Army Corps.
+het_985,3,corps,core,True,,False,False,the essence of,The essence of the apple is well known as Adam's corps.
+het_985,4,corps,core,True,,False,False,marines like to,Marines like to get to the corps of things.
+het_985,5,corps,core,True,,False,False,as we stood,"As we stood in awe of the parade of soldiers, the sergeant at our side said, 'We have just seen the corps of the army.'"
+het_985,6,corps,core,True,,False,False,general patton knew,General Patton knew the corps of the problem.
+het_985,7,corps,core,True,,False,False,the general said,The general said we were winning the war to the very corps.
+het_985,8,corps,core,True,,False,False,the army was,"The Army was his life, so he hung out with some like minded individuals at the corps of the debate."
+het_985,9,corps,core,True,,False,False,the military academy,The military academy wanted to stick to its Corps beliefs.
+het_992,0,batty,bat,True,,False,False,clowns that hit,Clowns that hit balls for a circus are Batty.
+het_992,1,batty,bat,True,,False,False,some baseball players,"Some baseball players are kind of crazy, others are downright batty."
+het_992,2,batty,bat,True,,False,False,mad scientists like,Mad scientists like to play baseball with a batty.
+het_992,3,batty,bat,True,,False,False,baseball players who,Baseball players who talk to their wooden stick are just plain batty.
+het_992,4,batty,bat,False,wp_count,False,False,abnormal athletes stay,Abnormal athletes stay pretty fatty.
+het_992,5,batty,bat,False,wp_count+wa_leak,False,False,she couldn't stop,She couldn't stop giggling when the softball came to bat.
+het_992,6,batty,bat,True,,False,False,vampires are known,Vampires are known for their Batty.
+het_992,7,batty,bat,False,human_copy,False,True,old baseball players,
+het_992,8,batty,bat,True,,False,False,soldiers are taught,Soldiers are taught to keep their batty on their shoulder.
+het_992,9,batty,bat,True,,False,False,the baseball game,The baseball game was so wild it was absolutely batty.
+het_1016,0,pedal,peddle,True,,False,False,she's often seen,She's often seen to pedal her wares.
+het_1016,1,pedal,peddle,True,,False,False,the crooked bicycle,The crooked bicycle salesman told others not to pedal defective parts.
+het_1016,2,pedal,peddle,True,,False,False,while looking for,While looking for the top salesman in a bike store two rivals who sold above their quota walked the last mile with a pedal of the products.
+het_1016,3,pedal,peddle,True,,False,False,he started selling,He started selling bicycles and never looked pedal.
+het_1016,4,pedal,peddle,True,,False,False,the bicycle salesman,The bicycle salesman only liked to pedal his wares.
+het_1016,5,pedal,peddle,True,,False,False,the bible salesman,The bible salesman rode from town to town by pedal.
+het_1016,6,pedal,peddle,True,,False,False,some people make,Some people make a living by trying to pedal things.
+het_1016,7,pedal,peddle,True,,False,False,the snake oil,The snake oil salesman didn't have a horse but he could always pedal his products.
+het_1016,8,pedal,peddle,True,,False,False,a good bicyclist,A good bicyclist never likes to pedal stuff.
+het_1016,9,pedal,peddle,True,,False,False,those who sell,Those who sell bicycles are called pedal dealers.
+het_1050,0,mittens,kitten,True,,False,False,when he got,"When he got a cat for Christmas his first thought was, 'There were mittens.'"
+het_1050,1,mittens,kitten,True,,False,False,to be a,To be a cat trainer you need experience with mittens.
+het_1050,2,mittens,kitten,True,,False,False,old crafters never,"OLD CRAFTERS never die, they just sit in a corner and Mittens."
+het_1050,3,mittens,kitten,True,,False,False,a glove maker,"A glove maker who had a child born on a cat farm, named the baby Mittens."
+het_1050,4,mittens,kitten,True,,False,False,the shepherd's dog,"The shepherd's dog chased the sheep, and the cat chased the mittens."
+het_1050,5,mittens,kitten,True,,False,False,the first piece,"The first piece of protective clothing for a newborn cat is an outer mitten."""
+het_1050,6,mittens,kitten,True,,False,False,old crusher the,OLD CRUSHER the wrestler took his two daughters to the animal shelter to select a pair of mittens.
+het_1050,7,mittens,kitten,True,,False,False,the best protection,The best protection against cat scratch fever is a pair of mittens.
+het_1050,8,mittens,kitten,True,,False,False,a cat's first,A cat's first gloves are often mittens.
+het_1050,9,mittens,kitten,True,,False,False,when i saw,"When I saw the mittens sitting on the cat's front paws, I thought, ""How cutesy."""
+het_1078,0,irrigation,irritation,True,,False,False,the farmer was,The farmer was always subject to irrigation by his neighbors.
+het_1078,1,irrigation,irritation,True,,False,False,when old farmers,When old farmers die they still have a lot of irrigation.
+het_1078,2,irrigation,irritation,False,wp_count+wa_leak,False,False,the man's sixth,The man's sixth toe was an irritation to his family.
+het_1078,3,irrigation,irritation,False,wa_leak,False,False,farmer's daughter frequently,Farmer's daughter frequently spoke of her irritation from irrigation.
+het_1078,4,irrigation,irritation,True,,False,False,a cannel's overflow,A cannel's overflow is more than just irrigation.
+het_1078,5,irrigation,irritation,True,,False,False,a lot of,A lot of people get a bad taste in their mouth from talking about what was done to the farmland by too much irrigation.
+het_1078,6,irrigation,irritation,True,,False,False,farmers often suffer,Farmers often suffer from a lack of irrigation.
+het_1078,7,irrigation,irritation,True,,False,False,a farmer can,A farmer can plant a lot of beans and never have an irrigation.
+het_1078,8,irrigation,irritation,False,human_copy,True,True,old farmers never,
+het_1078,9,irrigation,irritation,True,,False,False,farmers best way,Farmers' best way to prevent killing dry spell is by irrigation.
+het_1171,0,muttons,mitten,True,,False,False,on cold days,"On cold days, sheep farmer's wives wear muttons."
+het_1171,1,muttons,mitten,True,,False,False,the farmer was,"The farmer was so poor he couldn't afford gloves, but he did have two muttons to keep his hands warm."
+het_1171,2,muttons,mitten,False,human_copy,True,True,old shepherds never,
+het_1171,3,muttons,mitten,True,,False,False,underdressed sheep are,Underdressed sheep are cold to the Muttons.
+het_1171,4,muttons,mitten,True,,False,False,the sheep farmer,The sheep farmer lost his muttons.
+het_1171,5,muttons,mitten,True,,False,False,the modest chef,The modest chef always had muttons on his hands.
+het_1171,6,muttons,mitten,True,,False,False,i put too,I put too much meat on my hands and got muttons.
+het_1171,7,muttons,mitten,True,,False,False,a sheep was,A sheep was so embarrassed by his exposed utterances that he had to cover them with his muttons.
+het_1171,8,muttons,mitten,False,human_copy,True,True,old shepherds never,
+het_1171,9,muttons,mitten,True,,False,False,at the county,At the county fair the lamb chop toss was a contest for people without muttons.
+het_1177,0,rhyme,crime,True,,False,False,i'm not a,"I'm not a poet, but I know a rhyme was committed here."
+het_1177,1,rhyme,crime,True,,False,False,the rapping murderer,The rapping murderer was caught the first time at the scene of the rhyme.
+het_1177,2,rhyme,crime,True,,False,False,we had to,We had to find a name for an act of poetry - now it's called a rhyme of passion.
+het_1177,3,rhyme,crime,True,,False,False,poets who steal,Poets who steal get caught for a rhyme.
+het_1177,4,rhyme,crime,True,,False,False,poets are always,Poets are always trying to get away with the perfect rhyme.
+het_1177,5,rhyme,crime,True,,False,False,a get rich,A get rich quick scheme can be a rhyme to riches.
+het_1177,6,rhyme,crime,True,,False,False,to write dirty,To write dirty limericks is a nursery Rhyme.
+het_1177,7,rhyme,crime,True,,False,False,poets that do,Poets that do bad work should be put in rhyme.
+het_1177,8,rhyme,crime,True,,False,False,old english poets,OLD ENGLISH poets rarely die they just lose their rhyme.
+het_1177,9,rhyme,crime,True,,False,False,in poetry class,In poetry class she made a minor rhyme.
+het_1262,0,caret,carrot,True,,False,False,the editor who,The editor who ate my article died of too many carets.
+het_1262,1,caret,carrot,True,,False,False,proof readers only,Proof readers only eat what's left over from a stewed caret.
+het_1262,2,caret,carrot,False,human_copy,True,True,old editors never,
+het_1262,3,caret,carrot,True,,False,False,she was a,She was a proofreader who liked to eat a large caret.
+het_1262,4,caret,carrot,False,wp_count,False,False,a proof reader,A proof reader eats her vegetables.
+het_1262,5,caret,carrot,True,,False,False,an editor's favorite,An editor's favorite vegetable is a caret.
+het_1262,6,caret,carrot,True,,False,False,every act of,Every act of eating requires the use of a caret.
+het_1262,7,caret,carrot,False,wp_count+wa_leak,False,False,to become a,To become a proof reader requires a lot of carrots.
+het_1262,8,caret,carrot,True,,False,False,a proofreader's favorite,A proofreader's favorite food is homegrown caret.
+het_1262,9,caret,carrot,True,,False,False,eating a lot,Eating a lot of typesetters may make you turn caret.
+het_1296,0,gluten,glutton,True,,False,False,a wheat farmer,A wheat farmer is often a gluten for punishment.
+het_1296,1,gluten,glutton,True,,False,False,she was always,She was always on a diet because she was a gluten for punishment.
+het_1296,2,gluten,glutton,True,,False,False,bakers are gluten,Bakers are gluten for punishment.
+het_1296,3,gluten,glutton,True,,False,False,bakers are rarely,Bakers are rarely skinny because of their gluten for punishment.
+het_1296,4,gluten,glutton,True,,False,False,dough makers are,Dough makers are often gluten ushers.
+het_1296,5,gluten,glutton,True,,False,False,you could say,You could say a baker is a gluten for punishment.
+het_1296,6,gluten,glutton,True,,False,False,those that make,Those that make bread are gluten for punishment.
+het_1296,7,gluten,glutton,True,,False,False,i like to,I like to eat bread and other wheat products because I'm a gluten for punishment.
+het_1296,8,gluten,glutton,True,,False,False,the baker was,The baker was a gluten for punishment.
+het_1296,9,gluten,glutton,True,,False,False,a baker's daughter,A baker's daughter was a gluten for punishment.
+het_1311,0,kneaded,need,False,wp_count,False,False,those who like,Those who like to be massaged really know when they've been dough.
+het_1311,1,kneaded,need,True,,False,False,sign at massage,"Sign at massage parlor, 'We kneaded'."
+het_1311,2,kneaded,need,True,,False,False,physical therapists take,Physical therapists take what others for 'granted': they know the bakers daughter is always kneaded.
+het_1311,3,kneaded,need,True,,False,False,there are a,"There are a lot of massage therapists that have good intentions, but many just aren't kneaded."
+het_1311,4,kneaded,need,True,,False,False,in massage school,In massage school you learn a lot that is kneaded.
+het_1311,5,kneaded,need,True,,False,False,a massage therapist,A massage therapist kept very good kneaded clientele.
+het_1311,6,kneaded,need,True,,False,False,a stiff masseuse,A stiff masseuse is sometimes kneaded.
+het_1311,7,kneaded,need,True,,False,False,a massage therapist,A massage therapist knows what is kneaded.
+het_1311,8,kneaded,need,True,,False,False,massage therapists never,Massage therapists never stay long in one place because they are frequently kneaded.
+het_1311,9,kneaded,need,True,,False,False,after breaking both,"After breaking both arms, and going through a nasty divorce, she'd say that she was really kneaded."
+het_1365,0,spray,spree,True,,False,False,the perfume shopkeeper,The perfume shopkeeper was held up on a spray of robberies.
+het_1365,1,spray,spree,True,,False,False,life is short,"Life is short, live it up, act on an impulse and go on a perfume spray."
+het_1365,2,spray,spree,True,,False,False,perfume robbers often,Perfume robbers often get caught on a spraying.
+het_1365,3,spray,spree,True,,False,False,chlorine vendors often,Chlorine vendors often go on a buying spray.
+het_1365,4,spray,spree,True,,False,False,she was on,She was on a perfume sprays.
+het_1365,5,spray,spree,True,,False,False,you can have,"You can have a perfume bottle at a really cheap price, it was a spray of passion."
+het_1365,6,spray,spree,True,,False,False,the actress's perfume,The actress's perfume had such a good smell she went on a spray.
+het_1365,7,spray,spree,True,,False,False,when i bought,When I bought some perfume I went on a spray.
+het_1365,8,spray,spree,True,,False,False,some women buy,Some women buy perfume on an impulse buy spray.
+het_1365,9,spray,spree,True,,False,False,she decided to,She decided to go on a perfume spray.
+het_1425,0,chard,char,True,,False,False,she claimed to,She claimed to hate vegetables but her efforts to cook swiss chard just ended up looking like what remained of the cheap suit worn by the scarecrow who walked to close to the fire.
+het_1425,1,chard,char,True,,False,False,farmers are to,Farmers are to be chard to death.
+het_1425,2,chard,char,True,,False,False,those who cook,Those who cook food too long might be better off growing chard.
+het_1425,3,chard,char,True,,False,False,she made the,She made the vegetables to a nice golden chard.
+het_1425,4,chard,char,True,,False,False,vegetables burned on,Vegetables burned on the grill are chard.
+het_1425,5,chard,char,True,,False,False,to prepare the,"To prepare the best cooking contest, you have to go through a lot of vegetables to get the vegetables cooked to a chard."
+het_1425,6,chard,char,True,,False,False,food at a,Food at a cookout can get chard.
+het_1425,7,chard,char,True,,False,False,to make a,"To make a green vegetable black, I would chard it."
+het_1425,8,chard,char,True,,False,False,the first time,The first time he ate spinach he decided he would never go chard.
+het_1425,9,chard,char,True,,False,False,farmers make a,Farmers make a living by burning up the competition with their chard vegetables.
+het_1456,0,gruel,cruel,True,,False,False,as many an,"As many an orphan will attest, what a porridge diet makes, makes gruel men."
+het_1456,1,gruel,cruel,False,human_copy,True,True,old food stylists,
+het_1456,2,gruel,cruel,True,,False,False,you shouldn't walk,"You shouldn't walk the streets alone at night, that's porridge gruel."
+het_1456,3,gruel,cruel,True,,False,False,some people just,Some people just gruel in their work.
+het_1456,4,gruel,cruel,True,,False,False,the desperate mother,The desperate mother serving oatmeal for dinner knew her children would think she was acting gruel.
+het_1456,5,gruel,cruel,True,,False,False,a hard boiled,A hard-boiled jail warden likes to serve gruel and unusual punishment.
+het_1456,6,gruel,cruel,True,,False,False,old dieters never,"OLD DIETERS never die, they just get gruel."
+het_1456,7,gruel,cruel,True,,False,False,old people may,"OLD PEOPLE may love porridge, but they can be very gruel."
+het_1456,8,gruel,cruel,False,shape,False,False,is porridge that,Is porridge that has been left on the stove to harden Gruel and unusual punishment?
+het_1456,9,gruel,cruel,True,,False,False,the porridge eaters,The porridge eaters were a gruel bunch.
+het_1497,0,snobbery,robbery,True,,False,False,high class theft,'High class theft' could be called snobbery.
+het_1497,1,snobbery,robbery,True,,False,False,two debutantes were,Two debutantes were hit by a case of snobbery.
+het_1497,2,snobbery,robbery,True,,False,False,i'm going to,I'm going to get rich some day; I know a lot about snobbery.
+het_1497,3,snobbery,robbery,True,,False,False,acting superior to,Acting superior to others is a snobbery.
+het_1497,4,snobbery,robbery,True,,False,False,the queen mother,"The Queen mother instructed that, though her daughters were expected to marry royalty, she abhorred such snobbery."
+het_1497,5,snobbery,robbery,True,,False,False,following the upper,"Following the Upper class fashion parade, a sign was left at the scene reading 'this is a snobbery'."
+het_1497,6,snobbery,robbery,True,,False,False,old money holds,OLD MONEY holds up the NEW RICH by snobbery.
+het_1497,7,snobbery,robbery,True,,False,False,i got my,I got my ego deflated when I was a victim of snobbery.
+het_1497,8,snobbery,robbery,True,,False,False,at an upper,At an upper class party you might expect some snobbery.
+het_1497,9,snobbery,robbery,False,wp_count,False,False,to be a,To be a snob requires a lot of brash.
+het_1503,0,principals,principle,False,human_copy,True,True,old school teachers,
+het_1503,1,principals,principle,True,,False,False,a teacher never,A teacher never cheated and firmly believes in the principals of fair play.
+het_1503,2,principals,principle,True,,False,False,the rebellion against,The rebellion against the high school started with a fight over a point of principals.
+het_1503,3,principals,principle,True,,False,False,a troublemaker told,A troublemaker told a lie and to keep him in line the school board created a new position as a matter of principals.
+het_1503,4,principals,principle,True,,False,False,when he was,"When he was fired from his job as an assistant schoolmaster he knew the die was cast, because he didn't have enough principals to start his own."
+het_1503,5,principals,principle,True,,False,False,those who can,"Those who can, do those who can't become principals."
+het_1503,6,principals,principle,True,,False,False,keep looking for,Keep looking for a new job as a headmaster until you find one that you can live up to on the principals of fairness and hard work.
+het_1503,7,principals,principle,True,,False,False,the school teacher,"The school teacher threw her daughter into her work, and taught her children by example her principals."
+het_1503,8,principals,principle,True,,False,False,a man was,A man was so frugal he wouldn't even spend money to send his children to a private school because he stood on his principals.
+het_1503,9,principals,principle,True,,False,False,i used to,I used to respect what principals said.
+het_1525,0,engraved,grave,True,,False,False,stonecutters always have,Stonecutters always have something engraved on their minds.
+het_1525,1,engraved,grave,True,,False,False,i always thought,"I always thought she took things too seriously, and then she was found engraved up to her neck in a marble tombstone."
+het_1525,2,engraved,grave,True,,False,False,old rock cutters,"OLD ROCK CUTTERS never die, they just get engraved."
+het_1525,3,engraved,grave,True,,False,False,a carpenter's daughter,"A carpenter's daughter recently died, she was to be engraved in Oakland."
+het_1525,4,engraved,grave,True,,False,False,having your name,Having your name on the stone cutters truck is engraved in death.
+het_1525,5,engraved,grave,False,wp_count,False,False,two monks sitting,Two monks sitting by tombstones of famous stone cutters: To the engravers belongs the spoils.
+het_1525,6,engraved,grave,True,,False,False,on a tombstone,On a tombstone: May she rest in engraved.
+het_1525,7,engraved,grave,True,,False,False,she was happy,She was happy the day she got the trophy with her name engraved on it.
+het_1525,8,engraved,grave,True,,False,False,a man who,"A man who had been a stone cutter died, and his name was engraved on his tombstone."
+het_1525,9,engraved,grave,False,meta,False,False,this pun may,This pun may be old but it will live on here till I'm engraved.
+het_1630,0,grime,crime,True,,False,False,cleanliness is next,Cleanliness is next to Godliness and those who play in the mud are committing grime.
+het_1630,1,grime,crime,True,,False,False,i didn't make,"I didn't make a mess on purpose - It was done on a dare, so it was a grime of passion."
+het_1630,2,grime,crime,True,,False,False,some rooms look,Some rooms look too much like the scene of the grime.
+het_1630,3,grime,crime,True,,False,False,a dirty face,A dirty face is the sign of a grime passion.
+het_1630,4,grime,crime,True,,False,False,many a dirt,Many a dirt path leads to grime.
+het_1630,5,grime,crime,True,,False,False,a dirty nursery,A dirty nursery was shut down for grime.
+het_1630,6,grime,crime,True,,False,False,keeping up with,Keeping up with the housework is a daunting grime.
+het_1630,7,grime,crime,True,,False,False,when a janitor,"When a janitor stirs up trouble it is a grime, two misdemeanors."
+het_1630,8,grime,crime,True,,False,False,the janitor was,The janitor was arrested and the charge was grime.
+het_1630,9,grime,crime,True,,False,False,children of chimney,Children of chimney sweeps are often surrounded by grime.
+het_1661,0,grime,crime,True,,False,False,a dog catcher's,A dog catcher's job is a dirty grime.
+het_1661,1,grime,crime,True,,False,False,laziness of the,Laziness of the hands is the grime of the soul.
+het_1661,2,grime,crime,True,,False,False,the clean engineer,The clean engineer that was arrested was later found not guilty by reason of grime.
+het_1661,3,grime,crime,True,,False,False,i know quite,"I know quite a few people who were real slob's, but that's no grime."
+het_1661,4,grime,crime,True,,False,False,dishwashers commit grime,Dishwashers commit grime.
+het_1661,5,grime,crime,True,,False,False,children who soil,Children who soil their clothes should be indicted for the grime.
+het_1661,6,grime,crime,True,,False,False,some people blame,Some people blame dirt but I like to believe it was just an accident of grime.
+het_1661,7,grime,crime,True,,False,False,dirt was found,Dirt was found at the scene of the grime.
+het_1661,8,grime,crime,True,,False,False,cleaning windows is,Cleaning windows is a dirty grime.
+het_1661,9,grime,crime,True,,False,False,for failing to,"For failing to wash her face, and then lying about it, Little Bo Peep was convicted of the grime."
+het_1686,0,knead,need,True,,False,False,bakers have the,Bakers have the urge to knead.
+het_1686,1,knead,need,False,wp_count+truncated+too_long,False,False,bakers are people,Bakers are people who know how to rise to the occasion and look after the dough in case of emergency if there's a bun in the oven that requires bunsen burner by the chap who got the yeast infection and knows how to baker's daughter (cause a baker's daughter can't resist a
+het_1686,2,knead,need,True,,False,False,he was a,"He was a baker, and she knead him."
+het_1686,3,knead,need,True,,False,False,the baker stayed,"The baker stayed in his dying business, because he knew he would be missed, and he knew the world would always have a lot of bread to knead."
+het_1686,4,knead,need,False,wp_count+truncated+too_long,False,False,bakers daughter was,"Bakers daughter was killed on interstate, State patrol said it was a case of being in the wrong place at the wrong time, and being on a piece of bread that others did not know they dough…life is better when you don't take things for granted because you never know when your time is"
+het_1686,5,knead,need,True,,False,False,a baker knows,A baker knows how to make bread when the buns are getting stale and there's a lot of dough to be made - a baker who knows how to knead.
+het_1686,6,knead,need,True,,False,False,bakers stick together,Bakers stick together in the hour of knead.
+het_1686,7,knead,need,False,wp_count,False,False,a baker knew,A baker knew how to buns.
+het_1686,8,knead,need,False,too_long,False,False,bakers daughter had,"Bakers daughter had a lot of confidence because she always knew she was wanted so she never did anything to rise to the occasion and she never use to let anything yeast of her talents to go to dough, but she was always there for her friends in their hour of knead."
+het_1686,9,knead,need,True,,False,False,when making bread,"When making bread, it would be best if you do as others have done and heed the instructions, then you will knead the dough."
+het_1690,0,eon,neon,True,,False,False,old scientists never,"OLD SCIENTISTS never die, they just become inert, ion for an eon."
+het_1690,1,eon,neon,True,,False,False,old scientists never,OLD SCIENTISTS never die they just become inert gasses after an EON.
+het_1690,2,eon,neon,True,,False,False,time travelers are,Time travelers are so eon the wall.
+het_1690,3,eon,neon,False,wp_count+wa_leak,False,True,old geoligists never,
+het_1690,4,eon,neon,True,,False,False,some old scientists,Some old scientists have been around a long time and have finally turned to Eon signs.
+het_1690,5,eon,neon,True,,False,False,old scientists never,"OLD SCIENTISTS never die, they just become inert, like eon."
+het_1690,6,eon,neon,False,wp_count+wa_leak,False,True,old scientists never,
+het_1690,7,eon,neon,False,human_copy,True,True,old signs never,
+het_1690,8,eon,neon,True,,False,False,this is the,This is the eon sign.
+het_1690,9,eon,neon,True,,False,False,the light emitted,The light emitted by a scientist's flashlight can last an Eon.
+het_1721,0,principals,principle,True,,False,False,a good student,A good student doesn't make fun of the school principals.
+het_1721,1,principals,principle,True,,False,False,to be a,"To be a good school administrator, one must adhere to a set of principals."
+het_1721,2,principals,principle,True,,False,False,some school administrators,Some school administrators refuse to compromise their principals.
+het_1721,3,principals,principle,True,,False,False,to a school,"To a school superintendent, principals are like money to a pauper."
+het_1721,4,principals,principle,True,,False,False,a good student,A good student lives on the sound principals of fair play.
+het_1721,5,principals,principle,True,,False,False,sign on a,Sign on a school administrator's door: Principals are for life.
+het_1721,6,principals,principle,True,,False,False,said the school,"Said the school janitor to the principal, 'If you go around the back, you can come in the side entrance'."
+het_1721,7,principals,principle,True,,False,False,my father who,"My father, who is a school superintendent, has a lot of respect for principals."
+het_1721,8,principals,principle,True,,False,False,a school superintendent,A school superintendent must have good principals.
+het_1721,9,principals,principle,True,,False,False,he was the,"He was the oldest vice in the school, but he had good principals."
+het_1731,0,swallow,follow,True,,False,False,it's best not,It's best not to act in defiance when your parents tell you to swallow the medicine.
+het_1731,1,swallow,follow,True,,False,False,you'll swallow the,You'll swallow the leader.
+het_1731,2,swallow,follow,True,,False,False,old thrifty chicken,OLD THRIFTY CHICKEN OLD KFC sign is hard to swallow.
+het_1731,3,swallow,follow,True,,False,False,birds know how,Birds know how to swallow.
+het_1731,4,swallow,follow,True,,False,False,the person with,The person with dyslexia never learned to swallow the rules.
+het_1731,5,swallow,follow,True,,False,False,never swallow other,Never swallow other people's pills.
+het_1731,6,swallow,follow,True,,False,False,when the bird,When the bird ate some grain she didn't know she'd have to swallow.
+het_1731,7,swallow,follow,True,,False,False,people who eat,People who eat a lot don't always swallow advice.
+het_1731,8,swallow,follow,True,,False,False,a man who,A man who likes to eat tells others to swallow the leader.
+het_1731,9,swallow,follow,True,,False,False,old thrush never,OLD THRUSH never swallow.
+het_1732,0,peasant,pleasant,False,human_copy,False,True,old peasants never,
+het_1732,1,peasant,pleasant,True,,False,False,the daughter of,The daughter of the country folk was peasant to the eye.
+het_1732,2,peasant,pleasant,True,,False,False,a royal to,A royal to a lot of kids is a peasant surprise.
+het_1732,3,peasant,pleasant,True,,False,False,farming life can,Farming life can be peasant in the countryside.
+het_1732,4,peasant,pleasant,True,,False,False,my history teacher,My history teacher told us about how she visited the middle ages and said it was a peasant surprise.
+het_1732,5,peasant,pleasant,True,,False,False,the hillbilly was,The hillbilly was peasant.
+het_1732,6,peasant,pleasant,True,,False,False,peasant dreams can,Peasant dreams can come true.
+het_1732,7,peasant,pleasant,True,,False,False,many farmers die,Many farmers die with peasant memories.
+het_1732,8,peasant,pleasant,True,,False,False,the life of,The life of a farmer is sometimes peasant.
+het_1732,9,peasant,pleasant,False,human_copy,False,True,old farmers never,
+het_1749,0,incisor,insider,True,,False,False,stock brokers report,Stock brokers report Dentists on the Incisor Trading.
+het_1749,1,incisor,insider,True,,False,False,a dentist knows,A dentist knows all the incisor trading.
+het_1749,2,incisor,insider,True,,False,False,a dentist who,A dentist who knows the details of a malpractice suit has incisor information.
+het_1749,3,incisor,insider,True,,False,False,the corporate dentist,The corporate dentist had incisor information.
+het_1749,4,incisor,insider,True,,False,False,she always had,She always had an incisor advantage.
+het_1749,5,incisor,insider,True,,False,False,the elephant ate,The elephant ate the peanuts because he got a tip from an incisor.
+het_1749,6,incisor,insider,True,,False,False,the dentist knew,The dentist knew something was wrong before anyone else did because he was an incisor.
+het_1749,7,incisor,insider,True,,False,False,tooth experts are,Tooth experts are incisor information.
+het_1749,8,incisor,insider,True,,False,False,the top executive,The top executive at the toothpaste company was an incisor.
+het_1749,9,incisor,insider,True,,False,False,when people laugh,"When people laugh about teeth, it's often incisor information."
+het_1750,0,recluse,reckless,True,,False,False,shy timid people,Shy timid people make recluse endangerments.
+het_1750,1,recluse,reckless,True,,False,False,in the game,"In the game of hide and seek, you could look pretty recluse'."
+het_1750,2,recluse,reckless,True,,False,False,the shy person,The shy person drove a recluse motorcycle.
+het_1750,3,recluse,reckless,True,,False,False,how to stop,How to stop a shy horse may be a recluse of experts.
+het_1750,4,recluse,reckless,True,,False,False,people who stay,People who stay at home a lot may be recluse drivers.
+het_1750,5,recluse,reckless,True,,False,False,a timid shy,"A timid, shy person lacks the confidence to drive recluse."
+het_1750,6,recluse,reckless,True,,False,False,some introverts often,Some introverts often act recluse.
+het_1750,7,recluse,reckless,True,,False,False,a shy individual,A shy individual is a recluse driver.
+het_1750,8,recluse,reckless,True,,False,False,old shy locksmith,"OLD SHY LOCKSMITH never left the house, and he was a recluse abandon."
+het_1750,9,recluse,reckless,True,,False,False,a shy indecisive,A shy indecisive horse rider was a recluse abandoner.

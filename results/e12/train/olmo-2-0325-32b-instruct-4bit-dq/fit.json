@@ -1,0 +1,28 @@
+{
+  "model": "allenai/OLMo-2-0325-32B-Instruct",
+  "template_ok": true,
+  "val_nll_text": 3.037,
+  "val_nll_eos": 0.428,
+  "lora_params": 33554432,
+  "longest_tokens": 162,
+  "longest_reject_tokens": 209,
+  "n_train": 566,
+  "gpu_total_gib": 19.55,
+  "model_gib": 17.03,
+  "sft": {
+    "sec_per_step": 5.99,
+    "peak_gib": 18.21
+  },
+  "dpo": {
+    "sec_per_step": 14.01,
+    "peak_gib": 18.21
+  },
+  "sample_sec": 5.22,
+  "ok": true,
+  "hours_estimate": {
+    "sft": 1.18,
+    "sample": 0.91,
+    "dpo": 2.2,
+    "check": 0.27
+  }
+}

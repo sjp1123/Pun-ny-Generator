@@ -1,0 +1,30 @@
+{
+  "generator": {
+    "backend": "hf",
+    "model": "allenai/OLMo-2-0325-32B-Instruct",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "revision": "6be039a1d9a088cf7f1b835cf1f570d0eac956f8",
+    "quantization": "bitsandbytes nf4 (4bit) + double quant",
+    "transformers": "5.22.2",
+    "torch": "2.15.0+cu132",
+    "adapter": "final",
+    "adapter_sha256": "f407f7c1debb87cba64811174eeae76a2f1c88e8fc4e59e0752027b94fbad9dc",
+    "peft": "0.22.0"
+  },
+  "decode": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "max_new_tokens": 60
+  },
+  "per_pair": 10,
+  "seed": 20261112,
+  "git": {
+    "commit": "6fb55025a0faa86318cb45209bc52862c05465aa",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e12_train.py",
+    "check"
+  ]
+}

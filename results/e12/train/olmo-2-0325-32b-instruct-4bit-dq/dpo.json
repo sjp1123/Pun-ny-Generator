@@ -1,0 +1,40 @@
+{
+  "chosen_stage": "dpo",
+  "chosen_step": 141,
+  "sft_val_nll": 1.79381713197251,
+  "tolerance": 1.1,
+  "steps": 564,
+  "evals": [
+    {
+      "step": 0,
+      "val_nll": 1.79381713197251,
+      "val_prefers_human": null,
+      "val_margin": 0.0
+    },
+    {
+      "step": 141,
+      "val_nll": 1.9189555359280799,
+      "val_prefers_human": 0.4879032258064516,
+      "val_margin": 0.624404497684971
+    },
+    {
+      "step": 282,
+      "val_nll": 2.0309611844622397,
+      "val_prefers_human": 0.592741935483871,
+      "val_margin": 1.5892513682765346
+    },
+    {
+      "step": 423,
+      "val_nll": 2.1011979190771246,
+      "val_prefers_human": 0.5766129032258065,
+      "val_margin": 2.035619683804051
+    },
+    {
+      "step": 564,
+      "val_nll": 2.11027971821383,
+      "val_prefers_human": 0.5766129032258065,
+      "val_margin": 2.1132191727238316
+    }
+  ],
+  "adapter_sha256": "f407f7c1debb87cba64811174eeae76a2f1c88e8fc4e59e0752027b94fbad9dc"
+}
