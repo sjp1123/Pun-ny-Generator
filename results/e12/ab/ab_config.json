@@ -1,0 +1,15 @@
+{
+  "items": 80,
+  "per_cell": 2,
+  "short_cells": [],
+  "seed": "stable_seed(\"e12\", \"ab\")",
+  "share_min": 0.6,
+  "low_min": 0.5,
+  "blank_sheet_sha256": "f5d9018f133aff364a2df39466f5c71f31bf0848d93e10bbbc29f2c7fc261e70",
+  "key_sha256": "2c994238dd363d5a431dc93c5066e379d5138b4dd5d84b137c045b0dff7a4591",
+  "candidates_sha256": {
+    "v2": "01ecb95c12a607b025654676454d3c632a7c6e86c433a4628446d68e07569dc5",
+    "v5": "9ea05548119aad60142f71c5b6d7c63db768e18937d9ebbd53fb8ae0d6eaba75"
+  },
+  "made": "2026-12-19"
+}
