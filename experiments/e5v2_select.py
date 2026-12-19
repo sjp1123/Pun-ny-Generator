@@ -14,7 +14,7 @@ import argparse
 
 from v1_common import *  # noqa: F403
 from e5 import human_for_cells, stable_seed, stage_dir, write_config
-from e5v2 import cells_v2
+from e5v2 import PICK_ONLY_STAGES, cells_v2
 from rules import dump
 
 P_CONDS = ["P1", "P2", "P3", "P4"]
@@ -30,7 +30,7 @@ def select_v2(stage, C, cand, X, picks) -> pd.DataFrame:
     X = X.reindex(cand.cand_id)
     cand = cand.assign(gate=X.gate.to_numpy(), score=X.score.to_numpy(), S_ratio=X.S_ratio.to_numpy())
     pk = picks.set_index("cell").cand_id.to_dict() if len(picks) else {}
-    hum = human_for_cells(C)
+    hum = {} if stage in PICK_ONLY_STAGES else human_for_cells(C)
     rows = []
     for c in C:
         pool = cand[(cand.cell == c["cell"]) & (cand.source == "P") & cand.rule_ok.astype(bool)]
@@ -70,7 +70,7 @@ def select_v2(stage, C, cand, X, picks) -> pd.DataFrame:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--stage", required=True, choices=["pilot2", "pilot3", "pilot4", "pilot5", "pilot6", "pilot7", "main"])
+    ap.add_argument("--stage", required=True, choices=["pilot2", "pilot3", "pilot4", "pilot5", "pilot6", "pilot7", "main", "e13"])
     ap.add_argument("--gen", required=True)
     ap.add_argument("--model", default="pythia-1.4b")
     a = ap.parse_args()

@@ -16,6 +16,7 @@ e5v2_judge.py(Qwen2.5-7B: 성립·w_a 맞히기·웃김 짝 비교)는 세 질�
 import argparse
 import hashlib
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
@@ -25,6 +26,7 @@ import pandas as pd
 
 from e5 import stage_dir, write_config
 from e5_gen import Generator, tag_of
+from e5v2 import PICK_ONLY_STAGES
 from judge_validate import PROMPTS, Judge, one_to_five, vprompt, yes_no
 from rules import dump
 
@@ -54,9 +56,13 @@ def targets(cand: pd.DataFrame, S: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def judge_items(J: Judge, T: pd.DataFrame) -> pd.DataFrame:
+def judge_items(J: Judge, T: pd.DataFrame, step2: bool = True) -> pd.DataFrame:
+    """step2=False면 ②(단어만 바꾼 문장)를 묻지 않는다."""
     works, works2, funny, works_s3, funny_s3 = [], [], [], [], []
-    for r in T.itertuples():
+    t0 = time.time()
+    for i, r in enumerate(T.itertuples()):
+        if i % 100 == 0:
+            print(f"판정 {i}/{len(T)}  {(time.time() - t0) / 60:.1f}분", flush=True)
         has3 = ok_str(getattr(r, "text3", None)) and ok_str(getattr(r, "pun_word3", None))
         works_s3.append(yes_no(J.ask(f"works_s3|{r.cand_id}", vprompt("works_pair", w_p=r.pun_word3, w_a=r.w_a, text=r.text3)))
                         if has3 and r.judgeable else None)
@@ -68,7 +74,7 @@ def judge_items(J: Judge, T: pd.DataFrame) -> pd.DataFrame:
             continue
         works.append(yes_no(J.ask(f"works|{r.cand_id}", vprompt("works_pair", w_p=r.pun_word, w_a=r.w_a, text=r.text))))
         works2.append(yes_no(J.ask(f"works2|{r.cand_id}", vprompt("works_pair", w_p=r.pun_word2, w_a=r.w_a, text=r.text2)))
-                      if ok_str(r.text2) and ok_str(r.pun_word2) else None)
+                      if step2 and ok_str(r.text2) and ok_str(r.pun_word2) else None)
         funny.append(one_to_five(J.ask(f"funny|{r.cand_id}", vprompt("funny_point", text=r.text), max_new=6)))
     return T.assign(works=works, works2=works2, funny=funny, works_s3=works_s3, funny_s3=funny_s3)[
         ["cand_id", "source", "cell", "pair_id", "judgeable", "works", "works2", "funny", "works_s3", "funny_s3"]]
@@ -126,7 +132,7 @@ def summarize(S: pd.DataFrame, I: pd.DataFrame, gate: pd.Series) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--stage", required=True, choices=["pilot2", "pilot3", "pilot4", "pilot5", "pilot6", "pilot7", "main"])
+    ap.add_argument("--stage", required=True, choices=["pilot2", "pilot3", "pilot4", "pilot5", "pilot6", "pilot7", "main", "e13"])
     ap.add_argument("--gen", required=True)
     ap.add_argument("--model", default="pythia-1.4b")
     ap.add_argument("--backend", default="hf", choices=["hf", "ollama"])
@@ -150,17 +156,21 @@ def main():
         cand = cand[cand.cell.isin(cells) | cand.index.isin(S.cand_id)]
     J = Judge(lambda: Generator(a.backend, a.judge, a.device, think=None if a.think is None else a.think == "true",
                                 load_4bit=not a.no_4bit), out / "calls.jsonl")
-    I = judge_items(J, targets(cand, S))
+    pick_only = a.stage in PICK_ONLY_STAGES
+    I = judge_items(J, targets(cand, S), step2=not pick_only)
     I.to_csv(out / "items.csv", index=False)
-    gate = pd.read_csv(adir / "scores.csv").set_index("cand_id").gate
-    res, M, bp = summarize(S, I, gate)
-    M.to_csv(out / "by_condition.csv", index=False)
-    bp.round(3).to_csv(out / "by_pair.csv")
     sha = lambda n: hashlib.sha256((PROMPTS / f"{n}.txt").read_bytes().replace(b"\r\n", b"\n").rstrip(b"\n")).hexdigest()
     info = J.gen.info if J.gen is not None else dict(backend=a.backend, model=a.judge, note="모두 기록에서 읽음")
     write_config(out, dict(stage=a.stage, gen=a.gen, model=a.model, judge=info, temperature=0.0, limit=a.limit,
                            prompts_sha256=dict(works_pair=sha("works_pair"), funny_point=sha("funny_point")),
                            validation="docs/JUDGE_VALIDATION.md (results/judge_val/phi-4-4bit)", calls_from_cache=J.gen is None))
+    if pick_only:  # 성공률은 e13_report.py에서 한 번만 계산한다 (E13 1절)
+        print(f"판정 끝: {len(I)}문장 → {out}")
+        return
+    gate = pd.read_csv(adir / "scores.csv").set_index("cand_id").gate
+    res, M, bp = summarize(S, I, gate)
+    M.to_csv(out / "by_condition.csv", index=False)
+    bp.round(3).to_csv(out / "by_pair.csv")
     dump(out / "metrics.json", res)
     f = lambda v: "—" if v["n"] == 0 else f"{v['est']:.3f} [{v['lo']:.3f}, {v['hi']:.3f}]"
     A = res["all_P"]

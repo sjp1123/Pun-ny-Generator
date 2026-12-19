@@ -19,6 +19,7 @@ PROMPTS = V2_DIR / "prompts"
 SAMPLES_V2 = E5_DIR / "samples_v2.json"  # 파일럿 2 (기록)
 SAMPLES_V3 = E5_DIR / "samples_v3.json"  # 파일럿 3~5 (거리 0~1 쌍, PREREG_E5 6.5)
 SAMPLES_V4 = E5_DIR / "samples_v4.json"  # 파일럿 6·본 실행 (대표 발음·소리·품사 규칙, PREREG_E5 6.13)
+SAMPLES_E13 = E5_DIR.parent / "e13" / "samples.json"  # E13 고르기 확인 (docs/E13_DESIGN.md)
 EXAMPLE_WORDS = ("bagel", "beagle", "bread", "bed")  # 프롬프트 예시 쌍 (표본에서 뺀다)
 FORMATS_V2 = ("riddle", "oneliner")
 
@@ -30,7 +31,8 @@ S3_TRIES = 2
 S4_DECODE = dict(temperature=0.7, top_p=1.0, max_new_tokens=80)  # S4 다듬기 (6.13)
 S4_TRIES = 2
 S4_STAGES = ("pilot6",)  # S4 다듬기를 쓰는 단계. 파일럿 6의 연구자 A/B에서 ④가 14/40이라 본 실행에서 뺐다 (6.14)
-POS_CHECK_STAGES = ("pilot6", "pilot7", "main")  # S1 품사 검사를 쓰는 단계 (6.13)
+POS_CHECK_STAGES = ("pilot6", "pilot7", "main", "e13")  # S1 품사 검사를 쓰는 단계 (6.13)
+PICK_ONLY_STAGES = ("e13",)  # 고르기만 비교한다: B1·B0·H와 ② 판정을 건너뛰고, 판정 스크립트는 성공률을 내지 않는다 (E13 4·5절)
 BASE_DECODE = dict(temperature=0.9, top_p=1.0)  # B1·B0 (v1 그대로)
 LIMITS = dict(riddle_q=15, riddle_a=8, oneliner=25, edit_min=1, edit_max=4,
               riddle_a_bare=3)  # 답이 이 단어 수 이하면 끝 문장부호가 없어도 잘림으로 보지 않는다 (6.5)
@@ -96,12 +98,15 @@ def load_samples_v4() -> dict:
 
 
 def samples_file(stage: str):
+    if stage == "e13":
+        return SAMPLES_E13
     return SAMPLES_V2 if stage == "pilot2" else SAMPLES_V4 if stage in ("pilot6", "pilot7", "main") else SAMPLES_V3
 
 
 def cells_v2(stage: str) -> list[dict]:
     """pilot2 = 파일럿 2 10쌍(samples_v2, 기록), pilot3·pilot4·pilot5 = 파일럿 3 10쌍(4·5는 같은 쌍을 새 시드로, samples_v3),
-    pilot6·pilot7 = v4 10쌍(7은 같은 쌍을 새 시드로), main = v4 본 실행 40쌍 (samples_v4) × 2형식. Tom Swifty 형식은 정하지 않았다."""
+    pilot6·pilot7 = v4 10쌍(7은 같은 쌍을 새 시드로), main = v4 본 실행 40쌍 (samples_v4), e13 = 새 120쌍 (e13/samples.json)
+    × 2형식. Tom Swifty 형식은 정하지 않았다."""
     if stage == "pilot2":
         pairs = load_samples_v2()["pilot2"]
     elif stage in ("pilot3", "pilot4", "pilot5"):
@@ -110,6 +115,8 @@ def cells_v2(stage: str) -> list[dict]:
         pairs = load_samples_v4()["pilot6"]
     elif stage == "main":
         pairs = load_samples_v4()["main"]
+    elif stage == "e13":
+        pairs = json.loads(SAMPLES_E13.read_text(encoding="utf-8"))["confirm"]
     else:
         raise ValueError(stage)
     return [dict(p, cell=f"{p['pair_id']}:{f}", format=f) for p in pairs for f in FORMATS_V2]

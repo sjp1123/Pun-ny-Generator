@@ -472,3 +472,42 @@ git push
 
 - 화면에는 개수만 나온다. `results/e12/ab/`의 파일은 평가가 끝나기 전에 열지 않는다.
 - LoRA 가중치는 GPU PC의 `cache/e12/`에만 있다. 지우지 않는다.
+
+## L — E13 생성 모델 선택 확인 (docs/E13_DESIGN.md)
+
+새 120쌍(240칸)에서 본 실행과 같은 방법으로 후보를 만들고 phi-4로 판정한다. 새로 설치하거나 내려받을 것은 없다.
+모든 명령은 끊겨도 같은 명령으로 이어 한다. 다른 프로그램이 GPU 메모리를 쓰지 않게 하고 시작한다.
+
+**1. 받고 확인한다.**
+
+```bash
+git pull
+python -X utf8 -m pytest -q tests/test_e13.py
+```
+
+**2. 생성과 선택.** 칸당 약 70초, 모두 약 5시간이다.
+
+```bash
+python -X utf8 experiments/e5v2_generate.py --stage e13 --model allenai/OLMo-2-0325-32B-Instruct --load-4bit
+```
+
+**3. 청자 점수와 판정.** 2번이 다 끝난 뒤에 돌린다. 판정은 100문장마다 걸린 시간이 나온다.
+
+```bash
+G=olmo-2-0325-32b-instruct-4bit
+python -X utf8 experiments/e5v2_score.py  --stage e13 --gen $G --model pythia-1.4b --device cuda
+python -X utf8 experiments/e5v2_select.py --stage e13 --gen $G --model pythia-1.4b
+python -X utf8 experiments/e5v2_judge2.py --stage e13 --gen $G
+```
+
+**4. 결과를 올린다.**
+
+```bash
+git add results/e5/e13
+git commit -m "E13 results"
+git push
+```
+
+- 화면에는 진행 상황과 관문 통과율만 나온다. 성공률은 원래 PC에서 `experiments/e13_report.py`로 한 번 계산한다.
+- `results/e5/e13/`의 파일은 분석이 끝나기 전에 열지 않는다. 중간에 성공률을 계산하지 않는다.
+- 끝줄에 `판정 끝: …문장`이 나오면 완료다.

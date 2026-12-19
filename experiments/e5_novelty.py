@@ -47,7 +47,7 @@ def longest_match(words, cnt) -> tuple[int, bool]:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--stage", required=True, choices=["pilot", "main"])
+    ap.add_argument("--stage", required=True, choices=["pilot", "main", "e13"])
     ap.add_argument("--gen", required=True)
     ap.add_argument("--model", default="pythia-1.4b")
     ap.add_argument("--index", default="olmo", choices=list(INDEXES))

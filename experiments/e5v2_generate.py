@@ -31,7 +31,7 @@ import pandas as pd
 from e5 import SYSTEM, clean_text, find_word, stable_seed, stage_dir
 from e5_gen import Generator, tag_of
 from e5_generate import Log, parse_one, parse_pick
-from e5v2 import (BASE_DECODE, MAX_S1, N_CAND, S1_DECODE, S3_DECODE, S3_TRIES, POS_CHECK_STAGES, S4_DECODE, S4_STAGES, S4_TRIES, b0_pair_reasons,
+from e5v2 import (BASE_DECODE, MAX_S1, N_CAND, PICK_ONLY_STAGES, S1_DECODE, S3_DECODE, S3_TRIES, POS_CHECK_STAGES, S4_DECODE, S4_STAGES, S4_TRIES, b0_pair_reasons,
                   cells_v2, final_check, lemma_of, norm_dup, prompt_b1, prompt_hashes, prompt_pick, prompt_s1, samples_file,
                   pos_fits, prompt_s3, prompt_s4, prompt_text, s1_check, s2_swap, s3_check, s4_check, words)
 from rules import dump, git_state
@@ -123,7 +123,7 @@ def call_json(gen, log, cid_base, prompt, parse, seed_parts, meta, system=SYSTEM
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--stage", required=True, choices=["pilot2", "pilot3", "pilot4", "pilot5", "pilot6", "pilot7", "main"])
+    ap.add_argument("--stage", required=True, choices=["pilot2", "pilot3", "pilot4", "pilot5", "pilot6", "pilot7", "main", "e13"])
     ap.add_argument("--backend", default="hf", choices=["hf", "ollama"])
     ap.add_argument("--model", default="allenai/OLMo-2-1124-7B-Instruct")
     ap.add_argument("--device", default=None)
@@ -133,6 +133,7 @@ def main():
     ap.add_argument("--max-s1", type=int, default=MAX_S1, help="칸당 S1 최대 횟수 (시험용으로만 줄임, config에 남음)")
     a = ap.parse_args()
     C = cells_v2(a.stage)[: a.limit]
+    baselines = a.stage not in PICK_ONLY_STAGES
     out = stage_dir(a.stage) / (tag_of(a.model) + ("-4bit" if a.load_4bit else ""))
     out.mkdir(parents=True, exist_ok=True)
     gen = Generator(a.backend, a.model, a.device, think=None if a.think is None else a.think == "true",
@@ -141,6 +142,7 @@ def main():
         stage=a.stage, generator=gen.info, n_cells=len(C), limit=a.limit, n_cand=N_CAND, max_s1=a.max_s1,
         s1_decode=S1_DECODE, s3_decode=S3_DECODE, s3_tries=S3_TRIES, baseline_decode=BASE_DECODE,
         s4=a.stage in S4_STAGES, s4_decode=S4_DECODE, s4_tries=S4_TRIES, s1_pos_check=a.stage in POS_CHECK_STAGES,
+        baselines=baselines,
         json_tries=JSON_TRIES, pick_temperature=0.0, prompts_sha256=prompt_hashes(),
         samples_file=samples_file(a.stage).name,
         samples_sha256=hashlib.sha256(samples_file(a.stage).read_bytes().replace(b"\r\n", b"\n")).hexdigest(),
@@ -176,15 +178,15 @@ def main():
                                   s3_retried=rec["s3_retried"], rule_ok=True, reasons=""))
         cell_rows.append(dict(cell=c["cell"], pair_id=c["pair_id"], format=c["format"], n_cand=len(passed),
                               n_s1_calls=k, underfilled=len(passed) < N_CAND, generation_failed=not passed))
-        # B1: v1 단일 프롬프트 1회
-        call_json(gen, base, f"B1|{c['cell']}", prompt_b1(c), parse_one, (a.stage, "B1", c["cell"]),
-                  dict(kind="B1", cell=c["cell"], pair_id=c["pair_id"], format=c["format"]))
+        if baselines:  # B1: v1 단일 프롬프트 1회
+            call_json(gen, base, f"B1|{c['cell']}", prompt_b1(c), parse_one, (a.stage, "B1", c["cell"]),
+                      dict(kind="B1", cell=c["cell"], pair_id=c["pair_id"], format=c["format"]))
         print(f"[{i + 1}/{len(C)}] {c['cell']}  후보 {len(passed)}개 / S1 {k}회  {(time.time() - t0) / 60:.1f}분", flush=True)
-    for j in range(len(C)):
+    for j in range(len(C) if baselines else 0):
         call_json(gen, base, f"B0|{j:03d}", prompt_text("b0_free"),
                   lambda r: parse_one(r, ("text", "pun_word", "alt_word")), (a.stage, "B0", j),
                   dict(kind="B0", cell=None, b0_index=j))
-    cand = pd.DataFrame(cand_rows + baseline_rows(C, base))
+    cand = pd.DataFrame(cand_rows + (baseline_rows(C, base) if baselines else []))
     cand.to_csv(out / "candidates.csv", index=False)
     pd.DataFrame(cell_rows).to_csv(out / "cells.csv", index=False)
 
