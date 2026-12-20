@@ -1,0 +1,16 @@
+{
+  "stage": "e13",
+  "gen": "olmo-2-0325-32b-instruct-4bit",
+  "model": "pythia-1.4b",
+  "judge_tag": "phi-4-4bit",
+  "limit": null,
+  "design": "docs/E13_DESIGN.md",
+  "seed": 20261112,
+  "git": {
+    "commit": "cb494cf4b9211513ff0afa5847125ae13afd7baf",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e13_report.py"
+  ]
+}
