@@ -1,0 +1,21 @@
+{
+  "stage": "e13",
+  "gen": "olmo-2-0325-32b-instruct-4bit",
+  "model": "pythia-1.4b",
+  "step": "select_v2",
+  "n_cells": 240,
+  "seed": 20261112,
+  "git": {
+    "commit": "0eea52d4942042d652cb4463a8712aa400640883",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e5v2_select.py",
+    "--stage",
+    "e13",
+    "--gen",
+    "olmo-2-0325-32b-instruct-4bit",
+    "--model",
+    "pythia-1.4b"
+  ]
+}

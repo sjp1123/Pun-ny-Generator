@@ -1,0 +1,29 @@
+{
+  "P1": {
+    "n": 240,
+    "n_selected": 233,
+    "rule_pass": 1.0,
+    "gate_pass": 0.5364806866952789
+  },
+  "P2": {
+    "n": 240,
+    "n_selected": 233,
+    "rule_pass": 1.0,
+    "gate_pass": 0.9656652360515021
+  },
+  "P3": {
+    "n": 240,
+    "n_selected": 233,
+    "rule_pass": 1.0,
+    "gate_pass": 0.5665236051502146
+  },
+  "P4": {
+    "n": 240,
+    "n_selected": 222,
+    "rule_pass": 1.0,
+    "gate_pass": 0.581081081081081
+  },
+  "generation_failed_cells": 7,
+  "P2_gate_fail": 0.03333333333333333,
+  "P4_undefined": 11
+}

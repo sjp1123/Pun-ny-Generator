@@ -1,0 +1,30 @@
+{
+  "stage": "e13",
+  "gen": "olmo-2-0325-32b-instruct-4bit",
+  "model": "pythia-1.4b",
+  "judge": {
+    "backend": "hf",
+    "model": "microsoft/phi-4",
+    "note": "모두 기록에서 읽음"
+  },
+  "temperature": 0.0,
+  "limit": null,
+  "prompts_sha256": {
+    "works_pair": "77f605141c9ab2776749666df8e1907a31227fe92bf799942ecde2a6b1383e4d",
+    "funny_point": "e6bd033768bca0d04af08ad1498e2b410ad9f171b1bee09b288f0f29354a5abb"
+  },
+  "validation": "docs/JUDGE_VALIDATION.md (results/judge_val/phi-4-4bit)",
+  "calls_from_cache": true,
+  "seed": 20261112,
+  "git": {
+    "commit": "0eea52d4942042d652cb4463a8712aa400640883",
+    "dirty": false
+  },
+  "argv": [
+    "experiments/e5v2_judge2.py",
+    "--stage",
+    "e13",
+    "--gen",
+    "olmo-2-0325-32b-instruct-4bit"
+  ]
+}
