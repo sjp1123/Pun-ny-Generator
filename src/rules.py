@@ -61,6 +61,7 @@ def lemmas(words) -> dict:
         from baselines import _nlp
         for w, doc in zip(todo, _nlp().pipe(todo, batch_size=2000)):
             lem[w] = doc[0].lemma_.lower() if len(doc) else w
+        path.parent.mkdir(parents=True, exist_ok=True)
         pd.DataFrame(dict(word=list(lem), lemma=list(lem.values()))).to_parquet(path, index=False)
     exc = _exceptions()
     return {w: exc.get(w, lem[w]) for w in words}
