@@ -7,8 +7,8 @@
   "design": "docs/E13_DESIGN.md",
   "seed": 20261112,
   "git": {
-    "commit": "cb494cf4b9211513ff0afa5847125ae13afd7baf",
-    "dirty": false
+    "commit": "cbcaa8d5011b82da214e6209f495ac043ad5d08e",
+    "dirty": true
   },
   "argv": [
     "experiments/e13_report.py"
